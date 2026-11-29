@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-24
+last_updated: 2026-11-29
 ---
 
 # Open Questions
@@ -18,7 +18,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q6 | 2026-11-24 | Hero screen | What are the **icons on the left side** of the hero screen (3 in the Hero Document, 4 on the player's hero, including a crescent/star one)? | Alikita: both screens |
 | Q7 | 2026-11-24 | Hero screen | What are the **three orange tabs** on the right of the player's hero info panel (helmet, beast, star)? | Player's own Alikita screen |
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
-| Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
+| Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text. **Web research 2026-11-29 (unverified):** no real definition found. See the [glossary entry](glossary.md#holy-damage-unverified). Still waiting for the player to confirm. |
 
 ## Answered
 
