@@ -45,7 +45,21 @@ Pushing to `main` publishes the markdown folders as a public, searchable site (G
 - Screenshots are git-ignored and never pushed.
 - To preview locally: `pip install -r requirements-site.txt`, `python scripts/assemble_docs.py`, `mkdocs serve`.
 
+## Agent runs (GitHub tasks)
+
+Tasks arrive as GitHub issues labeled `ai-ready` or comments mentioning `@claude`, and run in GitHub Actions. In those runs:
+- **Never push to `main`.** Pushing to `main` publishes the public wiki. Work on the `claude/...` branch the action creates and leave the PR for the user to review and merge. This overrides step 8 of the `process-screenshots` skill, which is for local sessions only.
+- **Screenshots aren't available** (they're git-ignored). Don't write or change copied in-game skill text or roster data in these runs. If a task needs screenshots, say so on the issue and stop.
+- **Web research is fine**, following the Web research and Accuracy rules: record sources and dates, mark anything from the web or general knowledge as **unverified**, and never invent skill numbers.
+- **Check the build before finishing:** `python scripts/assemble_docs.py` then `NO_MKDOCS_2_WARNING=1 mkdocs build --strict`. Fix any warnings.
+- **Check privacy before committing:** no player names, IDs, guild members or chat text (see the privacy rules in the `process-screenshots` skill).
+- **Stay in scope.** Do what the issue's acceptance criteria ask. List anything else you noticed in the PR description instead of changing it.
+- **Unclear task?** Comment on the issue with your questions instead of guessing, and add anything about the game you don't understand to `reference/open-questions.md`.
+- **Finish with:** a summary of what changed, which acceptance criteria are met, and anything left unverified or TODO. Update `STATUS.md` if the work changes what's next.
+
 ## Maintaining the repo
+
+- At the end of a work session, update `STATUS.md` (done / next / blocked).
 
 - When the player shares new information (new hero pulled, star-up, event results), update `account/roster.md`, and add a dated entry to `logs/decisions.md` if a resource decision was made.
 - New heroes: copy `heroes/_TEMPLATE.md` to `heroes/<faction>/<hero-name>.md` (lowercase, hyphenated).

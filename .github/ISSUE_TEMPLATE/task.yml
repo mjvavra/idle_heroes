@@ -1,0 +1,41 @@
+name: Task
+description: A piece of work for the wiki. Add the `ai-ready` label when Claude can do it alone.
+labels: ["triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Who does it:** label `ai-ready` (Claude can do it alone), `needs-design` (decide first, or ask Claude for a proposal only) or `human` (needs you, e.g. screenshots from the game).
+        Claude can't see your screenshots in GitHub runs (they're git-ignored), so in-game skill text stays a local task.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this is done?
+      placeholder: e.g. Add a game-modes page for Guild Boss with mechanics and recommended team shapes.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How you'll check it in review. One per line.
+      placeholder: |
+        - [ ] New page copied from game-modes/_TEMPLATE.md
+        - [ ] Index row added in game-modes/README.md
+        - [ ] Sources and dates recorded; web claims marked unverified
+        - [ ] mkdocs build --strict passes
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints / don't touch
+      placeholder: e.g. Don't edit copied skill text. Don't change account/ files.
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      options: ["S (under an hour)", "M (a few hours)", "L (split it up first)"]
+    validations:
+      required: true

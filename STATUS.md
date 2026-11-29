@@ -1,0 +1,21 @@
+# Status
+
+Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
+Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
+
+_Last updated: 2026-11-29_
+
+## Now
+- Documenting hero base skills from the in-game Hero Document (8 Transcendence heroes so far).
+
+## Next
+- Fill the remaining TODOs on hero pages (see `heroes/README.md`; e.g. Alikita's skills).
+- Send the player's own roster screenshots so the roster can be compared with the reference stats.
+- Answer open questions Q1–Q9 in `reference/open-questions.md`.
+
+## Blocked
+- Roster comparison is waiting on screenshots of your own heroes.
+
+## Done
+- 2026-11-24: Knowledge base, templates, screenshot skill and public wiki set up; 8 Transcendence hero pages added.
+- 2026-11-29: GitHub task workflow added (labels, issue template, Claude agent, PR build check).
