@@ -35,7 +35,7 @@ The systems unlock sequentially. Each step requires completing the previous one:
 | **Tree of Origin** | Yes, 3 sublimation levels per skill (Pure/Deep/Noble) | Yes, raises level cap; stat boosts via Core of Origin | Requires V4; equip a **Core of Origin**; unlocks Destiny Transition at T120 | [Tree of Origin](tree-of-origin.md) |
 | **Destiny Transition** | Yes (TODO: which skills) | Yes (TODO) | 6 ranks (D1 Origin → D6 Nirvana); requires T120 Tree of Origin | [Destiny Transition](destiny-transition.md) |
 | **Star Souls** | TODO | Yes | Requires D6 Nirvana (unverified) | TODO |
-| **Temple Blessing** | No | Yes | Lv 1–22; may be what the player calls "Transition Temple" (see Q26) | TODO |
+| **Transition Temple** | No | Yes (via Divine Power bonus) | Account-wide; 30 levels; limits D1–D6 capacity; ih-tool called it "Temple Blessing" at 22 levels (older version) | [Transition Temple](transition-temple.md) |
 | **Ascension Enhancement** | No | Yes | +5 to +20; levels 335–350 | TODO |
 | **Equipment** | TODO | TODO | | TODO |
 | **Artifacts** | TODO | TODO | | [Artifacts](../artifacts/README.md) |
