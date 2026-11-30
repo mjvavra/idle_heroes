@@ -6,12 +6,12 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-29_
 
 ## Now
-- Documenting hero base skills from the in-game Hero Document (8 Transcendence heroes so far).
+- Documenting hero base skills from the in-game Hero Document (10 Transcendence heroes so far).
 
 ## Next
-- Fill the remaining TODOs on hero pages (see `heroes/README.md`; e.g. Alikita's skills).
+- Fill the remaining TODOs on hero pages (see `heroes/README.md`; e.g. Alikita's skills, the end of Umbrion's Crime Inscription, Umbrion's stats, and whether Erskor's Tier 4 and Tier 6 popups scroll).
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Answer open questions Q1–Q9 in `reference/open-questions.md`.
+- Answer open questions Q1–Q12 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -19,3 +19,4 @@ _Last updated: 2026-11-29_
 ## Done
 - 2026-11-24: Knowledge base, templates, screenshot skill and public wiki set up; 8 Transcendence hero pages added.
 - 2026-11-29: GitHub task workflow added (labels, issue template, Claude agent, PR build check).
+- 2026-11-29: Erskor and Umbrion pages added from screenshots; hero grid questions logged.
