@@ -20,9 +20,7 @@ Stats shown in the in-game Hero Document at max level and tier, captured 2026-11
 
 | Level | Tier | Power | HP | Attack | Armor | Speed |
 |---|---|---|---|---|---|---|
-| 250/TODO | 6 | 180K | TODO (starts 740,7) | TODO (starts 55,8) | TODO (starts 1,5) | TODO (starts 1,2) |
-
-*The right edge of the screenshot is cut off, so only the fully readable leading digits are recorded.*
+| 250/250 | 6 | 180K | 740,740 | 55,840 | 1,554 | 1,292 |
 
 ## Skills
 Skill text copied from the game. The tier at which each skill unlocks is in brackets.
@@ -49,12 +47,12 @@ Effect definitions:
 At the beginning of each battle or at the end of each round, for every 1 enemy Mage on the battlefield, self gains 1 layer of **Mark of Crime**; for every 1 enemy Priest on the battlefield, self gains 1 layer of **Mark of Punishment**.
 
 - When self takes Control Effects, has a 50% chance to consume 1 layer of **Mark of Crime** to transfer the Control Effect to 1 random enemies. If the target is a Mage, additionally deals (500% of Attack) damage to them. If self still has **Mark of Crime**, consumes all **Mark of Crime**, for every 1 layer consumed, increases the number of transferred targets by 1.
-- When an enemy Priest releases an Active Skill, has a 50% chance to consume 1 layer of **Mark of Punishment** to convert 1 random Attribute Buff on the target into the corresponding Attribute Reduction effect, while converting 1 random Attribute Reduction effect on self into the corresponding Attribute Buff. If self still has **Mark of Punishment**, consumes all **Mark of Punishment**, for every 1 layer consumed, increases the number of converted effects by 1. Afterward, deals (800% of Attack) damage to the target. For every 1 layer of Attribute Reduction effect the target has, deals
+- When an enemy Priest releases an Active Skill, has a 50% chance to consume 1 layer of **Mark of Punishment** to convert 1 random Attribute Buff on the target into the corresponding Attribute Reduction effect, while converting 1 random Attribute Reduction effect on self into the corresponding Attribute Buff. If self still has **Mark of Punishment**, consumes all **Mark of Punishment**, for every 1 layer consumed, increases the number of converted effects by 1. Afterward, deals (800% of Attack) damage to the target. For every 1 layer of Attribute Reduction effect the target has, deals additional (300% of Attack) damage.
 
-TODO: the text is cut off after "deals". Screenshot the rest of this popup, including any definitions of **Mark of Crime** and **Mark of Punishment**.
+*(The popup ends here and does not define **Mark of Crime** or **Mark of Punishment** separately.)*
 
 ## How they work (analysis, unverified in play)
-- **The kit is matchup-dependent.** Against a team with no Mages or Priests, no skill text captured so far grants Void Verdict, Mark of Crime or Mark of Punishment.
+- **The kit is matchup-dependent.** Against a team with no Mages or Priests, no skill text grants Void Verdict, Mark of Crime or Mark of Punishment.
 - **Basic attacks set up the active skill.** Hitting Mages or Priests guarantees Void Fingermark and grants Void Verdict (max 4).
 - **Control heroes should help.** Marked Mages that take Control Effects trigger extra damage, and the basic attack lowers Mages' Control Immunity.
 
