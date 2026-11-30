@@ -10,8 +10,8 @@ _Last updated: 2026-11-29_
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Continue Void Imprints (blue nodes, costs, other heroes; Alikita done), then the other upgrade systems listed in `systems/hero-progression.md`.
-- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q30 in `reference/open-questions.md`.
+- Continue Void Imprints (costs, other heroes; Alikita done), then the other upgrade systems listed in `systems/hero-progression.md`.
+- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q28 and Q30 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -28,4 +28,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: Eos, Aspen, Vesa, Jahra, Asmodel, Halora and Xia pages added; Q15 answered from Aspen's text.
 - 2026-11-29: Hero progression overview added; hero pages labeled as 10 Star.
 - 2026-11-29: Xia completed; base skills documented for all 38 Transcendence heroes.
-- 2026-11-29: Void Imprints page added; Alikita's Void Imprint skills captured.
+- 2026-11-29: Void Imprints page added; Alikita's Void Imprint skills and all 16 nodes captured.

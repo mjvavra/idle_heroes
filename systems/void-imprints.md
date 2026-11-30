@@ -14,20 +14,27 @@ A path of nodes for each hero that enhances all 4 skills and adds stats. One of 
 ## The path
 A spiral of 16 nodes in four groups. Each group has two 30-level nodes, one 10-level node and one skill node. Listed from the outer end to the center (the unlock direction isn't confirmed):
 
-| Group | Node 1 | Node 2 | Node 3 | Skill node |
+| Group | Node 1: Imprint of Lifeforce (30/30) | Node 2: Imprint of Strength (30/30) | Node 3 | Skill node |
 |---|---|---|---|---|
-| 1 | Blue, 30 levels | Blue, 30 levels | Purple, 10 levels (Imprint of Armor here) | Collapse Befalling (Tier 2 skill), 1 level |
-| 2 | Blue, 30 levels | Blue, 30 levels | Purple, 10 levels | Cataclysm Reshaping (Tier 4 skill), 1 level |
-| 3 | Blue, 30 levels | Blue, 30 levels | Purple, 10 levels | Wipe Out (Tier 6 skill), 1 level |
-| 4 | Blue, 30 levels | Blue, 30 levels | **Blue**, 10 levels | Law of Infinite Era (active skill), 1 level |
+| 1 | HP +247,275 | Attack +4,050 | Imprint of Armor\* (10/10): Armor +80.0% | Collapse Befalling (Tier 2 skill), 1/1 |
+| 2 | HP +329,700 | Attack +5,400 | Imprint of Armor Break\* (10/10): Armor Break +60.0% | Cataclysm Reshaping (Tier 4 skill), 1/1 |
+| 3 | HP +412,125 | Attack +6,750 | Imprint of Precision\* (10/10): Precision +60.0% | Wipe Out (Tier 6 skill), 1/1 |
+| 4 | HP +659,400 | Attack +10,800 | Imprint of Speed (10/10): Speed +100 | Law of Infinite Era (active skill), 1/1 |
+| **Total** | **HP +1,648,500** | **Attack +27,000** | | |
 
-- **Purple nodes** are the 3 stat boosts the player can choose, using **Switch Imprint**.
-- **Blue nodes:** TODO. The same two symbols repeat in every group, and group 4's 10-level node has a third symbol.
+\* A choosable purple node, showing what this Alikita has selected. All values are at max level.
+
+The screen doesn't highlight the selected node. The purple and Speed nodes were matched by symbol. The Lifeforce and Strength values were placed by the order of the screenshots, and they rise steadily along the path.
+
+Node text:
+
+- **Imprint of Lifeforce** (blue): "Imbued with mysterious void energy, this imprint increases your hero's max HP."
+- **Imprint of Strength** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Attack."
+- **Imprint of Speed** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Speed."
+- **Purple nodes** are the 3 stat boosts the player can choose, using **Switch Imprint**: "Imbued with unstable void energy, this imprint increases one of your hero's stats."
 - **Skill nodes** replace the skill's text with an enhanced version and show a badge with the number 2 (see open question Q28).
 
 ## Choosable imprints (Switch Imprint)
-Text on a purple node: "Imbued with unstable void energy, this imprint increases one of your hero's stats."
-
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
 
 | Imprint | Stat | Value in menu | Shown with a lock |
@@ -43,7 +50,7 @@ Listed in the order the menu shows them. The values are the ones shown in the Sw
 | Imprint of Smite | Holy Damage | +3.0% | |
 | Imprint of Arcana | Skill Damage | +10.0% | |
 
-**At level 10/10, Imprint of Armor gives Armor +80.0%**, which is 10 times the menu value.
+**Confirmed at level 10/10:** Armor +80.0%, Armor Break +60.0%, Precision +60.0%, each 10 times the menu value.
 
 ## Enhanced skills by hero
 The enhanced text goes on each hero's page, apart from the base skills.
@@ -56,5 +63,6 @@ The enhanced text goes on each hero's page, apart from the base skills.
 TODO
 
 ## Analysis (unverified in play)
-- If every imprint scales like Armor, level 10 would give 10 times each menu value. Only Armor is confirmed.
-- The three locked imprints could be the three already in use on the purple nodes, since each shows a lock and there are three purple nodes. See open question Q29.
+- **Choosable imprints at level 10:** Armor, Armor Break and Precision all give 10 times their menu value. If the others scale the same way, level 10 would give Block 70%, Control Immunity 35%, Damage Reduction 35%, Crit 35%, Crit Damage 60%, Holy Damage 30% and Skill Damage 100%. Those seven are **not confirmed**.
+- **An imprint already in use is locked in the menu.** The three locked ones are exactly the three on the purple nodes, so it looks like each can be chosen only once per hero.
+- **Later groups give more.** HP and Attack rise in a 3 : 4 : 5 : 8 ratio from group 1 to group 4.

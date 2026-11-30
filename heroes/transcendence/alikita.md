@@ -72,7 +72,7 @@ At the end of each round, transfers 2 Attribute Reduction from 2 random allies (
 ### Passive: Wipe Out (Void Imprint)
 When being killed, inflicts **Authority Manipulation** on all enemies 2 time and inflicts 2 layer of **Curse of Decay** on them respectively. Meanwhile, grants all allies **Structure Inversion** 2 time, increasing All Damage Dealt by allies to enemies with Attribute Reduction by 15% for 3 rounds.
 
-- **Curse of Decay:** Mark. Triggered when the target receives attribute buff. Once triggered, each layer of Curse of Decay offsets 1 layer of attribute buff and [deals] (660% of Attack) damage. After that, the Curs[e of] Decay expires. *(The words in brackets were behind a Snipping Tool popup, filled in from the base skill text.)*
+- **Curse of Decay:** Mark. Triggered when the target receives attribute buff. Once triggered, each layer of Curse of Decay offsets 1 layer of attribute buff and deals (660% of Attack) damage. After that, the Curse of Decay expires.
 
 *Enhance the original passive skill (Wipe Out)*
 

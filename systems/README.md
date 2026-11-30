@@ -6,4 +6,4 @@ Hero upgrade systems and other mechanics, e.g. star souls, imprints, pets, skins
 | System | Summary | Last updated |
 |---|---|---|
 | [Hero progression overview](hero-progression.md) | How heroes are upgraded past 10 Star: Void Imprints, Tree of Origin, Destiny Transition, Star Souls and more | 2026-11-29 |
-| [Void Imprints](void-imprints.md) | 16-node path: enhances all 4 skills, 3 choosable stat imprints | 2026-11-29 |
+| [Void Imprints](void-imprints.md) | 16-node path: HP, Attack and Speed, 4 enhanced skills, 3 choosable stat imprints | 2026-11-29 |

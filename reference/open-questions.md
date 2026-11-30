@@ -33,8 +33,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q26 | 2026-11-29 | Progression | Is the **Transition Temple** part of Destiny Transition, and does it boost all heroes or only certain ones? | Player's list of upgrade systems |
 | Q27 | 2026-11-29 | Void Imprints | Is the fully maxed Alikita Void Imprint path the **player's own** Alikita? | Alikita's imprint path |
 | Q28 | 2026-11-29 | Void Imprints | What does the **"2" badge** on each skill node mean? Skill level 2, or something else? | Alikita's imprint path |
-| Q29 | 2026-11-29 | Void Imprints | Why are Armor, Armor Break and Precision **locked** in the Switch Imprint menu: because they're already in use on the 3 purple nodes? | Switch Imprint menu |
-| Q30 | 2026-11-29 | Void Imprints | What do the **blue nodes** give, and do you progress from the outside in or the inside out? | Alikita's imprint path |
+| Q30 | 2026-11-29 | Void Imprints | Do you progress along the path from the **outside in** or the inside out? (The blue nodes are now known: HP, Attack and Speed.) | Alikita's imprint path |
 
 ## Answered
 
@@ -45,3 +44,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q14 | 2026-11-29 | Is the row 1, column 7 portrait in the Transcendence hero grid Basilisk? | Yes. | `heroes/tracker.md`, `STATUS.md` |
 | Q17 | 2026-11-29 | Do Erskor's Relentless Devouring and Starcrystal Claws popups have hidden text? | No. Both scroll, but only to blank space. | Erskor, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q15 | 2026-11-29 | Does "basic skills" in Fear and Fear - Abyssal Gaze mean basic attacks? | Yes. Aspen's in-game text for the same effects says "basic attacks" (and spells it "Abyss Gaze"). | Finn, Elena, Vulcan |
+| Q29 | 2026-11-29 | Why are Armor, Armor Break and Precision locked in the Switch Imprint menu? | They are the three imprints already in use on the purple nodes (confirmed by node screenshots). | `systems/void-imprints.md` |
