@@ -44,5 +44,5 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q14 | 2026-11-29 | Is the row 1, column 7 portrait in the Transcendence hero grid Basilisk? | Yes. | `heroes/tracker.md`, `STATUS.md` |
 | Q17 | 2026-11-29 | Do Erskor's Relentless Devouring and Starcrystal Claws popups have hidden text? | No. Both scroll, but only to blank space. | Erskor, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q15 | 2026-11-29 | Does "basic skills" in Fear and Fear - Abyssal Gaze mean basic attacks? | Yes. Aspen's in-game text for the same effects says "basic attacks" (and spells it "Abyss Gaze"). | Finn, Elena, Vulcan |
-| Q29 | 2026-11-29 | Why are Armor, Armor Break and Precision locked in the Switch Imprint menu? | They are the three imprints already in use on the purple nodes (confirmed by node screenshots). | `systems/void-imprints.md` |
+| Q29 | 2026-11-29 | Why are Armor, Armor Break and Precision locked in the Switch Imprint menu? | They are the three imprints already in use on the purple nodes (confirmed by node screenshots and the player). | `systems/void-imprints.md` |
 | Q27 | 2026-11-29 | Is the fully maxed Alikita Void Imprint path the player's own Alikita? | No. It shows the game's specs for Alikita, so nothing from it goes in the roster. | `systems/void-imprints.md`, `process-screenshots` skill (Learned rules) |

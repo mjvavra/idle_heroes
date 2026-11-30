@@ -64,5 +64,5 @@ TODO
 
 ## Analysis (unverified in play)
 - **Choosable imprints at level 10:** Armor, Armor Break and Precision all give 10 times their menu value. If the others scale the same way, level 10 would give Block 70%, Control Immunity 35%, Damage Reduction 35%, Crit 35%, Crit Damage 60%, Holy Damage 30% and Skill Damage 100%. Those seven are **not confirmed**.
-- **An imprint already in use is locked in the menu.** The three locked ones are exactly the three on the purple nodes, so it looks like each can be chosen only once per hero.
+- **An imprint already in use is locked in the menu.** The three locked ones are the three currently selected on the purple nodes (confirmed by the player 2026-11-29), so it looks like each can be chosen only once per hero.
 - **Later groups give more.** HP and Attack rise in a 3 : 4 : 5 : 8 ratio from group 1 to group 4.
