@@ -14,3 +14,10 @@ Tier lists differ in method and freshness. Check the date and game version befor
 | [MetaTierList](https://metatierlist.com/?p=1707) | Overall PvE/PvP ranking | 2026-04 |
 
 Add community sources (Reddit, Discord guides, YouTube) here as you find good ones.
+
+## Game mechanics and costs
+
+| Source | Notes | Last seen as current |
+|---|---|---|
+| [hekym.github.io/ih-tool](https://hekym.github.io/ih-tool/#/lvl) | Cost calculator for Void Imprints, Tree of Origin, Destiny Transition, Star Souls | 2026-11-30 |
+| [AkuDemon — Destiny Transition v1.2](https://www.reddit.com/r/IdleHeroes/comments/15yw4fm/destiny_transition_v12/) | Detailed DT rank costs, full resource names, farm drop rates | 2026-11-30 (player screenshot) |
