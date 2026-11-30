@@ -46,7 +46,7 @@ Effect definitions:
 
 - **Astral Rupture:** Deals (500% of the target's Attack) damage to the target, ignoring 100% Armor, Damage Reduction, All-damage Reduction, Block, Dodge, and Crit Damage Resistance.
 
-TODO: the popup fills the screen, so check whether it scrolls to more text. No screenshot defines **Star-Devouring Mark**.
+*(The player confirmed the popup has no more text. None of the four popups defines **Star-Devouring Mark**.)*
 
 ### Passive: Starcrystal Claws (Tier 6 unlock)
 Each time self chases and attacks or counterattacks through **Relentless Devouring**, gains 1 layer of **Devouring Power**.
@@ -56,11 +56,9 @@ Each time self chases and attacks or counterattacks through **Relentless Devouri
     - At 10 layers of **Devouring Power**: removes all **Devouring Power** and enters **Stellar Collapse** for 2 rounds, during which self cannot gain **Devouring Power**.
 - **Stellar Collapse:** Skill effect. Increases Control Immunity by 20%, Damage Reduction by 15%, Damage Reduction Offset by 10%, chase-and-attack's and counterattack's All Damage Dealt by 20%, and damage dealt by **Astral Rupture** by 50%.
 
-TODO: the popup fills the screen, so check whether it scrolls to more text.
-
 ## How they work (analysis, unverified in play)
 - **The kit depends on Tier 4.** Relentless Devouring is the only skill shown that applies Star-Devouring Mark. Without it, the mark bonuses on the active skill and basic attack have no source in Erskor's own kit.
-- **Allies' attacks trigger Erskor.** Ally basic attacks and active skills that hit marked enemies trigger an attack on all enemies. The text captured so far shows no per-round limit.
+- **Allies' attacks trigger Erskor.** Ally basic attacks and active skills that hit marked enemies trigger an attack on all enemies. The text states no per-round limit.
 - **Astral Rupture scales with the target's Attack**, so it should hurt high-Attack enemies most.
 
 ## Best game modes

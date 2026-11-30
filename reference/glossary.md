@@ -1,6 +1,6 @@
 ---
 status: starter content, verify against the current patch
-last_updated: 2026-11-24
+last_updated: 2026-11-29
 ---
 
 # Glossary & Core Mechanics
@@ -20,3 +20,4 @@ Attacking with faction advantage gives bonus damage and accuracy. TODO: record e
 | Aura | Team bonus for fielding several heroes of one faction (or a mix) |
 | PvE / PvP | Player-vs-environment / player-vs-player modes |
 | F2P | Free-to-play |
+| Dimmed portrait (hero grid) | A hero the player has never made at any point |
