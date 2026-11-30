@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-24
+last_updated: 2026-11-29
 ---
 
 # Open Questions
@@ -19,6 +19,9 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q7 | 2026-11-24 | Hero screen | What are the **three orange tabs** on the right of the player's hero info panel (helmet, beast, star)? | Player's own Alikita screen |
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
+| Q10 | 2026-11-29 | Hero grid | Are the Transcendence hero grid screenshots from the **Hero Document** or the player's **own hero list**? (Every portrait shows 250 and a plain orange star.) | Two hero grid screenshots |
+| Q11 | 2026-11-29 | Hero grid | Why are some portraits **dimmed** and others bright? Are dimmed heroes not owned? | Two hero grid screenshots |
+| Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in the screenshots |
 
 ## Answered
 

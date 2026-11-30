@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-24
+last_updated: 2026-11-29
 ---
 
 # Account Profile
@@ -32,6 +32,6 @@ last_updated: 2026-11-24
 - **Heroic scrolls:**
 - **Prophet orbs:**
 - **Spirit / promotion stones / twisted essence:**
-- **Gold:** 34,078.37M (as of 2026-11-24)
-- **Green resource shown next to gold on the hero screen:** 11,430.00M (as of 2026-11-24). Probably spirit, unverified.
+- **Gold:** 36,783.04M (as of 2026-11-29)
+- **Green resource shown next to gold on the hero screen:** 12,276.41M (as of 2026-11-29). Probably spirit, unverified.
 - **Other:**

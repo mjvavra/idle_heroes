@@ -77,3 +77,7 @@ Add a dated bullet here whenever the user corrects how screenshots are handled, 
   - If a screenshot matches neither pattern clearly, **ask the user** before filing it.
 - 2026-11-24: Raw stats on the player's heroes are far higher than the Hero Document's reference stats (Alikita: 4,561M vs 177K power), so don't present raw stat differences as gaps. Compare tier (which skills are unlocked) and the parts of the player's screen that don't appear on the reference screen.
 - 2026-11-24: The user is documenting hero base skills first. Focus on getting skill text complete and accurate before analysis.
+- 2026-11-29: A visible "Tier X Unlock" line doesn't prove a popup is complete. In tall popups the line stays fixed at the bottom while the text above it scrolls (Umbrion's "Crime Inscription" is cut mid-sentence above it). If a popup fills the screen, add a TODO to check for more text, even if it ends on a full sentence.
+- 2026-11-29: Screenshots can be cropped at the right edge, cutting off stat digits. Record only the digits that are fully readable, mark the rest TODO, and don't fill them in from other heroes' similar values.
+- 2026-11-29: Hero grid pages (portraits with level and star, no names) don't identify heroes or prove ownership. Don't add heroes to the roster or name them from portraits. Dimming is an open question (Q11).
+- 2026-11-29: Non-game images (e.g. terminal windows) can land in the inbox. Put nothing from them in the repo, archive them with the rest, and tell the user.
