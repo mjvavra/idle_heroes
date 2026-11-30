@@ -45,6 +45,55 @@ When being killed, inflicts **Authority Manipulation** on all enemies 1 time and
 
 - **Curse of Decay:** Mark. Triggered when the target receives attribute buff. Once triggered, each layer of Curse of Decay offsets 1 layer of attribute buff and deals (540% of Attack) damage. After that, the Curse of Decay expires.
 
+## Void Imprint skills
+Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-29). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge.
+
+### Active: Law of Infinite Era (Void Imprint)
+Deals (660% of Attack) damage to all enemies 2 times and inflicts **Authority Manipulation** 1 time; afterward, deals extra (500% of Attack) damage to all targets who have taken damage; and with every 1 debuff the target has, the extra damage will be increased by (500% of Attack) damage.
+
+- **Authority Manipulation:** Skill effect. Converts 1 random Attribute Buff owned into corresponding Attribute Reduction.
+
+*Enhance the original active skill (Law of Infinite Era)*
+
+### Passive: Collapse Befalling (Void Imprint)
+Changes the basic attack to: Deals (660% of Attack) damage to all enemies and randomly inflicts **Data Destruction** 1-3 times.
+
+- **Data Destruction:** Randomly inflicts 1 of the following effects for 1 round: Attack -12%, Damage Reduction -8%, Speed -20, Energy -30 (not affected by the lasting rounds), Armor -15%, Crit -10%, and Crit Damage -20%.
+
+*Enhance the original passive skill (Collapse Befalling)*
+
+### Passive: Cataclysm Reshaping (Void Imprint)
+At the end of each round, transfers 2 Attribute Reduction from 2 random allies (excluding self) to self and grants self **Structure Inversion** 4 times.
+
+- **Structure Inversion:** Converts 1 random Attribute Reduction owned into corresponding Attribute Buff.
+
+*Enhance the original passive skill (Cataclysm Reshaping)*
+
+### Passive: Wipe Out (Void Imprint)
+When being killed, inflicts **Authority Manipulation** on all enemies 2 time and inflicts 2 layer of **Curse of Decay** on them respectively. Meanwhile, grants all allies **Structure Inversion** 2 time, increasing All Damage Dealt by allies to enemies with Attribute Reduction by 15% for 3 rounds.
+
+- **Curse of Decay:** Mark. Triggered when the target receives attribute buff. Once triggered, each layer of Curse of Decay offsets 1 layer of attribute buff and [deals] (660% of Attack) damage. After that, the Curs[e of] Decay expires. *(The words in brackets were behind a Snipping Tool popup, filled in from the base skill text.)*
+
+*Enhance the original passive skill (Wipe Out)*
+
+### Base vs. Void Imprint
+| Skill | Value | Base | Void Imprint |
+|---|---|---|---|
+| Law of Infinite Era | Main damage (2 times) | 540% | 660% |
+| Law of Infinite Era | Extra damage | 400% | 500% |
+| Law of Infinite Era | Extra damage per debuff | 400% | 500% |
+| Collapse Befalling | Basic attack damage | 540% | 660% |
+| Collapse Befalling | Attack / Damage Reduction | -10% / -7% | -12% / -8% |
+| Collapse Befalling | Speed / Energy | -15 / -20 | -20 / -30 |
+| Collapse Befalling | Armor / Crit / Crit Damage | -12% / -8% / -15% | -15% / -10% / -20% |
+| Cataclysm Reshaping | Attribute Reductions transferred | 1 | 2 |
+| Cataclysm Reshaping | Structure Inversion on self | 2 times | 4 times |
+| Wipe Out | Authority Manipulation | 1 time | 2 times |
+| Wipe Out | Curse of Decay layers | 1 | 2 |
+| Wipe Out | Curse of Decay damage | 540% | 660% |
+| Wipe Out | Structure Inversion on allies | 1 time | 2 times |
+| Wipe Out | Allies' damage bonus | 10% | 15% |
+
 ## How they work (analysis, unverified in play)
 - **The active skill rewards debuffs.** Extra damage starts at 400% of Attack and grows by 400% per debuff. Which effects count as a debuff is open question Q13.
 - **Alikita cleans up for allies.** Each round, Alikita takes Attribute Reductions from 2 allies and tries to convert 2 into buffs.

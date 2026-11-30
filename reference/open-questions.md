@@ -31,6 +31,10 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q24 | 2026-11-29 | Progression | What **order** do the upgrade systems unlock in, and what does each require? | Player's list of upgrade systems |
 | Q25 | 2026-11-29 | Progression | What is **Nirvana**, and is it required before a hero can use Star Souls? | Player's list of upgrade systems |
 | Q26 | 2026-11-29 | Progression | Is the **Transition Temple** part of Destiny Transition, and does it boost all heroes or only certain ones? | Player's list of upgrade systems |
+| Q27 | 2026-11-29 | Void Imprints | Is the fully maxed Alikita Void Imprint path the **player's own** Alikita? | Alikita's imprint path |
+| Q28 | 2026-11-29 | Void Imprints | What does the **"2" badge** on each skill node mean? Skill level 2, or something else? | Alikita's imprint path |
+| Q29 | 2026-11-29 | Void Imprints | Why are Armor, Armor Break and Precision **locked** in the Switch Imprint menu: because they're already in use on the 3 purple nodes? | Switch Imprint menu |
+| Q30 | 2026-11-29 | Void Imprints | What do the **blue nodes** give, and do you progress from the outside in or the inside out? | Alikita's imprint path |
 
 ## Answered
 

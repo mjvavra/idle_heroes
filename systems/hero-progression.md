@@ -1,7 +1,7 @@
 ---
 name: Hero progression overview
 type: system
-patch: described by the player 2026-11-29; no in-game text captured yet
+patch: described by the player 2026-11-29; in-game text captured for Void Imprints only
 last_updated: 2026-11-29
 sources: player's description
 ---
@@ -18,7 +18,7 @@ Each documented Transcendence hero can be leveled up to **10 Star**. The [hero p
 
 | System | Upgrades skills? | Adds stats? | Other effects | Page |
 |---|---|---|---|---|
-| **Void Imprints** | Yes, upgrades the hero's skills | Can grant 3 additional stat boosts | | TODO |
+| **Void Imprints** | Yes, enhances all 4 skills | Yes, including 3 choosable stat boosts | | [Void Imprints](void-imprints.md) |
 | **Tree of Origin** | Yes, enhances each skill | Yes | Can provide a **Core of Origin** | TODO |
 | **Destiny Transition** | Yes, enhances certain skills | TODO | Adds additional effects | TODO |
 | **Transition Temple** | TODO | Yes, depending on how far you are into the temple | | TODO |
