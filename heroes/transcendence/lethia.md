@@ -72,7 +72,7 @@ Passive Skill: At the beginning of each round, inflicts **Wailing Soul Mark** on
 *Enhance the original passive skill (Lament of the Sunken Abyss)*
 
 ### Passive: Embrace of the Beyond (Void Imprint)
-Passive Skill: At the beginning of each battle, self gains **Crimson Soul Pact** until the battle ends. At the beginning of each round, self selects 1 random ally without **Crimson Soul Pact**. If the target's HP is less than 70% and self's HP is no less than 70%, deducts 10% of the target's Max. HP and grants them a **Shield** equal to 10% of their Max. HP, and grants them **Crimson Soul Pact** for 2 rounds.
+Passive Skill: At the beginning of each battle, self gains **Crimson Soul Pact** until the battle ends. At the beginning of each round, selects 1 random ally without **Crimson Soul Pact**. If the target's HP is no less than 70%, deducts 10% of the target's Max. HP and grants them a **Shield** equal to 10% of their Max. HP and grants them **Crimson Soul Pact** for 2 rounds; if the target's HP is less than 70% and self's HP is no less than 50%, deducts 10% of self's Max. HP to grant the target **Crimson Soul Pact** for 2 rounds.
 
 - **Crimson Soul Pact:** Skill effect. Increases the target's Attack by 25% and Effect of Being Healed by 40%. When a target with **Crimson Soul Pact** dies, grants **Crimson Soul Pact** to 1 random ally without **Crimson Soul Pact** for 2 rounds.
 - **Shield:** Skill effect. Offsets the Direct Damage and Damage Over Time received. It will disappear when the shield is 0. The shield strength caps at 100% of self HP.
