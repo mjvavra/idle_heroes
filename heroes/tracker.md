@@ -16,9 +16,9 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 12 |
-| Partial | 0 |
-| To do | 26 |
+| Done | 15 |
+| Partial | 1 (Norton Haig: check whether two popups scroll) |
+| To do | 22 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
@@ -35,11 +35,11 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done |
 | 2 | 1 | [Vespera](transcendence/vespera.md) | Done |
 | 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done |
-| 2 | 3 | Pale face, red eye markings, dark hair | To do |
+| 2 | 3 | [Finn](transcendence/finn.md) | Done |
 | 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done |
-| 2 | 5 | Tan horned helmet, green eyes | To do |
-| 2 | 6 | Thorn crown, red flower over one eye | To do |
-| 2 | 7 | Lime-green hair with bangs | To do |
+| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Partial |
+| 2 | 6 | [Williams](transcendence/williams.md) | Done |
+| 2 | 7 | [Melissa](transcendence/melissa.md) | Done |
 | 2 | 8 | [Alikita](transcendence/alikita.md) | Done |
 | 3 | 1 | White hair, headset, violet eyes | To do |
 | 3 | 2 | White hair, gold mask around the eyes | To do |

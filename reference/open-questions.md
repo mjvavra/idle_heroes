@@ -21,6 +21,8 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (no hidden scroll text) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
+| Q15 | 2026-11-29 | Combat | Finn's Fear - Abyssal Gaze blocks **"basic skills"** and Crit. Does that mean basic attacks? (The game also calls the effect "Abyss Glaze" there.) | Finn: Whining, Twined by Pain |
+| Q16 | 2026-11-29 | Skills | What is a skill's **sublimation level**, and how is it raised? | Melissa: Shadow of Blossom Realm |
 
 ## Answered
 

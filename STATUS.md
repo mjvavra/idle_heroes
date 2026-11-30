@@ -6,12 +6,12 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-29_
 
 ## Now
-- Documenting hero base skills from the in-game Hero Document (12 of 38 Transcendence heroes done).
+- Documenting hero base skills from the in-game Hero Document (15 of 38 Transcendence heroes done).
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Answer open questions Q1–Q9, Q12 and Q13 in `reference/open-questions.md`.
-- Document the remaining Transcendence heroes: 26 to do (see `heroes/tracker.md`).
+- Answer open questions Q1–Q9, Q12, Q13, Q15 and Q16 in `reference/open-questions.md`.
+- Document the remaining Transcendence heroes: 22 to do, and Norton Haig partial (check whether the Tier 4 and Tier 6 popups scroll) (see `heroes/tracker.md`).
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -21,3 +21,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: GitHub task workflow added (labels, issue template, Claude agent, PR build check).
 - 2026-11-29: Erskor and Umbrion pages added from screenshots; hero grid questions logged. Umbrion completed from follow-up screenshots; Q10 and Q11 answered; Erskor skill text confirmed complete. Hero documentation tracker added.
 - 2026-11-29: Oscar and Basilisk pages added; Alikita skill text completed.
+- 2026-11-29: Finn, Norton Haig, Williams and Melissa pages added.
