@@ -21,8 +21,6 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 | To do | 26 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
-[Basilisk](transcendence/basilisk.md) is **Done**, but the grid slot isn't confirmed yet (possibly row 1, column 7). Basilisk is one of the 27 unnamed slots below. The other 26 are to do.
-
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
 
 | Row | Column | Hero or portrait | Status |
@@ -33,7 +31,7 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 1 | 4 | [Mareia](transcendence/mareia.md) | Done |
 | 1 | 5 | [Oscar](transcendence/oscar.md) | Done |
 | 1 | 6 | [Madeleine](transcendence/madeleine.md) | Done |
-| 1 | 7 | Smooth green helmet or mask (possibly Basilisk) | To confirm |
+| 1 | 7 | [Basilisk](transcendence/basilisk.md) | Done |
 | 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done |
 | 2 | 1 | [Vespera](transcendence/vespera.md) | Done |
 | 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done |

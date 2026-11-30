@@ -10,7 +10,7 @@ _Last updated: 2026-11-29_
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Answer open questions Q1–Q9 and Q12–Q14 in `reference/open-questions.md`.
+- Answer open questions Q1–Q9, Q12 and Q13 in `reference/open-questions.md`.
 - Document the remaining Transcendence heroes: 26 to do (see `heroes/tracker.md`).
 
 ## Blocked

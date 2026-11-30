@@ -21,7 +21,6 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (no hidden scroll text) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
-| Q14 | 2026-11-29 | Hero grid | Is the **row 1, column 7** portrait (smooth green helmet or mask) Basilisk? | Transcendence hero grid |
 
 ## Answered
 
@@ -29,3 +28,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 |---|---|---|---|---|
 | Q10 | 2026-11-29 | Are the Transcendence hero grid screenshots from the Hero Document or the player's own hero list? | They show the list of current Transcendence heroes in the game, used to track which heroes still need documenting. | `heroes/tracker.md`, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q11 | 2026-11-29 | Why are some portraits in the hero grid dimmed and others bright? | Dimmed heroes are ones the player has never made at any point. | Glossary, `process-screenshots` skill (Learned rules), `STATUS.md` |
+| Q14 | 2026-11-29 | Is the row 1, column 7 portrait in the Transcendence hero grid Basilisk? | Yes. | `heroes/tracker.md`, `STATUS.md` |
