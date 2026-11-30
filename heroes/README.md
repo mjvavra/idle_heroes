@@ -4,6 +4,8 @@ One file per hero at `heroes/<faction>/<hero-name>.md`, copied from [_TEMPLATE.m
 
 See the [documentation tracker](tracker.md) for which heroes still need a page.
 
+Hero pages show each hero at **10 Star**, before Void Imprints and other upgrades. See the [hero progression overview](../systems/hero-progression.md).
+
 ## Index
 | Hero | Faction | Role | Last updated |
 |---|---|---|---|

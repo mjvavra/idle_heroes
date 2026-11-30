@@ -26,6 +26,7 @@ This repo stores information about the mobile game **Idle Heroes**: the player's
 
 The player is documenting heroes' base skills first.
 - Hero pages hold game information only: faction, class, skill text copied word for word from the in-game **Hero Document** (including unlock tier and effect definitions), and the Document's reference stats at max level and tier.
+- The documented skill text and reference stats are the **10 Star** version of each hero. Void Imprints, Tree of Origin, Destiny Transition and other upgrades change skills and stats on top of that (see `systems/hero-progression.md`). Don't assume a hero page shows everything an upgraded copy can do.
 - The player's own heroes (actual level, tier, stats, gear) go in `account/roster.md`. That data comes from their own hero screens, never from the Hero Document.
 - When advising, compare the player's copy (roster) with the reference stats and the skills locked by tier (hero page). For example, a hero below Tier 6 doesn't have their Tier 6 skill yet.
 - Keep analysis in its own section marked unverified, apart from the copied skill text.

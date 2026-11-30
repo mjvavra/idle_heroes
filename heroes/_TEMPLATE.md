@@ -14,7 +14,7 @@ sources:        # links or "personal testing"
 One or two sentences: what this hero does and why you'd build them.
 
 ## Reference stats (Hero Document)
-Stats shown in the in-game Hero Document at max level and tier. Compare against your own copy in the [roster](../../account/roster.md).
+Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md). Compare against your own copy in the [roster](../../account/roster.md).
 
 | Level | Tier | Power | HP | Attack | Armor | Speed |
 |---|---|---|---|---|---|---|

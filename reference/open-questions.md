@@ -28,6 +28,9 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q21 | 2026-11-29 | Combat | Does **"current Max. HP"** mean current HP or Max HP? | Luna: Devastating Ivory Beam; Aylamak: Bullet Dance |
 | Q22 | 2026-11-29 | Hero screen | What is the **green book-and-pen button** beside Xia in the Hero Document? No other hero's info page captured on 2026-11-29 shows it. | Xia info page |
 | Q23 | 2026-11-29 | Combat | Does **"overspilt Energy"** mean Energy above 100? | Jahra: Star Stream |
+| Q24 | 2026-11-29 | Progression | What **order** do the upgrade systems unlock in, and what does each require? | Player's list of upgrade systems |
+| Q25 | 2026-11-29 | Progression | What is **Nirvana**, and is it required before a hero can use Star Souls? | Player's list of upgrade systems |
+| Q26 | 2026-11-29 | Progression | Is the **Transition Temple** part of Destiny Transition, and does it boost all heroes or only certain ones? | Player's list of upgrade systems |
 
 ## Answered
 

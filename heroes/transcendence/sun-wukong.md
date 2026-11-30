@@ -16,7 +16,7 @@ A Transcendence Warrior who switches between two modes depending on his HP. In *
 > Game rule: you can't put more than one Transcendence hero with the same name in a lineup.
 
 ## Reference stats (Hero Document)
-Stats shown in the in-game Hero Document at max level and tier, captured 2026-11-24. Compare against your own copy in the [roster](../../account/roster.md).
+Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-11-24. Compare against your own copy in the [roster](../../account/roster.md).
 
 | Level | Tier | Power | HP | Attack | Armor | Speed |
 |---|---|---|---|---|---|---|

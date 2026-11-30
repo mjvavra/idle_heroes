@@ -10,7 +10,8 @@ _Last updated: 2026-11-29_
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q23 in `reference/open-questions.md`.
+- Document the upgrade systems listed in `systems/hero-progression.md`.
+- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q26 in `reference/open-questions.md`.
 - Finish the last Transcendence hero: Xia's Tier 6 skill (see `heroes/tracker.md`).
 
 ## Blocked
@@ -26,3 +27,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: Geester, Aylamak, Elena, Vulcan, Aranea and Azrael pages added; Natalia completed; all confirmed complete.
 - 2026-11-29: Mockman, Freya and Holmes Young pages added.
 - 2026-11-29: Eos, Aspen, Vesa, Jahra, Asmodel, Halora and Xia pages added; Q15 answered from Aspen's text.
+- 2026-11-29: Hero progression overview added; hero pages labeled as 10 Star.
