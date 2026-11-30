@@ -19,7 +19,7 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 | Done | 9 |
 | Partial | 1 (Alikita) |
 | To do | 28 |
-| **Total seen in the grid** | **38 or more** (row 5 is only captured up to column 6) |
+| **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
 [Alikita](transcendence/alikita.md) is **Partial** (skill text missing). The grid slot isn't identified yet, so Alikita is one of the 29 unnamed slots below. The other 28 are to do.
 
@@ -65,7 +65,6 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 5 | 4 | White and gold beaked helmet | To do |
 | 5 | 5 | Red face, white hair | To do |
 | 5 | 6 | White hair, blue veil over the lower face | To do |
-| 5 | 7–8 | Not captured | Unknown |
 
 ## Other factions
 
