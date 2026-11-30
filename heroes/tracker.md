@@ -16,9 +16,9 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 28 |
+| Done | 31 |
 | Partial | 0 |
-| To do | 10 |
+| To do | 7 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
@@ -53,9 +53,9 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done |
 | 4 | 3 | [Aranea](transcendence/aranea.md) | Done |
 | 4 | 4 | [Azrael](transcendence/azrael.md) | Done |
-| 4 | 5 | Pale hat, glowing blue eyes, purple forehead mark | To do |
-| 4 | 6 | Blue and lilac hair, green eyes | To do |
-| 4 | 7 | Dark green hair, gold eyepiece | To do |
+| 4 | 5 | [Mockman](transcendence/mockman.md) | Done |
+| 4 | 6 | [Freya](transcendence/freya.md) | Done |
+| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done |
 | 4 | 8 | Blue face, gold mask with a dark circle | To do |
 | 5 | 1 | Blue and gold armored face, glowing blue eyes | To do |
 | 5 | 2 | Blonde hair, yellow-green eyes | To do |

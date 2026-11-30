@@ -16,14 +16,17 @@ See the [documentation tracker](tracker.md) for which heroes still need a page.
 | [Elena, Phantom Defier](transcendence/elena.md) | Transcendence | Priest: Mystical Veil dodge, healing, control removal, Tricks | 2026-11-29 |
 | [Erskor, The Darkstar Aberrant](transcendence/erskor.md) | Transcendence | Warrior: Star-Devouring Mark, chase-and-attacks, counterattacks | 2026-11-29 |
 | [Finn, Count of Nightmare](transcendence/finn.md) | Transcendence | Assassin: Nightmare Entanglement DoT, self-heal, Fear | 2026-11-29 |
+| [Freya, Mystic Fairy](transcendence/freya.md) | Transcendence | Ranger: team buffs, Mirage Pollen, Poison | 2026-11-29 |
 | [Gaggie, Chaosbound Spirit](transcendence/gaggie.md) | Transcendence | Warrior: Judgment countdowns, Taunt, counterattacks | 2026-11-29 |
 | [Geester, Mutated Fungus](transcendence/geester.md) | Transcendence | Assassin: Burn and Poison, Mutation Awakening | 2026-11-29 |
+| [Holmes Young, Star Alchemist](transcendence/holmes-young.md) | Transcendence | Mage: Poison, potions, Perceptual Disorder | 2026-11-29 |
 | [Ignacia, Weaver of Life](transcendence/ignacia.md) | Transcendence | Mage: Seed of Life stacks, follow-up attacks, burst | 2026-11-24 |
 | [Lethia, Priestess of the Beyond](transcendence/lethia.md) | Transcendence | Priest: marks, poison, ally buffs | 2026-11-24 |
 | [Luna, Cosmic Enforcer](transcendence/luna.md) | Transcendence | Assassin: form switching, Structural Breakdown, single-target burst | 2026-11-29 |
 | [Madeleine, Star-devouring Bloom](transcendence/madeleine.md) | Transcendence | Priest: shields, self-heal, stun | 2026-11-24 |
 | [Mareia, Purifying Tide](transcendence/mareia.md) | Transcendence | Mage: AoE, Stain, Freeze, control extension | 2026-11-24 |
 | [Melissa, Lady of Blossom Realm](transcendence/melissa.md) | Transcendence | Priest: ally buffs, control removal, shields, self-revive | 2026-11-29 |
+| [Mockman, Star Swordsman](transcendence/mockman.md) | Transcendence | Warrior: state switching, Taunt, chase-and-attacks | 2026-11-29 |
 | [Natalia, Doppelganger](transcendence/natalia.md) | Transcendence | Ranger: ally link, Attribute Reduction spread | 2026-11-29 |
 | [Norton Haig, King of Abysmal Sea](transcendence/norton-haig.md) | Transcendence | Warrior: anti-heal, Stun, buffs for healed allies | 2026-11-29 |
 | [Oscar, Equipoise Arbiter](transcendence/oscar.md) | Transcendence | Mage: AoE, Dazzle, Ordinance and Arbiter's Insight stacks | 2026-11-29 |
