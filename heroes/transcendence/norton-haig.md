@@ -44,8 +44,6 @@ When an enemy receives effect of being healed, deals (180% of Attack) damage to 
 
 Then, there is a 40% chance to **Stun** the target for 2 rounds and a 50% chance to inflict 1 layer of **Undercurrent** on the target.
 
-TODO: the popup fills the screen, so check whether it scrolls to more text.
-
 ### Passive: Arcane Waves (Tier 6 unlock)
 When an ally receives effect of being healed, additionally grants the ally **Howling Waves**, **Swirling Waves**, and a **Shield** equal to 200% of Attack:
 
@@ -55,8 +53,6 @@ When an ally receives effect of being healed, additionally grants the ally **How
 Effect definitions:
 
 - **Shield:** Skill effect. Offsets the Direct Damage and Damage Over Time received. It will disappear when the strength of the shield is 0. The shield strength caps at 100% of self HP.
-
-TODO: the popup fills the screen, so check whether it scrolls to more text.
 
 ## How they work (analysis, unverified in play)
 - **Enemy healing sets off Tier 4.** Each heal deals damage and can Stun and add Undercurrent.

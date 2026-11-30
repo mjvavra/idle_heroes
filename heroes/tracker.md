@@ -16,8 +16,8 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 15 |
-| Partial | 1 (Norton Haig: check whether two popups scroll) |
+| Done | 16 |
+| Partial | 0 |
 | To do | 22 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
@@ -37,7 +37,7 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done |
 | 2 | 3 | [Finn](transcendence/finn.md) | Done |
 | 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done |
-| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Partial |
+| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done |
 | 2 | 6 | [Williams](transcendence/williams.md) | Done |
 | 2 | 7 | [Melissa](transcendence/melissa.md) | Done |
 | 2 | 8 | [Alikita](transcendence/alikita.md) | Done |

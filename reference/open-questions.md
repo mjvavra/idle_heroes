@@ -19,10 +19,11 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q7 | 2026-11-24 | Hero screen | What are the **three orange tabs** on the right of the player's hero info panel (helmet, beast, star)? | Player's own Alikita screen |
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
-| Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (no hidden scroll text) |
+| Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (hidden text not ruled out, see Q17) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
 | Q15 | 2026-11-29 | Combat | Finn's Fear - Abyssal Gaze blocks **"basic skills"** and Crit. Does that mean basic attacks? (The game also calls the effect "Abyss Glaze" there.) | Finn: Whining, Twined by Pain |
 | Q16 | 2026-11-29 | Skills | What is a skill's **sublimation level**, and how is it raised? | Melissa: Shadow of Blossom Realm |
+| Q17 | 2026-11-29 | Skills | Do Erskor's **Relentless Devouring** (Tier 4) and **Starcrystal Claws** (Tier 6) popups have hidden text? The player reported none, but their spacing matches popups known to be cut off. | Erskor popups; compare Norton Haig's Arcane Waves before and after scrolling |
 
 ## Answered
 

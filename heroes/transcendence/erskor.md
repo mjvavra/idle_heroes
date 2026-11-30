@@ -46,7 +46,7 @@ Effect definitions:
 
 - **Astral Rupture:** Deals (500% of the target's Attack) damage to the target, ignoring 100% Armor, Damage Reduction, All-damage Reduction, Block, Dodge, and Crit Damage Resistance.
 
-*(The player confirmed the popup has no more text. None of the four popups defines **Star-Devouring Mark**.)*
+*(The player reported that the popup has no more text, but the screenshot layout suggests otherwise. See open question Q17. None of the four popups defines **Star-Devouring Mark**.)*
 
 ### Passive: Starcrystal Claws (Tier 6 unlock)
 Each time self chases and attacks or counterattacks through **Relentless Devouring**, gains 1 layer of **Devouring Power**.
