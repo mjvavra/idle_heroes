@@ -10,8 +10,8 @@ _Last updated: 2026-11-29_
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Answer open questions Q1–Q9, Q12, Q13 and Q15–Q17 in `reference/open-questions.md`.
-- Document the remaining Transcendence heroes: 22 to do, and recheck Erskor (Q17) (see `heroes/tracker.md`).
+- Answer open questions Q1–Q9, Q12, Q13, Q15 and Q16 in `reference/open-questions.md`.
+- Document the remaining Transcendence heroes: 22 to do (see `heroes/tracker.md`).
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.

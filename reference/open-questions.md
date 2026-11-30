@@ -19,11 +19,10 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q7 | 2026-11-24 | Hero screen | What are the **three orange tabs** on the right of the player's hero info panel (helmet, beast, star)? | Player's own Alikita screen |
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
-| Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (hidden text not ruled out, see Q17) |
+| Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (scrolled screenshots confirm there is no hidden text) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
 | Q15 | 2026-11-29 | Combat | Finn's Fear - Abyssal Gaze blocks **"basic skills"** and Crit. Does that mean basic attacks? (The game also calls the effect "Abyss Glaze" there.) | Finn: Whining, Twined by Pain |
 | Q16 | 2026-11-29 | Skills | What is a skill's **sublimation level**, and how is it raised? | Melissa: Shadow of Blossom Realm |
-| Q17 | 2026-11-29 | Skills | Do Erskor's **Relentless Devouring** (Tier 4) and **Starcrystal Claws** (Tier 6) popups have hidden text? The player reported none, but their spacing matches popups known to be cut off. | Erskor popups; compare Norton Haig's Arcane Waves before and after scrolling |
 
 ## Answered
 
@@ -32,3 +31,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q10 | 2026-11-29 | Are the Transcendence hero grid screenshots from the Hero Document or the player's own hero list? | They show the list of current Transcendence heroes in the game, used to track which heroes still need documenting. | `heroes/tracker.md`, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q11 | 2026-11-29 | Why are some portraits in the hero grid dimmed and others bright? | Dimmed heroes are ones the player has never made at any point. | Glossary, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q14 | 2026-11-29 | Is the row 1, column 7 portrait in the Transcendence hero grid Basilisk? | Yes. | `heroes/tracker.md`, `STATUS.md` |
+| Q17 | 2026-11-29 | Do Erskor's Relentless Devouring and Starcrystal Claws popups have hidden text? | No. Both scroll, but only to blank space. | Erskor, `process-screenshots` skill (Learned rules), `STATUS.md` |
