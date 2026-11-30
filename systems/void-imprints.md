@@ -1,9 +1,9 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29
-last_updated: 2026-11-29
-sources: in-game screenshots (personal), player's description
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30
+last_updated: 2026-11-30
+sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
 
 # Void Imprints
@@ -60,7 +60,21 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Alikita](../heroes/transcendence/alikita.md) | All 4 |
 
 ## Costs
-TODO
+Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.
+
+### Void Imprint ranks (V1–V4)
+Unlocking each rank requires 1× 10★ copy of the hero and **Stellar** currency. The four ranks appear to correspond to progressively deeper sections of the 16-node path.
+
+| Rank | Stellar cost |
+|---|---|
+| V1 | 138,630 |
+| V2 | 587,610 |
+| V3 | 1,458,390 |
+| V4 | 2,750,070 |
+
+**Total Stellar to V4:** ~4,935,000
+
+V4 is also the prerequisite for unlocking the [Tree of Origin](tree-of-origin.md).
 
 ## Analysis (unverified in play)
 - **Choosable imprints at level 10:** Armor, Armor Break and Precision all give 10 times their menu value. If the others scale the same way, level 10 would give Block 70%, Control Immunity 35%, Damage Reduction 35%, Crit 35%, Crit Damage 60%, Holy Damage 30% and Skill Damage 100%. Those seven are **not confirmed**.

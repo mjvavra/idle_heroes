@@ -9,10 +9,11 @@ _Last updated: 2026-11-30_
 - Documenting upgrade systems for Alikita (Void Imprints done; Tree of Origin done today).
 
 ## Next
-- Document Destiny Transition for Alikita (screenshots pending).
+- Send Destiny Transition screenshots for Alikita to capture exact skill changes per rank.
+- Confirm Temple Blessing / Transition Temple (see Q26).
 - Continue Void Imprints for other heroes.
 - Send roster screenshots for comparison against reference stats.
-- Answer open questions Q1–Q9, Q12, Q13, Q18–Q26, Q28, Q30–Q32 in `reference/open-questions.md`.
+- Answer open questions Q1–Q9, Q12, Q13, Q18–Q23, Q28, Q30–Q32 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -32,3 +33,4 @@ _Last updated: 2026-11-30_
 - 2026-11-29: Xia completed; base skills documented for all 38 Transcendence heroes.
 - 2026-11-29: Void Imprints page added; Alikita's Void Imprint skills and all 16 nodes captured.
 - 2026-11-30: Tree of Origin page added; Alikita's 12 sublimation effects (Pure/Deep/Noble × 4 skills) and Noble Core of Origin captured. Q16 answered.
+- 2026-11-30: Void Imprint V1–V4 costs, Tree of Origin level progression, and Destiny Transition page added from web research (hekym.github.io/ih-tool, unverified). Q24, Q25, Q26 answered (unverified). Unlock order documented.

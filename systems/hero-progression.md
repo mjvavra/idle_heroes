@@ -14,15 +14,29 @@ The ways a hero can be upgraded, as described by the player. Each system gets it
 ## Base level: 10 Star
 Each documented Transcendence hero can be leveled up to **10 Star**. The [hero pages](../heroes/README.md) show heroes at 10 Star, so their skill text and reference stats **don't include any of the upgrades below**.
 
+## Unlock order (unverified — from hekym.github.io/ih-tool, 2026-11-30)
+
+The systems unlock sequentially. Each step requires completing the previous one:
+
+1. **10 Star** → base hero at max level and tier
+2. **Void Imprints V1–V4** → requires 10★ hero + Stellar; each rank needs 1 additional 10★ copy
+3. **Tree of Origin T1–T120** → requires V4 Void Imprints; costs Stellar + Essence; unlocks at max
+4. **Destiny Transition D1–D6** → requires Tree of Origin at T120; D6 is called **Nirvana**
+5. **Star Souls** → appears to require D6 Nirvana
+6. **Ascension Enhancement (+5–+20)** → levels 335–350; costs Spirit + Gold (may be independent)
+
+**Temple Blessing** (Lv 1–22) is a separate system and may be what the player calls "Transition Temple" (see Q26).
+
 ## Upgrade systems
 
 | System | Upgrades skills? | Adds stats? | Other effects | Page |
 |---|---|---|---|---|
-| **Void Imprints** | Yes, enhances all 4 skills | Yes, including 3 choosable stat boosts | | [Void Imprints](void-imprints.md) |
-| **Tree of Origin** | Yes, 3 sublimation levels per skill (Pure/Deep/Noble) | Yes, raises level cap; stat boosts via Core of Origin | Equip a **Core of Origin** for a passive proc effect | [Tree of Origin](tree-of-origin.md) |
-| **Destiny Transition** | Yes, enhances certain skills | TODO | Adds additional effects | TODO |
-| **Transition Temple** | TODO | Yes, depending on how far you are into the temple | | TODO |
-| **Star Souls** | TODO | Yes | Give additional abilities. Added to a hero that is **Nirvana** (see open question Q25) | TODO |
+| **Void Imprints** | Yes, enhances all 4 skills | Yes, including 3 choosable stat boosts | 4 ranks (V1–V4); requires 10★ copies + Stellar | [Void Imprints](void-imprints.md) |
+| **Tree of Origin** | Yes, 3 sublimation levels per skill (Pure/Deep/Noble) | Yes, raises level cap; stat boosts via Core of Origin | Requires V4; equip a **Core of Origin**; unlocks Destiny Transition at T120 | [Tree of Origin](tree-of-origin.md) |
+| **Destiny Transition** | Yes (TODO: which skills) | Yes (TODO) | 6 ranks (D1 Origin → D6 Nirvana); requires T120 Tree of Origin | [Destiny Transition](destiny-transition.md) |
+| **Star Souls** | TODO | Yes | Requires D6 Nirvana (unverified) | TODO |
+| **Temple Blessing** | No | Yes | Lv 1–22; may be what the player calls "Transition Temple" (see Q26) | TODO |
+| **Ascension Enhancement** | No | Yes | +5 to +20; levels 335–350 | TODO |
 | **Equipment** | TODO | TODO | | TODO |
 | **Artifacts** | TODO | TODO | | [Artifacts](../artifacts/README.md) |
 | **Soul Stones** | TODO | TODO | | TODO |
@@ -33,4 +47,4 @@ Each documented Transcendence hero can be leveled up to **10 Star**. The [hero p
 - Comparing raw stats on the player's copy with the 10 Star reference stats isn't useful. Compare which upgrades each hero has.
 
 ## Still unknown
-TODO: levels, costs, requirements, unlock order and exact effects of every system above.
+Exact skill changes from Destiny Transition; Temple Blessing details; Star Souls cost and effects; Hero Enabling.
