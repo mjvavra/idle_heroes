@@ -6,12 +6,12 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-29_
 
 ## Now
-- Documenting hero base skills from the in-game Hero Document (31 of 38 Transcendence heroes done).
+- Documenting hero base skills from the in-game Hero Document (37 of 38 Transcendence heroes done).
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Answer open questions Q1–Q9, Q12, Q13, Q15, Q16 and Q18–Q21 in `reference/open-questions.md`.
-- Document the remaining Transcendence heroes: 7 to do (see `heroes/tracker.md`).
+- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q23 in `reference/open-questions.md`.
+- Finish the last Transcendence hero: Xia's Tier 6 skill (see `heroes/tracker.md`).
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -25,3 +25,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: Luna, Patricia, Yorhm Tum, Gaggie, Betty and Natalia pages added.
 - 2026-11-29: Geester, Aylamak, Elena, Vulcan, Aranea and Azrael pages added; Natalia completed; all confirmed complete.
 - 2026-11-29: Mockman, Freya and Holmes Young pages added.
+- 2026-11-29: Eos, Aspen, Vesa, Jahra, Asmodel, Halora and Xia pages added; Q15 answered from Aspen's text.

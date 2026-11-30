@@ -36,7 +36,7 @@ Effect definitions:
 
 - **Mystical Veil:** Skill effect. Grants the target **Shadow Lurk**, with each layer increasing the chance of **Shadow Lurk** by 15%, up to 3 layers. Deducts 1 layer after dodge is triggered.
 - **Shadow Lurk:** Skill effect. Dodges active skills or basic attacks.
-- **Fear - Abyssal Gaze:** Control effect: Fear. Heroes inflicted with Abyss Glaze are unable to release their basic skills and Crit. *("Abyss Glaze" and "basic skills" are the game's wording. See open question Q15.)*
+- **Fear - Abyssal Gaze:** Control effect: Fear. Heroes inflicted with Abyss Glaze are unable to release their basic skills and Crit. *("Abyss Glaze" and "basic skills" are the game's wording. [Aspen's](aspen.md) text for the same effect says "Abyss Gaze" and "basic attacks".)*
 
 ### Passive: Pitch Black (Tier 2 unlock)
 Changes the basic attack to: Deals (800% of Attack) damage to 1 enemy and reduces their effect of being healed by 40% for 2 rounds. Meanwhile, grants 1 layer of **Mystical Veil** to allies with the least layers of **Mystical Veil**, and restores (320% of Attack) HP for them.

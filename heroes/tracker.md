@@ -16,9 +16,9 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 31 |
-| Partial | 0 |
-| To do | 7 |
+| Done | 37 |
+| Partial | 1 (Xia: Tier 6 skill missing) |
+| To do | 0 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
@@ -56,13 +56,13 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 4 | 5 | [Mockman](transcendence/mockman.md) | Done |
 | 4 | 6 | [Freya](transcendence/freya.md) | Done |
 | 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done |
-| 4 | 8 | Blue face, gold mask with a dark circle | To do |
-| 5 | 1 | Blue and gold armored face, glowing blue eyes | To do |
-| 5 | 2 | Blonde hair, yellow-green eyes | To do |
-| 5 | 3 | Pink hair, dark forehead mark | To do |
-| 5 | 4 | White and gold beaked helmet | To do |
-| 5 | 5 | Red face, white hair | To do |
-| 5 | 6 | White hair, blue veil over the lower face | To do |
+| 4 | 8 | [Eos](transcendence/eos.md) | Done |
+| 5 | 1 | [Aspen](transcendence/aspen.md) | Done |
+| 5 | 2 | [Vesa](transcendence/vesa.md) | Done |
+| 5 | 3 | [Jahra](transcendence/jahra.md) | Done |
+| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done |
+| 5 | 5 | [Halora](transcendence/halora.md) | Done |
+| 5 | 6 | [Xia](transcendence/xia.md) | Partial |
 
 ## Other factions
 

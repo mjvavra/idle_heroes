@@ -61,7 +61,7 @@ Doom Terminator - Vulcan can gain layers of Charged Energy at any time:
 
 When the cap of any Charged Energy is reached, increases self Attack by 10% for 2 rounds, removes 2 random debuffs from self, and gains immunity to **Fear** for 2 rounds.
 
-- **Fear:** Control effect. Target with Fear are unable to release their basic skills. *(See open question Q15.)*
+- **Fear:** Control effect. Target with Fear are unable to release their basic skills. *([Aspen's](aspen.md) text for Fear says "basic attacks".)*
 
 ## How they work (analysis, unverified in play)
 - **The kit depends on Tier 6**, the only skill shown that generates Charged Energy.

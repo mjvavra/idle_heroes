@@ -9,18 +9,23 @@ See the [documentation tracker](tracker.md) for which heroes still need a page.
 |---|---|---|---|
 | [Alikita, Infinite Era](transcendence/alikita.md) | Transcendence | Mage: AoE, Attribute Reduction, buff conversion | 2026-11-29 |
 | [Aranea, Bloodtide Queen](transcendence/aranea.md) | Transcendence | Priest: team healing, Black Kindling, Holy Damage buff | 2026-11-29 |
+| [Asmodel, the Dauntless](transcendence/asmodel.md) | Transcendence | Warrior: ally protection, Revenge stacks | 2026-11-29 |
+| [Aspen, Lord of Fear](transcendence/aspen.md) | Transcendence | Warrior: Fear, finishing damage, boss damage | 2026-11-29 |
 | [Aylamak, Hyperspace Hunter](transcendence/aylamak.md) | Transcendence | Warrior: Block, counterattacks, Stun, ally shields | 2026-11-29 |
 | [Azrael, Lord of Death](transcendence/azrael.md) | Transcendence | Assassin: Soul Castigation, Curse of Doomsday, revival | 2026-11-29 |
 | [Basilisk, Ironcore Mecha](transcendence/basilisk.md) | Transcendence | Ranger: Speed stealing, Corrosive Code, Kinetic Destruction | 2026-11-29 |
 | [Betty, Therapist of Blood](transcendence/betty.md) | Transcendence | Mage: Twine control, Bleed, Max HP damage | 2026-11-29 |
 | [Elena, Phantom Defier](transcendence/elena.md) | Transcendence | Priest: Mystical Veil dodge, healing, control removal, Tricks | 2026-11-29 |
+| [Eos, The Sun Devourer](transcendence/eos.md) | Transcendence | Mage: AoE Burn, Dazzle, Energy punishment | 2026-11-29 |
 | [Erskor, The Darkstar Aberrant](transcendence/erskor.md) | Transcendence | Warrior: Star-Devouring Mark, chase-and-attacks, counterattacks | 2026-11-29 |
 | [Finn, Count of Nightmare](transcendence/finn.md) | Transcendence | Assassin: Nightmare Entanglement DoT, self-heal, Fear | 2026-11-29 |
 | [Freya, Mystic Fairy](transcendence/freya.md) | Transcendence | Ranger: team buffs, Mirage Pollen, Poison | 2026-11-29 |
 | [Gaggie, Chaosbound Spirit](transcendence/gaggie.md) | Transcendence | Warrior: Judgment countdowns, Taunt, counterattacks | 2026-11-29 |
 | [Geester, Mutated Fungus](transcendence/geester.md) | Transcendence | Assassin: Burn and Poison, Mutation Awakening | 2026-11-29 |
+| [Halora, Scarlet Queen](transcendence/halora.md) | Transcendence | Ranger: AoE Bleed, Crit Damage debuff, team damage buff | 2026-11-29 |
 | [Holmes Young, Star Alchemist](transcendence/holmes-young.md) | Transcendence | Mage: Poison, potions, Perceptual Disorder | 2026-11-29 |
 | [Ignacia, Weaver of Life](transcendence/ignacia.md) | Transcendence | Mage: Seed of Life stacks, follow-up attacks, burst | 2026-11-24 |
+| [Jahra, Star Wing](transcendence/jahra.md) | Transcendence | Mage: Petrify and Freeze control, Energy stacking | 2026-11-29 |
 | [Lethia, Priestess of the Beyond](transcendence/lethia.md) | Transcendence | Priest: marks, poison, ally buffs | 2026-11-24 |
 | [Luna, Cosmic Enforcer](transcendence/luna.md) | Transcendence | Assassin: form switching, Structural Breakdown, single-target burst | 2026-11-29 |
 | [Madeleine, Star-devouring Bloom](transcendence/madeleine.md) | Transcendence | Priest: shields, self-heal, stun | 2026-11-24 |
@@ -34,7 +39,9 @@ See the [documentation tracker](tracker.md) for which heroes still need a page.
 | [Sun Wukong, Great Sage](transcendence/sun-wukong.md) | Transcendence | Warrior: two modes, team shields or Divine Retribution, Fragile | 2026-11-24 |
 | [Sylvie, Cosmic Speedster](transcendence/sylvie.md) | Transcendence | Warrior: shield tank, taunt, team shields | 2026-11-24 |
 | [Umbrion, Void Executor](transcendence/umbrion.md) | Transcendence | Assassin: anti-Mage and anti-Priest, armor-ignoring damage | 2026-11-29 |
+| [Vesa, Fairy Queen](transcendence/vesa.md) | Transcendence | Priest: team healing, shields, crit protection | 2026-11-29 |
 | [Vespera, Stygian Twilight](transcendence/vespera.md) | Transcendence | Priest: Lethal Incense debuff, team buffs, Stygian Mark | 2026-11-24 |
 | [Vulcan, Doom Terminator](transcendence/vulcan.md) | Transcendence | Warrior: Charged Energy burst, Freeze, self-shield | 2026-11-29 |
 | [Williams, Roseheart Fanatic](transcendence/williams.md) | Transcendence | Ranger: Silence, Energy denial, burst | 2026-11-29 |
+| [Xia, Sword Flash](transcendence/xia.md) | Transcendence | Assassin: Armor-ignoring damage, dodge (Tier 6 TODO) | 2026-11-29 |
 | [Yorhm Tum, Lord of Sparkles](transcendence/yorhm-tum.md) | Transcendence | Assassin: lowest-HP burst, chase-and-attacks, Dodge | 2026-11-29 |

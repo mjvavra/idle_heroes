@@ -21,12 +21,13 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie, Sun Wukong, Natalia, Aranea and Azrael all raise it.) | Sylvie, Sun Wukong, Natalia, Aranea and Azrael skill text |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (scrolled screenshots confirm there is no hidden text) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
-| Q15 | 2026-11-29 | Combat | Finn's Fear - Abyssal Gaze blocks **"basic skills"** and Crit. Does that mean basic attacks? (The game also calls the effect "Abyss Glaze" there.) | Finn: Whining, Twined by Pain; Elena: Disdainful Tease; Vulcan's Fear definition |
 | Q16 | 2026-11-29 | Skills | What is a skill's **sublimation level**, and how is it raised? | Melissa: Shadow of Blossom Realm |
 | Q18 | 2026-11-29 | Combat | Does Luna gain **Star Core Charge** in any way other than entering Alpha - Devastating Form (which stacks it to 3)? | Luna: not defined in any of the four popups |
-| Q19 | 2026-11-29 | Skills | What does the **"I"** at the end of some effect names mean (Starlit Beacon I, Breath of Sparkles I, Lethal Incense I)? Does it change with skill level? | Patricia, Yorhm Tum and Vespera skill text |
+| Q19 | 2026-11-29 | Skills | What does the **"I"** at the end of some effect names mean (Starlit Beacon I, Breath of Sparkles I, Lethal Incense I)? Does it change with skill level? | Patricia, Yorhm Tum, Vespera and Eos skill text |
 | Q20 | 2026-11-29 | Combat | Does Betty's **Blood Binding - Twine** stop active skills? Its definition leaves them out, but the general Twine definition includes them. | Betty: Scarlet Therapy and Doomed Death |
 | Q21 | 2026-11-29 | Combat | Does **"current Max. HP"** mean current HP or Max HP? | Luna: Devastating Ivory Beam; Aylamak: Bullet Dance |
+| Q22 | 2026-11-29 | Hero screen | What is the **green book-and-pen button** beside Xia in the Hero Document? No other hero's info page captured on 2026-11-29 shows it. | Xia info page |
+| Q23 | 2026-11-29 | Combat | Does **"overspilt Energy"** mean Energy above 100? | Jahra: Star Stream |
 
 ## Answered
 
@@ -36,3 +37,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q11 | 2026-11-29 | Why are some portraits in the hero grid dimmed and others bright? | Dimmed heroes are ones the player has never made at any point. | Glossary, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q14 | 2026-11-29 | Is the row 1, column 7 portrait in the Transcendence hero grid Basilisk? | Yes. | `heroes/tracker.md`, `STATUS.md` |
 | Q17 | 2026-11-29 | Do Erskor's Relentless Devouring and Starcrystal Claws popups have hidden text? | No. Both scroll, but only to blank space. | Erskor, `process-screenshots` skill (Learned rules), `STATUS.md` |
+| Q15 | 2026-11-29 | Does "basic skills" in Fear and Fear - Abyssal Gaze mean basic attacks? | Yes. Aspen's in-game text for the same effects says "basic attacks" (and spells it "Abyss Gaze"). | Finn, Elena, Vulcan |
