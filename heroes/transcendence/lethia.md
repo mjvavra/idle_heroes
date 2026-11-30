@@ -3,7 +3,7 @@ name: Priestess of the Beyond - Lethia
 faction: Transcendence
 class: Priest
 role: Debuffer / poison DoT damage / ally buffer (based on skill text)
-patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal)
 ---
@@ -124,6 +124,54 @@ Noble Core of Origin (Priestess of the Beyond - Lethia): +12.0% Attack, +18.0% H
 Core Liberation (Lv: 3): When an ally with **Crimson Soul Pact** acts a total of 3 times, self Restores HP equal to 1500% of self Attack to 3 random allies and grants them a **Shield** equal to 1000% of self Attack.
 
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
+
+## Destiny Transition skills
+Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). D1–D5 Spiritual Pivot skills not yet captured. Whether the 3 levels in each Spiritual Pivot are all active at Lv 100 or a one-of-three choice is not confirmed — see Q37.
+
+### Transition Skill
+When an ally with **Crimson Soul Pact** takes damage, consumes 5 layers of **Transition Power** to deal (1500% of Attack) damage to enemies with **Wailing Soul Mark**. Cannot be released if there is insufficient **Transition Power**.
+
+### Spiritual Pivot · Phantom Dawn
+Governs how **Transition Power** is generated.
+
+| Level | Effect |
+|---|---|
+| 1 | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 3 | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+
+### Spiritual Pivot · Glowed Glory
+| Level | Effect |
+|---|---|
+| 1 | Additionally reduces all enemies' Armor by 15% and Damage Reduction by 10% for 2 rounds. |
+| 2 | Additionally deals damage equal to 15% of the target's Max. HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
+| 3 | Additionally deals damage equal to 30% of the target's lost HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
+
+### Spiritual Pivot · Acheron Barque
+| Level | Effect |
+|---|---|
+| 1 | Additionally reduces Speed of targets with **Wailing Soul Mark** by 50 for 2 rounds. |
+| 2 | Additionally reduces Damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+| 3 | Additionally reduces Control Immunity of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+
+### Spiritual Pivot · Comet Hop
+| Level | Effect |
+|---|---|
+| 1 | Additionally reduces the front-line enemies' Energy by 25. |
+| 2 | Additionally deals (2000% of Attack) damage to back-line enemies 1 time. |
+| 3 | Additionally reduces All-damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+
+### Spiritual Pivot · Sun Halo
+| Level | Effect |
+|---|---|
+| 1 | Additionally increases All Damage Dealt by targets with **Crimson Soul Pact** by 15% for 2 rounds. |
+| 2 | Additionally restores all allies' (1200% of Attack) HP. |
+| 3 | Additionally increases self Speed by 100 for 2 rounds. |
+
+### Spiritual Pivot · Moon Abyss
+Replaces the Transition Skill with an enhanced version. Text stitched from two scrolled screenshots.
+
+Changes the Transition Skill to: When an ally with **Crimson Soul Pact** takes damage, and self has 5 or more layers of **Transition Power**, deals (1800% of Attack) damage to targets with **Wailing Soul Mark** and gains 1 layer of **Spiritual Surge** (up to 5 layers). When self has 12 layers of **Transition Power**, consumes all **Transition Power**, and for every 1 layer of **Spiritual Surge** self has, activates the following effect once: consumes 1 layer of **Spiritual Surge**, if self's HP is no less than 70%, deducts 10% of self's HP and gains a **Shield** equal to 15% of self's Max. HP; if this hero's HP is less than 70%, restores HP equal to 10% of self's Max. HP and increases self's Damage Reduction by 10% for 2 rounds.
 
 ## How she works (analysis, unverified in play)
 - **Marks drive everything.** Her basic attack, her active skill's poison, and the Pact reflection all target marked enemies. The marks go on the enemy with the highest Attack, the highest Speed and the lowest HP, which usually means their main damage dealer, their fastest hero and a near-dead target.
