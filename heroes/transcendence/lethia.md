@@ -82,7 +82,30 @@ Passive Skill: At the beginning of each battle, self gains **Crimson Soul Pact**
 ## Tree of Origin skills
 Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
 
-Note: skill popups within the Tree of Origin show values at **Pure sublimation level** (the first unlock), not the base Void Imprint values — see Q32.
+Note: Entering the Tree of Origin gives each skill a **base upgrade** before any sublimation unlocks. The in-tree popup shows these base-upgraded values — not the Void Imprint values and not any sublimation level. See Q32.
+
+### Void Imprint vs. Tree of Origin (base upgrade)
+Captured from in-tree skill popups, 2026-11-30.
+
+| Skill | Value | Void Imprint | ToO base |
+|---|---|---|---|
+| Dream's End · Soul Requiem | Main damage | 3500% | 5000% |
+| Dream's End · Soul Requiem | Wailing Soul Mark Poison | 20% Max HP | 25% Max HP |
+| Dream's End · Soul Requiem | Wailing Soul Mark additional direct hit | 20% Max HP | — (not in ToO popup) |
+| Dream's End · Soul Requiem | Soul Bewitchment chance | 60% | 70% |
+| Dream's End · Soul Requiem | Soul Bewitchment damage | 3000% | 4000% |
+| Spirit Butterfly's Bloom | Basic attack damage | 800% | 1000% |
+| Spirit Butterfly's Bloom | Wailing Soul Mark bonus | 2000% | 2500% |
+| Spirit Butterfly's Bloom | HP restore | 25% lost HP | 30% lost HP |
+| Lament of the Sunken Abyss | Crimson Soul Pact damage reflection | 75% | 85% |
+| Lament of the Sunken Abyss | Poison damage | 600% target Atk | 1000% target Atk |
+| Lament of the Sunken Abyss | Wailing Soul Mark Damage Reduction | −25% | −30% |
+| Lament of the Sunken Abyss | Wailing Soul Mark healing reduction | −40% | −50% |
+| Lament of the Sunken Abyss | DoT proc chance | 70% | 80% |
+| Lament of the Sunken Abyss | DoT proc damage | 1500% | 2000% |
+| Embrace of the Beyond | Shield (condition 1, ally HP ≥ 70%) | 10% ally Max HP | 20% ally Max HP |
+| Embrace of the Beyond | Crimson Soul Pact Attack bonus | +25% | +30% |
+| Embrace of the Beyond | Crimson Soul Pact Healing bonus | +40% | +50% |
 
 Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
 

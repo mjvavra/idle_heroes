@@ -94,7 +94,26 @@ Passive Skill: Each time self chases and attacks or counterattacks through **Rel
 ## Tree of Origin skills
 Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
 
-Note: skill popups within the Tree of Origin show values at **Pure sublimation level** (the first unlock), not the base Void Imprint values — see Q32.
+Note: Entering the Tree of Origin gives each skill a **base upgrade** before any sublimation unlocks. The in-tree popup shows these base-upgraded values — not the Void Imprint values and not any sublimation level. See Q32.
+
+### Void Imprint vs. Tree of Origin (base upgrade)
+Captured from in-tree skill popups, 2026-11-30.
+
+| Skill | Value | Void Imprint | ToO base |
+|---|---|---|---|
+| Starburn Annihilation | Main damage | 2000% | 3000% |
+| Starburn Annihilation | Star-Devouring Mark bonus damage | 2000% | 3000% |
+| Starburn Annihilation | Star-Devouring Mark Max HP damage | 20% | 30% |
+| Piercing Stinger | Basic attack damage | 800% | 1000% |
+| Piercing Stinger | Star-Devouring Mark Max HP hit | 8% | 10% |
+| Piercing Stinger | Burn DoT | 6% Max HP | 8% Max HP |
+| Relentless Devouring | Chase damage | 400% | 500% |
+| Relentless Devouring | Chase Star-Devouring Mark Max HP | 10% | 12% |
+| Relentless Devouring | Counterattack damage | 800% | 1000% |
+| Relentless Devouring | Astral Rupture damage | 750% target Atk | 1000% target Atk |
+| Starcrystal Claws | Devouring Power (5 layers) Control Immunity | +12% | +15% |
+| Starcrystal Claws | Devouring Power (5 layers) damage bonus | +15% | +20% |
+| Starcrystal Claws | Devouring Power DR per hit (cap) | +4% (up to 12%) | +5% (up to 15%) |
 
 Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
 

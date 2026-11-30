@@ -97,7 +97,32 @@ When being killed, inflicts **Authority Manipulation** on all enemies 2 time and
 ## Tree of Origin skills
 Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
 
-Note: skill popups within the Tree of Origin show values at **Pure sublimation level** (the first unlock), not the base Void Imprint values — see Q32.
+Note: Entering the Tree of Origin gives each skill a **base upgrade** before any sublimation unlocks. The in-tree popup shows these base-upgraded values — not the Void Imprint values and not any sublimation level. See Q32.
+
+### Void Imprint vs. Tree of Origin (base upgrade)
+Captured from in-tree skill popups, 2026-11-30.
+
+| Skill | Value | Void Imprint | ToO base |
+|---|---|---|---|
+| Law of Infinite Era | Main damage (×2) | 660% | 800% |
+| Law of Infinite Era | Extra damage per hit | 500% | 600% |
+| Law of Infinite Era | Extra damage per debuff | 500% | 600% |
+| Collapse Befalling | Basic attack damage | 660% | 800% |
+| Collapse Befalling | Data Destruction Attack | −12% | −15% |
+| Collapse Befalling | Data Destruction Damage Reduction | −8% | −10% |
+| Collapse Befalling | Data Destruction Speed | −20 | −25 |
+| Collapse Befalling | Data Destruction Energy | −30 | −40 |
+| Collapse Befalling | Data Destruction Armor | −15% | −18% |
+| Collapse Befalling | Data Destruction Crit | −10% | −12% |
+| Collapse Befalling | Data Destruction Crit Damage | −20% | −25% |
+| Cataclysm Reshaping | Attribute Reductions transferred | 2 | 2 |
+| Cataclysm Reshaping | Allies debuffs taken from | 2 random | 3 random |
+| Cataclysm Reshaping | Structure Inversion on self | 4× | 6× |
+| Wipe Out | Authority Manipulation | 2× | 3× |
+| Wipe Out | Curse of Decay layers | 2 | 3 |
+| Wipe Out | Curse of Decay damage | 660% | 800% |
+| Wipe Out | Structure Inversion on allies | 2× | 3× |
+| Wipe Out | Allies' damage bonus | 15% | 20% |
 
 ### Active: Law of Infinite Era
 | Level | Effect |

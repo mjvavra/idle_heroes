@@ -20,6 +20,10 @@ From the in-game Help screen (captured 2026-11-30):
 > 3. Each skill has 3 sublimation effects to be unlocked sequentially, and the effects are also enhanced gradually.
 > 4. Core of Origin will be removed when the hero is regressed, disassembled or replaced. Only regression and replacement will return all of the invested materials of the Tree of Origin.
 
+## Skill base upgrade
+
+When a hero first uses the Tree of Origin, each of their 4 skills receives a **base upgrade** — a one-time values increase that happens before any sublimation is unlocked. The in-tree skill popup shows the skill at these base-upgraded values. This is a separate layer from Void Imprints (which came before) and from the Pure/Deep/Noble sublimations (which come after). See hero pages for the exact values per skill.
+
 ## Sublimation levels
 
 Each of a Transcendence hero's 4 skills (1 active + 3 passive) has 3 sublimation levels, unlocked in order:
