@@ -1,68 +1,70 @@
 ---
 name: Hero documentation tracker
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 sources: in-game Transcendence hero grid, captured 2026-11-29
 ---
 
 # Hero documentation tracker
 
-Which heroes still need a page. This tracks documentation only and says nothing about which heroes are owned.
+Which heroes still need documentation. This tracks documentation completeness only and says nothing about which heroes are owned.
 
-- **Done:** skill text and reference stats are complete.
-- **Partial:** there is a page, but something is missing.
-- **To do:** no page yet.
+## Documentation layers
+
+Each hero can be documented at up to four levels:
+
+| Layer | Column | Meaning |
+|---|---|---|
+| Base | **Base** | Skill text and reference stats at 10 Star. All 38 Transcendence heroes are Done. |
+| Void Imprints | **VI** | 4 enhanced skills + 16 stat nodes (requires screenshots of the maxed imprint path). |
+| Tree of Origin | **ToO** | 12 sublimation effects (Pure/Deep/Noble × 4 skills) + Core of Origin (requires screenshots). |
+| Destiny Transition | **DT** | Transition Skill + Spiritual Pivots + Moon Abyss; captured rank shown (D1–D6 Nirvana). |
+
+**Status values:** `Done` · `Partial` (page exists, something missing) · `—` (not yet captured)
 
 ## Transcendence
 
-| Status | Count |
-|---|---|
-| Done | 38 |
-| Partial | 0 |
-| To do | 0 |
-| **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
+| Row | Col | Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|---|---|
+| 1 | 1 | [Lethia](transcendence/lethia.md) | Done | Done | Done | D6 Nirvana |
+| 1 | 2 | [Erskor](transcendence/erskor.md) | Done | — | — | — |
+| 1 | 3 | [Umbrion](transcendence/umbrion.md) | Done | — | — | — |
+| 1 | 4 | [Mareia](transcendence/mareia.md) | Done | — | — | — |
+| 1 | 5 | [Oscar](transcendence/oscar.md) | Done | — | — | — |
+| 1 | 6 | [Madeleine](transcendence/madeleine.md) | Done | — | — | — |
+| 1 | 7 | [Basilisk](transcendence/basilisk.md) | Done | — | — | — |
+| 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done | — | — | — |
+| 2 | 1 | [Vespera](transcendence/vespera.md) | Done | — | — | — |
+| 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done | — | — | — |
+| 2 | 3 | [Finn](transcendence/finn.md) | Done | — | — | — |
+| 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done | — | — | — |
+| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done | — | — | — |
+| 2 | 6 | [Williams](transcendence/williams.md) | Done | — | — | — |
+| 2 | 7 | [Melissa](transcendence/melissa.md) | Done | — | — | — |
+| 2 | 8 | [Alikita](transcendence/alikita.md) | Done | Done | Done | — |
+| 3 | 1 | [Luna](transcendence/luna.md) | Done | — | — | — |
+| 3 | 2 | [Patricia](transcendence/patricia.md) | Done | — | — | — |
+| 3 | 3 | [Yorhm Tum](transcendence/yorhm-tum.md) | Done | — | — | — |
+| 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done | — | — | — |
+| 3 | 5 | [Betty](transcendence/betty.md) | Done | — | — | — |
+| 3 | 6 | [Natalia](transcendence/natalia.md) | Done | — | — | — |
+| 3 | 7 | [Geester](transcendence/geester.md) | Done | — | — | — |
+| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done | — | — | — |
+| 4 | 1 | [Elena](transcendence/elena.md) | Done | — | — | — |
+| 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done | — | — | — |
+| 4 | 3 | [Aranea](transcendence/aranea.md) | Done | — | — | — |
+| 4 | 4 | [Azrael](transcendence/azrael.md) | Done | — | — | — |
+| 4 | 5 | [Mockman](transcendence/mockman.md) | Done | — | — | — |
+| 4 | 6 | [Freya](transcendence/freya.md) | Done | — | — | — |
+| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | — | — | — |
+| 4 | 8 | [Eos](transcendence/eos.md) | Done | — | — | — |
+| 5 | 1 | [Aspen](transcendence/aspen.md) | Done | — | — | — |
+| 5 | 2 | [Vesa](transcendence/vesa.md) | Done | — | — | — |
+| 5 | 3 | [Jahra](transcendence/jahra.md) | Done | — | — | — |
+| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | — | — | — |
+| 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
+| 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
-
-| Row | Column | Hero or portrait | Status |
-|---|---|---|---|
-| 1 | 1 | [Lethia](transcendence/lethia.md) | Done |
-| 1 | 2 | [Erskor](transcendence/erskor.md) | Done |
-| 1 | 3 | [Umbrion](transcendence/umbrion.md) | Done |
-| 1 | 4 | [Mareia](transcendence/mareia.md) | Done |
-| 1 | 5 | [Oscar](transcendence/oscar.md) | Done |
-| 1 | 6 | [Madeleine](transcendence/madeleine.md) | Done |
-| 1 | 7 | [Basilisk](transcendence/basilisk.md) | Done |
-| 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done |
-| 2 | 1 | [Vespera](transcendence/vespera.md) | Done |
-| 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done |
-| 2 | 3 | [Finn](transcendence/finn.md) | Done |
-| 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done |
-| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done |
-| 2 | 6 | [Williams](transcendence/williams.md) | Done |
-| 2 | 7 | [Melissa](transcendence/melissa.md) | Done |
-| 2 | 8 | [Alikita](transcendence/alikita.md) | Done |
-| 3 | 1 | [Luna](transcendence/luna.md) | Done |
-| 3 | 2 | [Patricia](transcendence/patricia.md) | Done |
-| 3 | 3 | [Yorhm Tum](transcendence/yorhm-tum.md) | Done |
-| 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done |
-| 3 | 5 | [Betty](transcendence/betty.md) | Done |
-| 3 | 6 | [Natalia](transcendence/natalia.md) | Done |
-| 3 | 7 | [Geester](transcendence/geester.md) | Done |
-| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done |
-| 4 | 1 | [Elena](transcendence/elena.md) | Done |
-| 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done |
-| 4 | 3 | [Aranea](transcendence/aranea.md) | Done |
-| 4 | 4 | [Azrael](transcendence/azrael.md) | Done |
-| 4 | 5 | [Mockman](transcendence/mockman.md) | Done |
-| 4 | 6 | [Freya](transcendence/freya.md) | Done |
-| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done |
-| 4 | 8 | [Eos](transcendence/eos.md) | Done |
-| 5 | 1 | [Aspen](transcendence/aspen.md) | Done |
-| 5 | 2 | [Vesa](transcendence/vesa.md) | Done |
-| 5 | 3 | [Jahra](transcendence/jahra.md) | Done |
-| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done |
-| 5 | 5 | [Halora](transcendence/halora.md) | Done |
-| 5 | 6 | [Xia](transcendence/xia.md) | Done |
+**Summary (2026-11-30):** Base 38/38 · VI 2/38 · ToO 2/38 · DT 1/38
 
 ## Other factions
 

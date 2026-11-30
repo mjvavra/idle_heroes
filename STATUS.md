@@ -9,9 +9,9 @@ _Last updated: 2026-11-30_
 - Nothing in progress.
 
 ## Next
-- Continue Void Imprints for other heroes (send screenshots).
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 2/38 · ToO 2/38 · DT 1/38. Priority: heroes you actively use or plan to invest in.
 - Verify Transition Temple capacity table `?` values from in-game (Q35).
-- Send Destiny Transition screenshots for Alikita (skill changes per rank, option 1 and 2 unlock thresholds).
+- Send Destiny Transition screenshots for Alikita (remaining ranks, option 1 and 2 unlock thresholds).
 - Clarify what Divine Power stars actually do in gameplay (Q33).
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
