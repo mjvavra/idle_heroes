@@ -16,9 +16,9 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 16 |
-| Partial | 0 |
-| To do | 22 |
+| Done | 21 |
+| Partial | 1 (Natalia: stats cut off) |
+| To do | 16 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
@@ -41,12 +41,12 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 2 | 6 | [Williams](transcendence/williams.md) | Done |
 | 2 | 7 | [Melissa](transcendence/melissa.md) | Done |
 | 2 | 8 | [Alikita](transcendence/alikita.md) | Done |
-| 3 | 1 | White hair, headset, violet eyes | To do |
-| 3 | 2 | White hair, gold mask around the eyes | To do |
-| 3 | 3 | Dark face, pale hair, glowing gold eyes | To do |
-| 3 | 4 | Red hair or hood, yellow eyes | To do |
-| 3 | 5 | White hair, dark red blindfold | To do |
-| 3 | 6 | White hair, pink eyes, open mouth | To do |
+| 3 | 1 | [Luna](transcendence/luna.md) | Done |
+| 3 | 2 | [Patricia](transcendence/patricia.md) | Done |
+| 3 | 3 | [Yorhm Tum](transcendence/yorhm-tum.md) | Done |
+| 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done |
+| 3 | 5 | [Betty](transcendence/betty.md) | Done |
+| 3 | 6 | [Natalia](transcendence/natalia.md) | Partial |
 | 3 | 7 | Purple hat, blue and purple masked face | To do |
 | 3 | 8 | Gray slicked-back hair, blue eyes | To do |
 | 4 | 1 | White hair over one eye, diamond mark on forehead | To do |
