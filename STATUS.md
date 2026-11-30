@@ -6,15 +6,16 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-30_
 
 ## Now
-- Documenting upgrade systems for Alikita (Void Imprints done; Tree of Origin done today).
+- Void Imprint documentation in progress: Alikita and Lethia complete.
 
 ## Next
+- Continue Void Imprints for other heroes (send screenshots).
 - Verify Transition Temple capacity table `?` values from in-game (Q35).
 - Send Destiny Transition screenshots for Alikita (skill changes per rank).
 - Clarify what Divine Power stars actually do in gameplay (Q33).
-- Continue Void Imprints for other heroes.
+- Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
-- Answer open questions Q2–Q9, Q12, Q13, Q18–Q23, Q28, Q30–Q32 in `reference/open-questions.md`.
+- Answer open questions Q2–Q9, Q12, Q13, Q18–Q23, Q28, Q30, Q32 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -36,3 +37,4 @@ _Last updated: 2026-11-30_
 - 2026-11-30: Tree of Origin page added; Alikita's 12 sublimation effects (Pure/Deep/Noble × 4 skills) and Noble Core of Origin captured. Q16 answered.
 - 2026-11-30: Void Imprint V1–V4 costs, Tree of Origin level progression, and Destiny Transition page added from web research (hekym.github.io/ih-tool, unverified). Q24, Q25, Q26 answered (unverified). Unlock order documented.
 - 2026-11-30: Transition Temple page added from in-game screenshots; 30-level table (many `?` values need in-game verification). Q1 answered (winged star = Divine Power). Q26 fully confirmed from screenshots. Added Q33–Q35.
+- 2026-11-30: Lethia Void Imprint skills added (all 4 enhanced skills captured). Q31 answered (node values differ per hero). Q36 added (Resonance Imprint). Discovery: Lethia's enhanced skill names differ from base names; Alikita's kept the same names.
