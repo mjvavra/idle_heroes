@@ -46,8 +46,6 @@ When self blocks successfully, counterattacks the attacker, dealing (400% of Att
 
 - **Burn:** DoT. When Burn is inflicted, it'll cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 
-TODO: the popup fills the screen and measures as scrollable, so check whether there is more text below (it may be only blank space).
-
 ## How they work (analysis, unverified in play)
 - **Blocking drives the kit.** Ally blocks give shields and Elegance, and Aylamak's own blocks set off counterattacks.
 - **Scar builds on itself.** A counterattack applies Scar, and the next counterattack on that enemy Burns and has a 100% Stun chance.

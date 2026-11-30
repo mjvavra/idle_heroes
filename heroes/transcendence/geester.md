@@ -32,7 +32,7 @@ Deals (600% of Attack) damage to 2 enemies with the lowest HP. **Burns** the tar
 - **Poison:** DoT. When Poison is inflicted, it'll cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 - **Burn:** DoT. When Burn is inflicted, it'll cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 
-TODO: the popup fills the screen, so check whether it scrolls to more text. **Resolve** isn't defined in the part shown.
+*(**Resolve** is not defined separately in any of the four popups.)*
 
 ### Passive: Blindside (Tier 2 unlock)
 Changes the basic attack to: Deals (800% of Attack) damage to 1 enemy with the lowest HP. **Burns** the target, dealing damage by 25% of damage dealt, and **Poisons** the target, dealing damage by 25% of damage dealt for 3 rounds respectively. Releases the same attack on 1 random enemy 1 more time when self is under **Mutation Awakening** status.
@@ -46,8 +46,6 @@ When the active skill and basic attack deal damage to **Poisoned** or **Burned**
 At the beginning of each battle, grants self 3 layers of **Mutated Genes**. Consumes 1 layer of **Mutated Genes** when releasing active skill. Enters **Mutation Awakening** status when all layers of **Mutated Genes** are consumed until the battle ends. When self is under **Mutation Awakening** status, reduces the damage taken by 80% of self Attack.
 
 - **Mutated Genes:** Skill effect. Each layer increases self Control Immunity by 10%. When self has Mutated Genes, restores self (800% of Attack) HP.
-
-TODO: the popup fills the screen and measures as scrollable, so check whether there is more text below (it may be only blank space).
 
 ## How they work (analysis, unverified in play)
 - **Geester ramps up.** It takes 3 active skills to use up Mutated Genes and enter Mutation Awakening.

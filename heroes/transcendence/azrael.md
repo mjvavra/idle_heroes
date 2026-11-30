@@ -40,8 +40,6 @@ Whenever a hero dies (except self), self gains 1 layer of **Curse of Doomsday**,
 ### Passive: Phantom Shadow (Tier 6 unlock)
 When self dies, self transforms into the **Phantom Remnant** for 4 rounds and then revives self. During the existence of **Phantom Remnant** and at the end of each round, deals (400% of Attack) damage that ignores Armor to all enemies, and extra damage (caps at 1500% of Lord of Death - Azrael's Attack) equal to 8% of the targets' Max. HP, and reduces their effect of being healed by 30% for 2 rounds. Meanwhile, every 1 hero killed reduces self revival countdown by 1 round; if **Phantom Remnant** or the active skill's **Soul Castigation** kills any enemy, Lord of Death - Azrael will be revived with 100% of HP and 100 Energy at the beginning of next round and gains 1 layer of **Curse of Doomsday**.
 
-TODO: the popup is cut off during the Soul Castigation definition, after "cannot be reduced or increased". Check whether anything follows that definition.
-
 ## How they work (analysis, unverified in play)
 - **Self-damage is the weapon.** Soul Castigation copies the active skill's damage to Azrael onto 2 low-HP enemies as fixed damage.
 - **Dying isn't the end.** Phantom Remnant hits all enemies each round, and any kill by it brings Azrael back at full HP with 100 Energy.

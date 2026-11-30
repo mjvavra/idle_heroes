@@ -6,12 +6,12 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-29_
 
 ## Now
-- Documenting hero base skills from the in-game Hero Document (25 of 38 Transcendence heroes done).
+- Documenting hero base skills from the in-game Hero Document (28 of 38 Transcendence heroes done).
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
 - Answer open questions Q1–Q9, Q12, Q13, Q15, Q16 and Q18–Q21 in `reference/open-questions.md`.
-- Document the remaining Transcendence heroes: 10 to do, and Geester, Aylamak and Azrael partial (check whether popups scroll) (see `heroes/tracker.md`).
+- Document the remaining Transcendence heroes: 10 to do (see `heroes/tracker.md`).
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -23,4 +23,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: Oscar and Basilisk pages added; Alikita skill text completed.
 - 2026-11-29: Finn, Norton Haig, Williams and Melissa pages added.
 - 2026-11-29: Luna, Patricia, Yorhm Tum, Gaggie, Betty and Natalia pages added.
-- 2026-11-29: Geester, Aylamak, Elena, Vulcan, Aranea and Azrael pages added; Natalia completed.
+- 2026-11-29: Geester, Aylamak, Elena, Vulcan, Aranea and Azrael pages added; Natalia completed; all confirmed complete.

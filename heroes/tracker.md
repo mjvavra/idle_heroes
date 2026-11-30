@@ -16,8 +16,8 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 25 |
-| Partial | 3 (Geester, Aylamak and Azrael: check whether popups scroll to more text) |
+| Done | 28 |
+| Partial | 0 |
 | To do | 10 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
@@ -47,12 +47,12 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done |
 | 3 | 5 | [Betty](transcendence/betty.md) | Done |
 | 3 | 6 | [Natalia](transcendence/natalia.md) | Done |
-| 3 | 7 | [Geester](transcendence/geester.md) | Partial |
-| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Partial |
+| 3 | 7 | [Geester](transcendence/geester.md) | Done |
+| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done |
 | 4 | 1 | [Elena](transcendence/elena.md) | Done |
 | 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done |
 | 4 | 3 | [Aranea](transcendence/aranea.md) | Done |
-| 4 | 4 | [Azrael](transcendence/azrael.md) | Partial |
+| 4 | 4 | [Azrael](transcendence/azrael.md) | Done |
 | 4 | 5 | Pale hat, glowing blue eyes, purple forehead mark | To do |
 | 4 | 6 | Blue and lilac hair, green eyes | To do |
 | 4 | 7 | Dark green hair, gold eyepiece | To do |
