@@ -16,9 +16,9 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 21 |
-| Partial | 1 (Natalia: stats cut off) |
-| To do | 16 |
+| Done | 25 |
+| Partial | 3 (Geester, Aylamak and Azrael: check whether popups scroll to more text) |
+| To do | 10 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
@@ -46,13 +46,13 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 3 | 3 | [Yorhm Tum](transcendence/yorhm-tum.md) | Done |
 | 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done |
 | 3 | 5 | [Betty](transcendence/betty.md) | Done |
-| 3 | 6 | [Natalia](transcendence/natalia.md) | Partial |
-| 3 | 7 | Purple hat, blue and purple masked face | To do |
-| 3 | 8 | Gray slicked-back hair, blue eyes | To do |
-| 4 | 1 | White hair over one eye, diamond mark on forehead | To do |
-| 4 | 2 | Gold mechanical head | To do |
-| 4 | 3 | Long silver hair, orange eyes | To do |
-| 4 | 4 | White and gold helmet, purple eyes | To do |
+| 3 | 6 | [Natalia](transcendence/natalia.md) | Done |
+| 3 | 7 | [Geester](transcendence/geester.md) | Partial |
+| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Partial |
+| 4 | 1 | [Elena](transcendence/elena.md) | Done |
+| 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done |
+| 4 | 3 | [Aranea](transcendence/aranea.md) | Done |
+| 4 | 4 | [Azrael](transcendence/azrael.md) | Partial |
 | 4 | 5 | Pale hat, glowing blue eyes, purple forehead mark | To do |
 | 4 | 6 | Blue and lilac hair, green eyes | To do |
 | 4 | 7 | Dark green hair, gold eyepiece | To do |

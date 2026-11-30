@@ -20,9 +20,7 @@ Stats shown in the in-game Hero Document at max level and tier, captured 2026-11
 
 | Level | Tier | Power | HP | Attack | Armor | Speed |
 |---|---|---|---|---|---|---|
-| 250/TODO | 6 | 211K | TODO (starts 923,07) | TODO (starts 55,84) | TODO (starts 1,55) | TODO (starts 1,29) |
-
-*The right edge of the screenshot is cut off, so only the fully readable leading digits are recorded.*
+| 250/250 | 6 | 211K | 923,076 | 55,840 | 1,554 | 1,292 |
 
 ## Skills
 Skill text copied from the game. The tier at which each skill unlocks is in brackets.
