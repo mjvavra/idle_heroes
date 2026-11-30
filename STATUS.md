@@ -3,18 +3,20 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-11-29_
+_Last updated: 2026-11-30_
 
 ## Now
-- Documenting hero base skills from the in-game Hero Document (all 38 Transcendence heroes done).
+- Documenting upgrade systems for Alikita (Void Imprints done; Tree of Origin done today).
 
 ## Next
-- Send the player's own roster screenshots so the roster can be compared with the reference stats.
-- Continue Void Imprints (costs, other heroes; Alikita done), then the other upgrade systems listed in `systems/hero-progression.md`.
-- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q26, Q28, Q30 and Q31 in `reference/open-questions.md`.
+- Document Destiny Transition for Alikita (screenshots pending).
+- Continue Void Imprints for other heroes.
+- Send roster screenshots for comparison against reference stats.
+- Answer open questions Q1–Q9, Q12, Q13, Q18–Q26, Q28, Q30–Q32 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
+- Destiny Transition page waiting on screenshots.
 
 ## Done
 - 2026-11-24: Knowledge base, templates, screenshot skill and public wiki set up; 8 Transcendence hero pages added.
@@ -29,3 +31,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: Hero progression overview added; hero pages labeled as 10 Star.
 - 2026-11-29: Xia completed; base skills documented for all 38 Transcendence heroes.
 - 2026-11-29: Void Imprints page added; Alikita's Void Imprint skills and all 16 nodes captured.
+- 2026-11-30: Tree of Origin page added; Alikita's 12 sublimation effects (Pure/Deep/Noble × 4 skills) and Noble Core of Origin captured. Q16 answered.

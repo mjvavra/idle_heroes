@@ -94,6 +94,44 @@ When being killed, inflicts **Authority Manipulation** on all enemies 2 time and
 | Wipe Out | Structure Inversion on allies | 1 time | 2 times |
 | Wipe Out | Allies' damage bonus | 10% | 15% |
 
+## Tree of Origin skills
+Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
+
+Note: the skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Law of Infinite Era shows 800% / 600% instead of 660% / 500%). The sublimation effect texts below do not directly explain that gap — see open question Q32.
+
+### Active: Law of Infinite Era
+| Level | Effect |
+|---|---|
+| Pure | Increases its All Damage Dealt by 12%. |
+| Deep | Before Law of Infinite Era inflicts **Authority Manipulation**, additionally inflicts random (600% of Attack) DoT (**Burn**/**Bleed**/**Poison**) on all enemies 1 time, lasting for 3 rounds. |
+| Noble | After releasing Law of Infinite Era, increases all allies' All Damage Dealt to enemies with **Attribute Reduction** by 12% for 3 rounds. |
+
+### Passive: Collapse Befalling
+| Level | Effect |
+|---|---|
+| Pure | Increases its All Damage Dealt by 12%. |
+| Deep | There is an extra 33% chance of inflicting a random Control effect (**Stun**, **Silence**, **Freeze**, **Petrify**, and **Fear**) on every target for 2 rounds. |
+| Noble | +1 round of **Data Destruction** inflicted by Collapse Befalling |
+
+### Passive: Cataclysm Reshaping
+| Level | Effect |
+|---|---|
+| Pure | HP+8%, Attack +6%. |
+| Deep | Additionally restores self HP equal to 25% of Max. HP. |
+| Noble | Additionally grants **Data Augmentation** 2 times on the ally who has transferred debuff, randomly granting 1 of the following effects for 2 rounds: Attack +10%, Damage Reduction +8%, Speed +10, Energy +20 (not affected by the lasting rounds), Armor +15%, Crit +8%, and Crit Damage +16%. |
+
+- **Data Augmentation:** Randomly grants 1 of the following effects for 2 rounds: Attack +10%, Damage Reduction +8%, Speed +10, Energy +20 (not affected by the lasting rounds), Armor +15%, Crit +8%, and Crit Damage +16%. (Buff inverse of Data Destruction.)
+
+### Passive: Wipe Out
+| Level | Effect |
+|---|---|
+| Pure | HP+8%, Attack +6%. |
+| Deep | Additionally increases all allies' Speed by 30 for 2 rounds. |
+| Noble | Additionally increases all allies' Energy by 30. |
+
+### Core of Origin
+Noble Core of Origin (Infinite Era - Alikita): +12.0% Attack, +18.0% HP. See [Tree of Origin](../../systems/tree-of-origin.md) for the full Core Liberation (Lv: 3) effect.
+
 ## How they work (analysis, unverified in play)
 - **The active skill rewards debuffs.** Extra damage starts at 400% of Attack and grows by 400% per debuff. Which effects count as a debuff is open question Q13.
 - **Alikita cleans up for allies.** Each round, Alikita takes Attribute Reductions from 2 allies and tries to convert 2 into buffs.

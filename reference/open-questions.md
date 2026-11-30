@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 # Open Questions
@@ -21,7 +21,6 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie, Sun Wukong, Natalia, Aranea and Azrael all raise it.) | Sylvie, Sun Wukong, Natalia, Aranea and Azrael skill text |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (scrolled screenshots confirm there is no hidden text) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
-| Q16 | 2026-11-29 | Skills | What is a skill's **sublimation level**, and how is it raised? | Melissa: Shadow of Blossom Realm |
 | Q18 | 2026-11-29 | Combat | Does Luna gain **Star Core Charge** in any way other than entering Alpha - Devastating Form (which stacks it to 3)? | Luna: not defined in any of the four popups |
 | Q19 | 2026-11-29 | Skills | What does the **"I"** at the end of some effect names mean (Starlit Beacon I, Breath of Sparkles I, Lethal Incense I)? Does it change with skill level? | Patricia, Yorhm Tum, Vespera and Eos skill text |
 | Q20 | 2026-11-29 | Combat | Does Betty's **Blood Binding - Twine** stop active skills? Its definition leaves them out, but the general Twine definition includes them. | Betty: Scarlet Therapy and Doomed Death |
@@ -34,6 +33,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q28 | 2026-11-29 | Void Imprints | What does the **"2" badge** on each skill node mean? Skill level 2, or something else? (The player thinks it is skill level 2 but isn't sure.) | Alikita's imprint path |
 | Q30 | 2026-11-29 | Void Imprints | Do you progress along the path from the **outside in** or the inside out? (The blue nodes are now known: HP, Attack and Speed.) | Alikita's imprint path |
 | Q31 | 2026-11-29 | Void Imprints | Are the HP, Attack and Speed node values **the same for every hero**? | Alikita's imprint path |
+| Q32 | 2026-11-30 | Tree of Origin | The in-tree skill popups show damage values **higher than the Void Imprint text** (e.g. Law of Infinite Era 800%/600% vs. Void Imprint 660%/500%). The sublimation effect texts (Pure/Deep/Noble) don't directly explain the base value increase. Why do the in-tree values differ — does the Core of Origin multiply them, or does the Tree of Origin have its own base value tier separate from Void Imprints? | Alikita's Tree of Origin skill popups, 2026-11-30 |
 
 ## Answered
 
@@ -46,3 +46,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q15 | 2026-11-29 | Does "basic skills" in Fear and Fear - Abyssal Gaze mean basic attacks? | Yes. Aspen's in-game text for the same effects says "basic attacks" (and spells it "Abyss Gaze"). | Finn, Elena, Vulcan |
 | Q29 | 2026-11-29 | Why are Armor, Armor Break and Precision locked in the Switch Imprint menu? | They are the three imprints already in use on the purple nodes (confirmed by node screenshots and the player). | `systems/void-imprints.md` |
 | Q27 | 2026-11-29 | Is the fully maxed Alikita Void Imprint path the player's own Alikita? | No. It shows the game's specs for Alikita, so nothing from it goes in the roster. | `systems/void-imprints.md`, `process-screenshots` skill (Learned rules) |
+| Q16 | 2026-11-30 | What is a skill's **sublimation level**, and how is it raised? | Each Transcendence hero skill in the Tree of Origin has 3 sublimation levels: **Pure** (1), **Deep** (2), and **Noble** (3), unlocked sequentially. Captured from the Tree of Origin Help screen and skill node screenshots 2026-11-30. | `systems/tree-of-origin.md`, `heroes/transcendence/alikita.md` |

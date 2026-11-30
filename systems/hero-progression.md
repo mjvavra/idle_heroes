@@ -19,7 +19,7 @@ Each documented Transcendence hero can be leveled up to **10 Star**. The [hero p
 | System | Upgrades skills? | Adds stats? | Other effects | Page |
 |---|---|---|---|---|
 | **Void Imprints** | Yes, enhances all 4 skills | Yes, including 3 choosable stat boosts | | [Void Imprints](void-imprints.md) |
-| **Tree of Origin** | Yes, enhances each skill | Yes | Can provide a **Core of Origin** | TODO |
+| **Tree of Origin** | Yes, 3 sublimation levels per skill (Pure/Deep/Noble) | Yes, raises level cap; stat boosts via Core of Origin | Equip a **Core of Origin** for a passive proc effect | [Tree of Origin](tree-of-origin.md) |
 | **Destiny Transition** | Yes, enhances certain skills | TODO | Adds additional effects | TODO |
 | **Transition Temple** | TODO | Yes, depending on how far you are into the temple | | TODO |
 | **Star Souls** | TODO | Yes | Give additional abilities. Added to a hero that is **Nirvana** (see open question Q25) | TODO |
