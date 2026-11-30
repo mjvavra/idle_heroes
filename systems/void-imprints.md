@@ -48,7 +48,20 @@ Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost). This is diff
 | 4 | +330,600 | +7,200 | Imprint of Speed: Speed +100 | Umbral Centipede's Embrace (active skill) |
 | **Total** | **HP +826,500** | **Attack +18,000** | | |
 
-Note: Lethia's Void Imprint skill names are entirely different from her base 10 Star skill names (e.g. the active skill is "Dream's End · Soul Requiem" at base, and "Umbral Centipede's Embrace" after the Void Imprint). Alikita's Void Imprint skill names matched her base names.
+Note: Lethia's Void Imprint skill names are entirely different from her base 10 Star skill names (e.g. the active skill is "Dream's End · Soul Requiem" at base, and "Umbral Centipede's Embrace" after the Void Imprint). Alikita's and Erskor's Void Imprint skill names match their base names.
+
+### Erskor (captured 2026-11-30)
+Purple nodes (groups 1–3) not captured in this batch — screenshots show only the blue HP/Attack nodes and the Speed node. The node 3 type (Resonance Imprint or single-stat) is unknown for Erskor.
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | not captured | Piercing Stinger (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | not captured | Relentless Devouring (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | not captured | Starcrystal Claws (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Starburn Annihilation (active skill) |
+| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+
+Note: Erskor's blue HP nodes (+3,000,000 total) are much larger than Lethia's (+826,500) despite Erskor having lower base HP (826,210 vs 997,150). The earlier assumption that VI node values scale with base hero stats does not hold across these three heroes — the pattern is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -74,6 +87,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | Hero | Void Imprint skills captured |
 |---|---|
 | [Alikita](../heroes/transcendence/alikita.md) | All 4 |
+| [Erskor](../heroes/transcendence/erskor.md) | All 4 |
 | [Lethia](../heroes/transcendence/lethia.md) | All 4 |
 
 ## Costs

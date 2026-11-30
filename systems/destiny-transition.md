@@ -94,8 +94,11 @@ Each hero has a **Transition Skill** (a triggered in-battle ability) and several
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot skills for each rank are not yet captured.
 
+The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) appear to be universal across heroes — confirmed identical for Lethia and Erskor. The options within each pivot are hero-specific.
+
 | Hero | DT rank captured | Page |
 |---|---|---|
+| [Erskor](../heroes/transcendence/erskor.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Lethia](../heroes/transcendence/lethia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 
 ## Relationship with Star Souls

@@ -3,8 +3,8 @@ name: The Darkstar Aberrant - Erskor
 faction: Transcendence
 class: Warrior
 role: AoE damage / marks / chase-and-attacks and counterattacks (based on skill text)
-patch: in-game skill text, captured 2026-11-29
-last_updated: 2026-11-29
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
+last_updated: 2026-11-30
 sources: in-game screenshots (personal)
 ---
 
@@ -55,6 +55,133 @@ Each time self chases and attacks or counterattacks through **Relentless Devouri
     - At 5 layers of **Devouring Power**: increases self Control Immunity by 10% and chase-and-attack's and counterattack's All Damage Dealt by 12%; after releasing each chase-and-attack or counterattack, increases self Damage Reduction by 3% until the end of the round, up to 9%.
     - At 10 layers of **Devouring Power**: removes all **Devouring Power** and enters **Stellar Collapse** for 2 rounds, during which self cannot gain **Devouring Power**.
 - **Stellar Collapse:** Skill effect. Increases Control Immunity by 20%, Damage Reduction by 15%, Damage Reduction Offset by 10%, chase-and-attack's and counterattack's All Damage Dealt by 20%, and damage dealt by **Astral Rupture** by 50%.
+
+## Void Imprint skills
+Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge. Unlike Lethia, Erskor's Void Imprint enhanced skill names are the same as his base skill names.
+
+### Active: Starburn Annihilation (Void Imprint)
+Active Skill: Deals (2000% of Attack) damage to all enemies, additionally deals (2000% of Attack) damage to targets with **Star-Devouring Mark**, and additionally deals damage equal to 20% of their Max. HP to them (caps at 3000% of self Attack). For every 1 target with **Star-Devouring Mark** hit, self gains 1 layer of **Devouring Power**.
+
+*Enhance the original active skill (Starburn Annihilation)*
+
+### Passive: Piercing Stinger (Void Imprint)
+Changes the basic attack to: Deals (800% of Attack) damage to front-line enemies. For targets with **Star-Devouring Mark**, additionally deals damage equal to 8% of their Max. HP to them (caps at 1500% of self Attack), and **Burns** them, dealing damage equal to 6% of their Max. HP for 3 rounds (caps at 1500% of self Attack).
+
+- **Burn:** DoT. When Burn is inflicted, it will cause damage once; during its effectiveness, it'll cause damage at the end of each round.
+
+*Enhance the original passive skill (Piercing Stinger)*
+
+### Passive: Relentless Devouring (Void Imprint)
+Passive Skill: At the beginning of each round, inflicts **Star-Devouring Mark** on 3 enemies with the lowest HP for 1 round.
+- When an ally's basic attack or active skill hits a target with **Star-Devouring Mark**, self chases and attacks all enemies 1 time, dealing (400% of Attack) damage, and additionally deals damage equal to 10% of the Max. HP of targets with **Star-Devouring Mark** (caps at 1500% of self Attack).
+- After a target with **Star-Devouring Mark** releases a basic attack or active skill, counterattacks the target 1 time, dealing (800% of Attack) damage, and additionally deals damage equal to 8% of the target's Max. HP (caps at 1500% of self Attack).
+- If an enemy is hit by both a chase-and-attack and a counterattack from **Relentless Devouring** in the same round, triggers **Astral Rupture**.
+
+- **Astral Rupture:** Deals (750% of the target's Attack) damage to the target, ignoring 100% Armor, Damage Reduction, All-damage Reduction, Block, Dodge, and Crit Damage Resistance.
+
+*Enhance the original passive skill (Relentless Devouring)*
+
+### Passive: Starcrystal Claws (Void Imprint)
+Passive Skill: Each time self chases and attacks or counterattacks through **Relentless Devouring**, gains 1 layer of **Devouring Power**.
+
+- **Devouring Power:** Skill effect. Special effects are triggered upon reaching certain layers:
+    - At 5 layers of **Devouring Power**: increases self Control Immunity by 12% and chase-and-attack's and counterattack's All Damage Dealt by 15%; after releasing each chase-and-attack or counterattack, increases self Damage Reduction by 4% until the end of the round, up to 12%.
+    - At 10 layers of **Devouring Power**: removes all **Devouring Power** and enters **Stellar Collapse** for 2 rounds, during which self cannot gain **Devouring Power**.
+- **Stellar Collapse:** Skill effect. Increases Control Immunity by 30%, Damage Reduction by 20%, Armor Offset by 20%, chase-and-attack's and counterattack's All Damage Dealt by 50%, and damage dealt by **Astral Rupture** by 100%.
+
+*Enhance the original passive skill (Starcrystal Claws)*
+
+## Tree of Origin skills
+Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
+
+Note: skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Starburn Annihilation shows 3000% vs Void Imprint 2000%). Consistent with the same gap seen on Alikita and Lethia — see open question Q32.
+
+Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
+
+### Active: Starburn Annihilation
+| Level | Effect |
+|---|---|
+| Pure | Increases its All Damage Dealt by 12%. |
+| Deep | For every 1 target with **Star-Devouring Mark** hit, additionally grants self a **Shield** equal to 1000% of Attack. |
+| Noble | Additionally **Burns** targets with **Star-Devouring Mark**, dealing damage equal to 10% of their Max. HP for 3 rounds (caps at 1500% of self Attack). |
+
+### Passive: Piercing Stinger
+| Level | Effect |
+|---|---|
+| Pure | Increases its Precision by 20%. |
+| Deep | Changes the basic attack's target to all enemies. |
+| Noble | After the basic attack hits, restores self HP equal to 10% of Max. HP. |
+
+### Passive: Relentless Devouring
+| Level | Effect |
+|---|---|
+| Pure | HP+8%, Attack +6%. |
+| Deep | **Star-Devouring Mark** reduces the owner's Damage Reduction by 10% and Armor by 10%. |
+| Noble | For every 1 additional target with **Star-Devouring Mark** hit by an ally's basic attack or active skill, the chase-and-attack released this time deals an additional 1 instance of the same damage. |
+
+### Passive: Starcrystal Claws
+| Level | Effect |
+|---|---|
+| Pure | HP+8%, Attack +6%. |
+| Deep | The Damage Reduction gained after each chase-and-attack or counterattack now lasts for 2 rounds. |
+| Noble | When entering **Stellar Collapse**, additionally increases the Control Immunity of all allies excluding self by 20% for 2 rounds. |
+
+### Core of Origin
+Noble Core of Origin (The Darkstar Aberrant - Erskor): +12.0% Attack, +18.0% HP. Exclusive for: The Darkstar Aberrant - Erskor.
+
+Core Liberation (Lv: 3): At the end of each round, for 1 layer of **Devouring Power** self has, increases the Attack of all allies excluding self by 1.2% and Control Immunity by 1% for 1 round. If self has **Stellar Collapse**, increases the Attack of all allies excluding self by 12%, Control Immunity by 10%, and Damage Reduction Offset by 10% for 1 round.
+
+Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
+
+## Destiny Transition skills
+Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. The options unlock progressively by DT rank; option 3 becomes available at Nirvana. Exact rank thresholds for options 1 and 2 are not yet captured.
+
+Note: Erskor's 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are identical to Lethia's. The options within each pivot are hero-specific.
+
+### Transition Skill
+When self has 12 layers of **Transition Power**, consumes all **Transition Power** to inflict **Astral Ruptures** on all enemies 1 time, additionally deals (1000% of Attack) damage; if self is in **Stellar Collapse**, at the beginning of the next round, has a 80% chance to inflict **Star-Devouring Mark** on 1 enemy without **Star-Devouring Mark** for 1 round.
+
+### Spiritual Pivot · Phantom Dawn
+Governs how **Transition Power** is generated. Pick one option.
+
+| Option | Unlocks | Effect |
+|---|---|---|
+| 1 | Earlier rank | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | Earlier rank | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 3 | Nirvana | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+
+### Spiritual Pivot · Glowed Glory
+| Option | Unlocks | Effect |
+|---|---|---|
+| 1 | Earlier rank | Deals extra damage equal to 10% of the target's Max. HP (caps at 1500% of self Attack). |
+| 2 | Earlier rank | Additionally deals (1000% of Attack) damage to the targets. |
+| 3 | Nirvana | Additionally increases all allies' Crit by 10% and Crit Damage by 20% for 2 rounds. |
+
+### Spiritual Pivot · Acheron Barque
+| Option | Unlocks | Effect |
+|---|---|---|
+| 1 | Earlier rank | Additionally increases all front-line allies' Control Immunity by 10% for 2 rounds. |
+| 2 | Earlier rank | Additionally reduces the target's Armor by 20% for 2 rounds. |
+| 3 | Nirvana | Additionally reduces the targets' Attack by 15% for 2 rounds. |
+
+### Spiritual Pivot · Comet Hop
+| Option | Unlocks | Effect |
+|---|---|---|
+| 1 | Earlier rank | Additionally deals damage equal to 15% of the Max. HP of targets with **Star-Devouring Mark** (caps at 1500% of self Attack). |
+| 2 | Earlier rank | Additionally increases self Control Immunity by 15% for 2 rounds. |
+| 3 | Nirvana | Additionally grants self a **Shield** equal to 1200% of Attack. |
+
+### Spiritual Pivot · Sun Halo
+| Option | Unlocks | Effect |
+|---|---|---|
+| 1 | Earlier rank | Increases self All Damage Dealt by 15% for 2 rounds. |
+| 2 | Earlier rank | Additionally increases self All-damage Reduction by 15% for 2 rounds. |
+| 3 | Nirvana | Additionally increases self Speed by 100 for 2 rounds. |
+
+### Spiritual Pivot · Moon Abyss
+Replaces the Transition Skill with an enhanced version (Nirvana unlock).
+
+Changes the Transition Skill to: When self has 12 layers of **Transition Power**, consumes all **Transition Power** to inflict **Astral Ruptures** on all enemies 1 time, additionally deals (2000% of Attack) damage, and reduces their Damage Reduction by 12% and Speed by 50; if self is in **Stellar Collapse**, at the beginning of the next round, has a 80% chance to inflict **Star-Devouring Mark** on 2 enemies without **Star-Devouring Mark** for 1 round.
 
 ## How they work (analysis, unverified in play)
 - **The kit depends on Tier 4.** Relentless Devouring is the only skill shown that applies Star-Devouring Mark. Without it, the mark bonuses on the active skill and basic attack have no source in Erskor's own kit.
