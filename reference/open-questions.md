@@ -31,9 +31,9 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q24 | 2026-11-29 | Progression | What **order** do the upgrade systems unlock in, and what does each require? | Player's list of upgrade systems |
 | Q25 | 2026-11-29 | Progression | What is **Nirvana**, and is it required before a hero can use Star Souls? | Player's list of upgrade systems |
 | Q26 | 2026-11-29 | Progression | Is the **Transition Temple** part of Destiny Transition, and does it boost all heroes or only certain ones? | Player's list of upgrade systems |
-| Q27 | 2026-11-29 | Void Imprints | Is the fully maxed Alikita Void Imprint path the **player's own** Alikita? | Alikita's imprint path |
-| Q28 | 2026-11-29 | Void Imprints | What does the **"2" badge** on each skill node mean? Skill level 2, or something else? | Alikita's imprint path |
+| Q28 | 2026-11-29 | Void Imprints | What does the **"2" badge** on each skill node mean? Skill level 2, or something else? (The player thinks it is skill level 2 but isn't sure.) | Alikita's imprint path |
 | Q30 | 2026-11-29 | Void Imprints | Do you progress along the path from the **outside in** or the inside out? (The blue nodes are now known: HP, Attack and Speed.) | Alikita's imprint path |
+| Q31 | 2026-11-29 | Void Imprints | Are the HP, Attack and Speed node values **the same for every hero**? | Alikita's imprint path |
 
 ## Answered
 
@@ -45,3 +45,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q17 | 2026-11-29 | Do Erskor's Relentless Devouring and Starcrystal Claws popups have hidden text? | No. Both scroll, but only to blank space. | Erskor, `process-screenshots` skill (Learned rules), `STATUS.md` |
 | Q15 | 2026-11-29 | Does "basic skills" in Fear and Fear - Abyssal Gaze mean basic attacks? | Yes. Aspen's in-game text for the same effects says "basic attacks" (and spells it "Abyss Gaze"). | Finn, Elena, Vulcan |
 | Q29 | 2026-11-29 | Why are Armor, Armor Break and Precision locked in the Switch Imprint menu? | They are the three imprints already in use on the purple nodes (confirmed by node screenshots). | `systems/void-imprints.md` |
+| Q27 | 2026-11-29 | Is the fully maxed Alikita Void Imprint path the player's own Alikita? | No. It shows the game's specs for Alikita, so nothing from it goes in the roster. | `systems/void-imprints.md`, `process-screenshots` skill (Learned rules) |

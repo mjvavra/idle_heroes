@@ -11,7 +11,7 @@ _Last updated: 2026-11-29_
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
 - Continue Void Imprints (costs, other heroes; Alikita done), then the other upgrade systems listed in `systems/hero-progression.md`.
-- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q28 and Q30 in `reference/open-questions.md`.
+- Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q26, Q28, Q30 and Q31 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.

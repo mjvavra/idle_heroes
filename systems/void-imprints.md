@@ -9,7 +9,7 @@ sources: in-game screenshots (personal), player's description
 # Void Imprints
 
 ## What it is
-A path of nodes for each hero that enhances all 4 skills and adds stats. One of the upgrade layers in the [hero progression overview](hero-progression.md). Everything here was captured on [Alikita](../heroes/transcendence/alikita.md), so other heroes may differ.
+A path of nodes for each hero that enhances all 4 skills and adds stats. One of the upgrade layers in the [hero progression overview](hero-progression.md). Everything here was captured on [Alikita](../heroes/transcendence/alikita.md), so other heroes may differ. These are the game's reference values for her at max level, **not the player's own copy**.
 
 ## The path
 A spiral of 16 nodes in four groups. Each group has two 30-level nodes, one 10-level node and one skill node. Listed from the outer end to the center (the unlock direction isn't confirmed):
@@ -22,7 +22,7 @@ A spiral of 16 nodes in four groups. Each group has two 30-level nodes, one 10-l
 | 4 | HP +659,400 | Attack +10,800 | Imprint of Speed (10/10): Speed +100 | Law of Infinite Era (active skill), 1/1 |
 | **Total** | **HP +1,648,500** | **Attack +27,000** | | |
 
-\* A choosable purple node, showing what this Alikita has selected. All values are at max level.
+\* A choosable purple node. The imprint shown is the one selected on the reference screen, not the player's choice or a recommendation. All values are at max level.
 
 The screen doesn't highlight the selected node. The purple and Speed nodes were matched by symbol. The Lifeforce and Strength values were placed by the order of the screenshots, and they rise steadily along the path.
 
@@ -32,7 +32,7 @@ Node text:
 - **Imprint of Strength** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Attack."
 - **Imprint of Speed** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Speed."
 - **Purple nodes** are the 3 stat boosts the player can choose, using **Switch Imprint**: "Imbued with unstable void energy, this imprint increases one of your hero's stats."
-- **Skill nodes** replace the skill's text with an enhanced version and show a badge with the number 2 (see open question Q28).
+- **Skill nodes** replace the skill's text with an enhanced version and show a badge with the number 2, probably meaning skill level 2 (not confirmed, see open question Q28).
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
