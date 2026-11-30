@@ -3,8 +3,8 @@ name: Priestess of the Beyond - Lethia
 faction: Transcendence
 class: Priest
 role: Debuffer / poison DoT damage / ally buffer (based on skill text)
-patch: in-game skill text, captured 2026-11-24
-last_updated: 2026-11-24
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills captured 2026-11-30
+last_updated: 2026-11-30
 sources: in-game screenshots (personal)
 ---
 
@@ -46,6 +46,42 @@ At the start of each battle, she gains **Crimson Soul Pact** until the battle en
 
 - **Crimson Soul Pact:** Skill effect. Raises the target's Attack by 20% and the effect of healing they receive by 30%. When a target with Crimson Soul Pact dies, gives Crimson Soul Pact to 1 random ally without it for 2 rounds.
 - **Shield:** Skill effect. Absorbs direct damage and damage over time, and disappears when it reaches 0. Shield strength is capped at 100% of the owner's HP.
+
+## Void Imprint skills
+Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge. Unlike Alikita, Lethia's Void Imprint enhanced skill names are entirely different from her base skill names; the original skill is noted in parentheses.
+
+### Active: Umbral Centipede's Embrace (Void Imprint)
+*(enhances Dream's End · Soul Requiem)*
+
+Deals (500% of Attack) damage to all enemies and **Poisons** them, dealing (1000% of Attack) damage for 3 rounds. Meanwhile, changes the basic attacks of targets with **Bewitching Venom** to: deals (800% of Attack) damage to self, while Lethia restores HP equal to 25% of lost HP, lasting for 2 rounds.
+
+- **Poison:** DoT. When Poison is inflicted, it will cause damage once; during its effectiveness, it'll cause damage at the end of each round.
+
+*Enhance the original active skill (Umbral Centipede's Embrace)*
+
+### Passive: Venomous Heart (Void Imprint)
+*(enhances Spirit Butterfly's Bloom)*
+
+HP +30%, Control Immunity +20%, Attack +20%, and Effect of Being Healed +30%.
+
+*Enhance the original passive skill (Venomous Heart)*
+
+### Passive: Soul Offering (Void Imprint)
+*(enhances Lament of the Sunken Abyss)*
+
+Changes the basic attack to: Deals (600% of Attack) damage to 3 enemies. If the target has **Bewitching Venom**, additionally reduces their Energy by 20.
+
+*Enhance the original passive skill (Soul Offering)*
+
+### Passive: Prayer of Suffering (Void Imprint)
+*(enhances Embrace of the Beyond)*
+
+At the beginning of each round or when self enters the battle, inflicts **Bewitching Venom** on 1 ally with the highest Attack and 1 ally with the highest Speed for 1 round, and reduces their effect of being healed by 25% for 1 round. Whenever self takes damage, deals damage equal to 70% of that damage taken to targets with **Bewitching Venom**, and **Poison** them, dealing (250% of Attack) damage for 2 rounds.
+
+- **Bewitching Venom:** Skill effect. Not stackable. Reduces the owner's Armor by 20%. When the owner dies, inflicts **Bewitching Venom** on 1 ally with the highest Attack and 1 ally with the highest Speed for 1 round.
+- **Poison:** DoT. When Poison is inflicted, it will cause damage once; during its effectiveness, it'll cause damage at the end of each round.
+
+*Enhance the original passive skill (Prayer of Suffering)*
 
 ## How she works (analysis, unverified in play)
 - **Marks drive everything.** Her basic attack, her active skill's poison, and the Pact reflection all target marked enemies. The marks go on the enemy with the highest Attack, the highest Speed and the lowest HP, which usually means their main damage dealer, their fastest hero and a near-dead target.

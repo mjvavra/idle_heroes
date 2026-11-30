@@ -1,7 +1,7 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
@@ -9,22 +9,10 @@ sources: in-game screenshots (personal), player's description, hekym.github.io/i
 # Void Imprints
 
 ## What it is
-A path of nodes for each hero that enhances all 4 skills and adds stats. One of the upgrade layers in the [hero progression overview](hero-progression.md). Everything here was captured on [Alikita](../heroes/transcendence/alikita.md), so other heroes may differ. These are the game's reference values for her at max level, **not the player's own copy**.
+A path of nodes for each hero that enhances all 4 skills and adds stats. One of the upgrade layers in the [hero progression overview](hero-progression.md). Stat node values differ per hero (confirmed: Alikita vs. Lethia differ significantly). These are the game's reference values, **not the player's own copy**.
 
 ## The path
-A spiral of 16 nodes in four groups. Each group has two 30-level nodes, one 10-level node and one skill node. Listed from the outer end to the center (the unlock direction isn't confirmed):
-
-| Group | Node 1: Imprint of Lifeforce (30/30) | Node 2: Imprint of Strength (30/30) | Node 3 | Skill node |
-|---|---|---|---|---|
-| 1 | HP +247,275 | Attack +4,050 | Imprint of Armor\* (10/10): Armor +80.0% | Collapse Befalling (Tier 2 skill), 1/1 |
-| 2 | HP +329,700 | Attack +5,400 | Imprint of Armor Break\* (10/10): Armor Break +60.0% | Cataclysm Reshaping (Tier 4 skill), 1/1 |
-| 3 | HP +412,125 | Attack +6,750 | Imprint of Precision\* (10/10): Precision +60.0% | Wipe Out (Tier 6 skill), 1/1 |
-| 4 | HP +659,400 | Attack +10,800 | Imprint of Speed (10/10): Speed +100 | Law of Infinite Era (active skill), 1/1 |
-| **Total** | **HP +1,648,500** | **Attack +27,000** | | |
-
-\* A choosable purple node. The imprint shown is the one selected on the reference screen, not the player's choice or a recommendation. All values are at max level.
-
-The screen doesn't highlight the selected node. The purple and Speed nodes were matched by symbol. The Lifeforce and Strength values were placed by the order of the screenshots, and they rise steadily along the path.
+A spiral of 16 nodes in four groups. Each group has two 30-level nodes (HP and Attack), one 10-level node and one skill node. Listed from the outer end to the center (the unlock direction isn't confirmed).
 
 Node text:
 
@@ -33,6 +21,34 @@ Node text:
 - **Imprint of Speed** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Speed."
 - **Purple nodes** are the 3 stat boosts the player can choose, using **Switch Imprint**: "Imbued with unstable void energy, this imprint increases one of your hero's stats."
 - **Skill nodes** replace the skill's text with an enhanced version and show a badge with the number 2, probably meaning skill level 2 (not confirmed, see open question Q28).
+
+## Hero stat node values
+
+Stat node values differ per hero. Captured references:
+
+### Alikita (captured 2026-11-29)
+Purple nodes shown as single-stat choosable imprints (Armor / Armor Break / Precision — the ones selected on this reference screen, not a recommendation).
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +247,275 | +4,050 | Imprint of Armor: Armor +80.0% | Collapse Befalling (Tier 2 skill) |
+| 2 | +329,700 | +5,400 | Imprint of Armor Break: Armor Break +60.0% | Cataclysm Reshaping (Tier 4 skill) |
+| 3 | +412,125 | +6,750 | Imprint of Precision: Precision +60.0% | Wipe Out (Tier 6 skill) |
+| 4 | +659,400 | +10,800 | Imprint of Speed: Speed +100 | Law of Infinite Era (active skill) |
+| **Total** | **HP +1,648,500** | **Attack +27,000** | | |
+
+### Lethia (captured 2026-11-30)
+Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost). This is different from Alikita's single-stat purple nodes. See Q36 for whether Resonance Imprint is the default node type or a separate choosable option.
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +123,975 | +2,700 | Resonance Imprint: Attack +1,600 / HP +88,160 | Venomous Heart (Tier 2 skill) |
+| 2 | +165,300 | +3,600 | Resonance Imprint: Attack +2,000 / HP +110,200 | Soul Offering (Tier 4 skill) |
+| 3 | +206,625 | +4,500 | Resonance Imprint: Attack +2,900 / HP +132,240 | Prayer of Suffering (Tier 6 skill) |
+| 4 | +330,600 | +7,200 | Imprint of Speed: Speed +100 | Umbral Centipede's Embrace (active skill) |
+| **Total** | **HP +826,500** | **Attack +18,000** | | |
+
+Note: Lethia's Void Imprint skill names are entirely different from her base 10 Star skill names (e.g. the active skill is "Dream's End · Soul Requiem" at base, and "Umbral Centipede's Embrace" after the Void Imprint). Alikita's Void Imprint skill names matched her base names.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -58,6 +74,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | Hero | Void Imprint skills captured |
 |---|---|
 | [Alikita](../heroes/transcendence/alikita.md) | All 4 |
+| [Lethia](../heroes/transcendence/lethia.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.
