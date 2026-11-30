@@ -2,6 +2,8 @@
 
 One file per hero at `heroes/<faction>/<hero-name>.md`, copied from [_TEMPLATE.md](_TEMPLATE.md).
 
+See the [documentation tracker](tracker.md) for which heroes still need a page.
+
 ## Index
 | Hero | Faction | Role | Last updated |
 |---|---|---|---|

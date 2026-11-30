@@ -12,6 +12,7 @@ _Last updated: 2026-11-29_
 - Fill the remaining TODOs on hero pages (see `heroes/README.md`; e.g. Alikita's skills).
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
 - Answer open questions Q1–Q9 and Q12 in `reference/open-questions.md`.
+- Document the remaining Transcendence heroes: 28 to do and Alikita partial (see `heroes/tracker.md`).
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -19,4 +20,4 @@ _Last updated: 2026-11-29_
 ## Done
 - 2026-11-24: Knowledge base, templates, screenshot skill and public wiki set up; 8 Transcendence hero pages added.
 - 2026-11-29: GitHub task workflow added (labels, issue template, Claude agent, PR build check).
-- 2026-11-29: Erskor and Umbrion pages added from screenshots; hero grid questions logged. Umbrion completed from follow-up screenshots; Q10 and Q11 answered; Erskor skill text confirmed complete.
+- 2026-11-29: Erskor and Umbrion pages added from screenshots; hero grid questions logged. Umbrion completed from follow-up screenshots; Q10 and Q11 answered; Erskor skill text confirmed complete. Hero documentation tracker added.
