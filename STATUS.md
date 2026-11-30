@@ -41,3 +41,4 @@ _Last updated: 2026-11-30_
 - 2026-11-30: Lethia Tree of Origin skills added (12 sublimation effects + Core of Origin). Q32 updated (confirmed on Lethia: in-tree values higher than Void Imprint text).
 - 2026-11-30: Lethia Destiny Transition D6 Nirvana skills added (Transition Skill, 6 Spiritual Pivots, Moon Abyss). Q37 answered (Spiritual Pivots are pick-one-of-three; option 3 = Nirvana). DT system page updated with pick-one mechanic and hero reference.
 - 2026-11-30: Erskor Void Imprint, Tree of Origin, and Destiny Transition D6 Nirvana skills added. Discovery: Spiritual Pivot names are the same for Lethia and Erskor (likely universal). Note: Erskor's VI purple nodes (groups 1–3) not captured yet.
+- 2026-11-30: Lethia VI skills corrected — previous batch was the wrong hero. Correct VI skills added from new screenshots. Q32 answered (in-tree values are at Pure sublimation level). ToO notes updated on Alikita, Lethia, Erskor pages.

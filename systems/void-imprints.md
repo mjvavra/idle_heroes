@@ -40,8 +40,6 @@ Purple nodes shown as single-stat choosable imprints (Armor / Armor Break / Prec
 ### Lethia (captured 2026-11-30)
 Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost). This is different from Alikita's single-stat purple nodes. See Q36 for whether Resonance Imprint is the default node type or a separate choosable option.
 
-Note: Lethia's VI node popups show different internal titles from her skill names (e.g. the active skill "Dream's End · Soul Requiem" has a VI popup titled "Umbral Centipede's Embrace"), but the skill names on her hero page remain the same as 10 Star.
-
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
 | 1 | +123,975 | +2,700 | Resonance Imprint: Attack +1,600 / HP +88,160 | Spirit Butterfly's Bloom (Tier 2 skill) |

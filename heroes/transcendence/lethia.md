@@ -3,7 +3,7 @@ name: Priestess of the Beyond - Lethia
 faction: Transcendence
 class: Priest
 role: Debuffer / poison DoT damage / ally buffer (based on skill text)
-patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills recaptured 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal)
 ---
@@ -48,45 +48,41 @@ At the start of each battle, she gains **Crimson Soul Pact** until the battle en
 - **Shield:** Skill effect. Absorbs direct damage and damage over time, and disappears when it reaches 0. Shield strength is capped at 100% of the owner's HP.
 
 ## Void Imprint skills
-Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge. Lethia's skills keep their original names on her hero page; the VI popup for each skill shows a different internal title (noted in italics below).
+Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge.
 
 ### Active: Dream's End · Soul Requiem (Void Imprint)
-*(VI popup title: Umbral Centipede's Embrace)*
+Active Skill: Deals (3500% of Attack) damage to back-line enemies. If the target has **Wailing Soul Mark**, it also **Poisons** them, dealing damage equal to 20% of their Max HP (caps at 1500% of self Attack), and additionally deals damage equal to 20% of their Max HP (caps at 1500% of self Attack). Additionally has a 60% chance to inflict **Soul Bewitchment** on them for 2 rounds.
 
-Deals (500% of Attack) damage to all enemies and **Poisons** them, dealing (1000% of Attack) damage for 3 rounds. Meanwhile, changes the basic attacks of targets with **Bewitching Venom** to: deals (800% of Attack) damage to self, while Lethia restores HP equal to 25% of lost HP, lasting for 2 rounds.
+- **Soul Bewitchment:** Skill effect. Not stackable. Changes the owner's Active Skill to: Deals (3000% of the owner's Attack) damage to the owner's ally with the lowest HP. It is Ineffective to Bosses.
+- **Poison:** DoT. When Poison is inflicted, it'll cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 
-- **Poison:** DoT. When Poison is inflicted, it will cause damage once; during its effectiveness, it'll cause damage at the end of each round.
-
-*Enhance the original active skill (Umbral Centipede's Embrace)*
+*Enhance the original active skill (Dream's End · Soul Requiem)*
 
 ### Passive: Spirit Butterfly's Bloom (Void Imprint)
-*(VI popup title: Venomous Heart)*
+Passive Skill: Changes the basic attack to: Deals (800% of Attack) damage to 1 random enemy, plus (2000% of Attack) damage to targets with **Wailing Soul Mark**, then restores self HP equal to 25% of lost HP.
 
-HP +30%, Control Immunity +20%, Attack +20%, and Effect of Being Healed +30%.
-
-*Enhance the original passive skill (Venomous Heart)*
+*Enhance the original passive skill (Spirit Butterfly's Bloom)*
 
 ### Passive: Lament of the Sunken Abyss (Void Imprint)
-*(VI popup title: Soul Offering)*
+Passive Skill: At the beginning of each round, inflicts **Wailing Soul Mark** on the enemy with the highest Attack, the enemy with the highest Speed, and the enemy with the lowest HP. When an ally with **Crimson Soul Pact** takes damage, deals damage equal to 75% of the damage taken to all enemies with **Wailing Soul Mark**, then **Poisons** the targets, dealing (600% of the target's Attack) damage for 2 rounds.
 
-Changes the basic attack to: Deals (600% of Attack) damage to 3 enemies. If the target has **Bewitching Venom**, additionally reduces their Energy by 20.
+- **Wailing Soul Mark:** Skill effect. Not stackable. Reduces the target's Damage Reduction by 25% and Effect of Being Healed by 40%. Whenever the owner takes DoT, there's a 70% chance to deal (1500% of the owner's Attack) damage to 2 random enemies with **Wailing Soul Mark**. When a target with **Wailing Soul Mark** dies, inflicts **Wailing Soul Mark** on 2 random enemies without **Wailing Soul Mark** for 2 rounds.
+- **Poison:** DoT. When Poison is inflicted, it'll cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 
-*Enhance the original passive skill (Soul Offering)*
+*Enhance the original passive skill (Lament of the Sunken Abyss)*
 
 ### Passive: Embrace of the Beyond (Void Imprint)
-*(VI popup title: Prayer of Suffering)*
+Passive Skill: At the beginning of each battle, self gains **Crimson Soul Pact** until the battle ends. At the beginning of each round, self selects 1 random ally without **Crimson Soul Pact**. If the target's HP is less than 70% and self's HP is no less than 70%, deducts 10% of the target's Max. HP and grants them a **Shield** equal to 10% of their Max. HP, and grants them **Crimson Soul Pact** for 2 rounds.
 
-At the beginning of each round or when self enters the battle, inflicts **Bewitching Venom** on 1 ally with the highest Attack and 1 ally with the highest Speed for 1 round, and reduces their effect of being healed by 25% for 1 round. Whenever self takes damage, deals damage equal to 70% of that damage taken to targets with **Bewitching Venom**, and **Poison** them, dealing (250% of Attack) damage for 2 rounds.
+- **Crimson Soul Pact:** Skill effect. Increases the target's Attack by 25% and Effect of Being Healed by 40%. When a target with **Crimson Soul Pact** dies, grants **Crimson Soul Pact** to 1 random ally without **Crimson Soul Pact** for 2 rounds.
+- **Shield:** Skill effect. Offsets the Direct Damage and Damage Over Time received. It will disappear when the shield is 0. The shield strength caps at 100% of self HP.
 
-- **Bewitching Venom:** Skill effect. Not stackable. Reduces the owner's Armor by 20%. When the owner dies, inflicts **Bewitching Venom** on 1 ally with the highest Attack and 1 ally with the highest Speed for 1 round.
-- **Poison:** DoT. When Poison is inflicted, it will cause damage once; during its effectiveness, it'll cause damage at the end of each round.
-
-*Enhance the original passive skill (Prayer of Suffering)*
+*Enhance the original passive skill (Embrace of the Beyond)*
 
 ## Tree of Origin skills
 Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
 
-Note: skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Dream's End · Soul Requiem shows 5000% vs the Void Imprint version's 500% AoE). The same unexplained gap applies to all four skills — see open question Q32.
+Note: skill popups within the Tree of Origin show values at **Pure sublimation level** (the first unlock), not the base Void Imprint values — see Q32.
 
 Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
 

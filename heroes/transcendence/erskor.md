@@ -94,7 +94,7 @@ Passive Skill: Each time self chases and attacks or counterattacks through **Rel
 ## Tree of Origin skills
 Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
 
-Note: skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Starburn Annihilation shows 3000% vs Void Imprint 2000%). Consistent with the same gap seen on Alikita and Lethia — see open question Q32.
+Note: skill popups within the Tree of Origin show values at **Pure sublimation level** (the first unlock), not the base Void Imprint values — see Q32.
 
 Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
 

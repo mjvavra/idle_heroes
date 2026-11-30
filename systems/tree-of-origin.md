@@ -68,7 +68,7 @@ Per-level costs range from ~1,000 Essence and ~10,000 Stellar at low levels up t
 The Lv:120 shown in Alikita's Tree of Origin overview (captured 2026-11-30) means the tree is at max level.
 
 ## Player's progress
-- Alikita's Tree of Origin is at Lv:120 (shown in the overview; whether this is the tree's own level or the hero level cap is not yet confirmed — see Q3 and Q32).
+- Alikita's Tree of Origin is at Lv:120 (shown in the overview; whether this is the tree's own level or the hero level cap is not yet confirmed — see Q3).
 - Full sublimation texts for all 4 of Alikita's skills are captured on her [hero page](../heroes/transcendence/alikita.md).
 
 ## Analysis (unverified in play)
