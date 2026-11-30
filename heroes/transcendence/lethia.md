@@ -3,7 +3,7 @@ name: Priestess of the Beyond - Lethia
 faction: Transcendence
 class: Priest
 role: Debuffer / poison DoT damage / ally buffer (based on skill text)
-patch: in-game skill text, captured 2026-11-24; Void Imprint skills captured 2026-11-30
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal)
 ---
@@ -82,6 +82,48 @@ At the beginning of each round or when self enters the battle, inflicts **Bewitc
 - **Poison:** DoT. When Poison is inflicted, it will cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 
 *Enhance the original passive skill (Prayer of Suffering)*
+
+## Tree of Origin skills
+Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
+
+Note: skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Dream's End shows 5000% vs Void Imprint Umbral Centipede's Embrace 500% AoE). The same unexplained gap applies to all four skills — see open question Q32.
+
+Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
+
+### Active: Dream's End · Soul Requiem
+| Level | Effect |
+|---|---|
+| Pure | Increases its All Damage Dealt by 12%. |
+| Deep | When a target with **Wailing Soul Mark** dies, additionally **Poisons** enemies with **Wailing Soul Mark** on the battlefield, dealing (1500% of self Attack) for 2 rounds. |
+| Noble | When a target with **Wailing Soul Mark** takes DoT, additionally restores HP equal to 1500% of self Attack to 1 random ally with **Crimson Soul Pact**. |
+
+### Passive: Spirit Butterfly's Bloom
+| Level | Effect |
+|---|---|
+| Pure | Increases its Precision by 20%. |
+| Deep | Reduces the Attack of enemies without **Wailing Soul Mark** by 15% for 2 rounds. |
+| Noble | Additionally reduces the Damage Reduction of targets with **Wailing Soul Mark** by 15% for 2 rounds. |
+
+### Passive: Lament of the Sunken Abyss
+| Level | Effect |
+|---|---|
+| Pure | HP+8%, Attack +6%. |
+| Deep | Additionally restores HP equal to 30% of lost HP for allies with **Crimson Soul Pact**. |
+| Noble | When an ally with **Crimson Soul Pact** dies, **Poisons** all enemies, dealing damage equal to 2500% of their Max. HP (caps at 2500% of self Attack) for 2 rounds. When self dies, reduces All Damage Dealt by 20% and increases All Damage Dealt by all allies by 20% for 2 rounds. |
+
+### Passive: Embrace of the Beyond
+| Level | Effect |
+|---|---|
+| Pure | HP+8%, Attack +6%. |
+| Deep | At the beginning of each round, has a 70% chance to additionally grant **Crimson Soul Pact** to 1 ally without **Crimson Soul Pact** for 2 rounds. |
+| Noble | If self's HP is no less than 70%, deducts 20% of self's Max. HP and gains a **Shield** equal to 30% of self's Max. HP. |
+
+### Core of Origin
+Noble Core of Origin (Priestess of the Beyond - Lethia): +12.0% Attack, +18.0% HP. Exclusive for: Priestess of the Beyond - Lethia.
+
+Core Liberation (Lv: 3): When an ally with **Crimson Soul Pact** acts a total of 3 times, self Restores HP equal to 1500% of self Attack to 3 random allies and grants them a **Shield** equal to 1000% of self Attack.
+
+Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## How she works (analysis, unverified in play)
 - **Marks drive everything.** Her basic attack, her active skill's poison, and the Pact reflection all target marked enemies. The marks go on the enemy with the highest Attack, the highest Speed and the lowest HP, which usually means their main damage dealer, their fastest hero and a near-dead target.
