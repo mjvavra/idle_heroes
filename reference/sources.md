@@ -21,3 +21,4 @@ Add community sources (Reddit, Discord guides, YouTube) here as you find good on
 |---|---|---|
 | [hekym.github.io/ih-tool](https://hekym.github.io/ih-tool/#/lvl) | Cost calculator for Void Imprints, Tree of Origin, Destiny Transition, Star Souls | 2026-11-30 |
 | [AkuDemon — Destiny Transition v1.2](https://www.reddit.com/r/IdleHeroes/comments/15yw4fm/destiny_transition_v12/) | Detailed DT rank costs, full resource names, farm drop rates | 2026-11-30 (player screenshot) |
+| [Skarlowy — Destiny Transition Google Sheet](https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vSm7EoQWhEunnd2XK-USIEK3RaUhjy4QNQXiSskw5bRuxUZVa2aPv7NxLHjqJf7FQhBWRBT-XjsmSlY/pubhtml) | Two tabs: Destiny Transition + Destiny Costs; confirms cumulative level numbering 1–600; couldn't fully extract via web fetch | 2026-11-30 |

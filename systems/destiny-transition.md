@@ -66,6 +66,8 @@ Drop rates from campaign stages (AkuDemon v1.2 data, approximate daily/monthly r
 At 5,000 Aurora Gem Shards per Aurora Gem (conversion rate), a 6-1-1 farmer earns ~1.8 Aurora Gems/month. Reaching D6 max requires 60 Gems total (~33 months of pure farming at 6-1-1, before other acquisition methods).
 
 ## Leveling within each rank
+Levels are numbered **cumulatively** across all 6 ranks: D1 = levels 1–100, D2 = 101–200, D3 = 201–300, D4 = 301–400, D5 = 401–500, D6 = 501–600. Total: **600 levels**.
+
 Per-level Spiritvein and Stellar costs scale across the 100 levels of each rank. Per-level ranges (from ih-tool, unverified):
 
 | Rank | Spiritvein per level | Stellar per level |
