@@ -7,12 +7,14 @@ See the [documentation tracker](tracker.md) for which heroes still need a page.
 ## Index
 | Hero | Faction | Role | Last updated |
 |---|---|---|---|
-| [Alikita, Infinite Era](transcendence/alikita.md) | Transcendence | Mage: skills TODO | 2026-11-24 |
+| [Alikita, Infinite Era](transcendence/alikita.md) | Transcendence | Mage: AoE, Attribute Reduction, buff conversion | 2026-11-29 |
+| [Basilisk, Ironcore Mecha](transcendence/basilisk.md) | Transcendence | Ranger: Speed stealing, Corrosive Code, Kinetic Destruction | 2026-11-29 |
 | [Erskor, The Darkstar Aberrant](transcendence/erskor.md) | Transcendence | Warrior: Star-Devouring Mark, chase-and-attacks, counterattacks | 2026-11-29 |
 | [Ignacia, Weaver of Life](transcendence/ignacia.md) | Transcendence | Mage: Seed of Life stacks, follow-up attacks, burst | 2026-11-24 |
 | [Lethia, Priestess of the Beyond](transcendence/lethia.md) | Transcendence | Priest: marks, poison, ally buffs | 2026-11-24 |
 | [Madeleine, Star-devouring Bloom](transcendence/madeleine.md) | Transcendence | Priest: shields, self-heal, stun | 2026-11-24 |
 | [Mareia, Purifying Tide](transcendence/mareia.md) | Transcendence | Mage: AoE, Stain, Freeze, control extension | 2026-11-24 |
+| [Oscar, Equipoise Arbiter](transcendence/oscar.md) | Transcendence | Mage: AoE, Dazzle, Ordinance and Arbiter's Insight stacks | 2026-11-29 |
 | [Sun Wukong, Great Sage](transcendence/sun-wukong.md) | Transcendence | Warrior: two modes, team shields or Divine Retribution, Fragile | 2026-11-24 |
 | [Sylvie, Cosmic Speedster](transcendence/sylvie.md) | Transcendence | Warrior: shield tank, taunt, team shields | 2026-11-24 |
 | [Umbrion, Void Executor](transcendence/umbrion.md) | Transcendence | Assassin: anti-Mage and anti-Priest, armor-ignoring damage | 2026-11-29 |

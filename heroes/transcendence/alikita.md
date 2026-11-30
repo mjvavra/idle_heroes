@@ -2,31 +2,53 @@
 name: Infinite Era - Alikita
 faction: Transcendence
 class: Mage
-role: TODO (skill text not captured yet)
-patch: in-game Hero Document, captured 2026-11-24
-last_updated: 2026-11-24
+role: AoE damage / Attribute Reduction / buff conversion (based on skill text)
+patch: in-game skill text, captured 2026-11-29
+last_updated: 2026-11-29
 sources: in-game screenshots (personal)
 ---
 
 # Infinite Era - Alikita
 
 ## Summary
-TODO: add once the skill text is captured.
+A Transcendence Mage that turns enemy Attribute Buffs into Attribute Reductions with **Authority Manipulation**, and turns Attribute Reductions on Alikita or allies into buffs with **Structure Inversion**. The active skill deals more damage for each debuff on the target.
 
 > Game rule: you can't put more than one Transcendence hero with the same name in a lineup.
 
 ## Reference stats (Hero Document)
-Stats shown in the in-game Hero Document at max level and tier, captured 2026-11-24. Compare against your own copy in the [roster](../../account/roster.md).
+Stats shown in the in-game Hero Document at max level and tier, captured 2026-11-24 and unchanged on 2026-11-29. Compare against your own copy in the [roster](../../account/roster.md).
 
 | Level | Tier | Power | HP | Attack | Armor | Speed |
 |---|---|---|---|---|---|---|
 | 250/250 | 6 | 177K | 729,344 | 54,700 | 1,554 | 1,289 |
 
 ## Skills
-TODO: screenshot each of the 4 skill popups (1 active, then the Tier 2, Tier 4 and Tier 6 passives).
+Skill text copied from the game. The tier at which each skill unlocks is in brackets.
 
-## How she works (analysis, unverified in play)
-TODO
+### Active: Law of Infinite Era
+Deals (540% of Attack) damage to all enemies 2 times and inflicts **Authority Manipulation** 1 time; afterward, deals extra (400% of Attack) damage to all targets who have taken damage; and with every 1 debuff the target has, the extra damage will be increased by (400% of Attack) damage.
+
+- **Authority Manipulation:** Skill effect. Converts 1 random Attribute Buff owned into corresponding Attribute Reduction.
+
+### Passive: Collapse Befalling (Tier 2 unlock)
+Changes the basic attack to: Deals (540% of Attack) damage to all enemies and randomly inflicts **Data Destruction** 1-3 times.
+
+- **Data Destruction:** Randomly inflicts 1 of the following effects for 1 round: Attack -10%, Damage Reduction -7%, Speed -15, Energy -20 (not affected by the lasting rounds), Armor -12%, Crit -8%, and Crit Damage -15%.
+
+### Passive: Cataclysm Reshaping (Tier 4 unlock)
+At the end of each round, transfers 1 Attribute Reduction from 2 random allies (excluding self) to self and grants self **Structure Inversion** 2 times.
+
+- **Structure Inversion:** Converts 1 random Attribute Reduction owned into corresponding Attribute Buff.
+
+### Passive: Wipe Out (Tier 6 unlock)
+When being killed, inflicts **Authority Manipulation** on all enemies 1 time and inflicts 1 layer of **Curse of Decay** on them respectively. Meanwhile, grants all allies **Structure Inversion** 1 time, increasing All Damage Dealt by allies to enemies with Attribute Reduction by 10% for 3 rounds.
+
+- **Curse of Decay:** Mark. Triggered when the target receives attribute buff. Once triggered, each layer of Curse of Decay offsets 1 layer of attribute buff and deals (540% of Attack) damage. After that, the Curse of Decay expires.
+
+## How they work (analysis, unverified in play)
+- **The active skill rewards debuffs.** Extra damage starts at 400% of Attack and grows by 400% per debuff. Which effects count as a debuff is open question Q13.
+- **Alikita cleans up for allies.** Each round, Alikita takes Attribute Reductions from 2 allies and tries to convert 2 into buffs.
+- **Dying still helps the team.** Wipe Out debuffs enemies and raises allies' damage against enemies with Attribute Reduction for 3 rounds.
 
 ## Best game modes
 | Mode | Rating | Notes |
@@ -39,9 +61,9 @@ TODO
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** TODO
+- **Pairs well with:** TODO, possibly heroes that apply many debuffs
 - **Countered by:** TODO
-- **Counters:** TODO
+- **Counters:** TODO, possibly teams that rely on Attribute Buffs
 
 ## Investment priority
 TODO

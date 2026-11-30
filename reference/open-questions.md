@@ -20,6 +20,8 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
 | Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie and Sun Wukong both raise it.) | Sylvie and Sun Wukong skill text |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (no hidden scroll text) |
+| Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
+| Q14 | 2026-11-29 | Hero grid | Is the **row 1, column 7** portrait (smooth green helmet or mask) Basilisk? | Transcendence hero grid |
 
 ## Answered
 

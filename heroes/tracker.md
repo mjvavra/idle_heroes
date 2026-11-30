@@ -16,12 +16,12 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 9 |
-| Partial | 1 (Alikita) |
-| To do | 28 |
+| Done | 12 |
+| Partial | 0 |
+| To do | 26 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
-[Alikita](transcendence/alikita.md) is **Partial** (skill text missing). The grid slot isn't identified yet, so Alikita is one of the 29 unnamed slots below. The other 28 are to do.
+[Basilisk](transcendence/basilisk.md) is **Done**, but the grid slot isn't confirmed yet (possibly row 1, column 7). Basilisk is one of the 27 unnamed slots below. The other 26 are to do.
 
 Slots run left to right, with 8 columns per row. Documented heroes were matched to portraits by their art. Descriptions only help find the portrait. Slots can shift when the game adds heroes.
 
@@ -31,9 +31,9 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 1 | 2 | [Erskor](transcendence/erskor.md) | Done |
 | 1 | 3 | [Umbrion](transcendence/umbrion.md) | Done |
 | 1 | 4 | [Mareia](transcendence/mareia.md) | Done |
-| 1 | 5 | Gold helmet with blue trim | To do |
+| 1 | 5 | [Oscar](transcendence/oscar.md) | Done |
 | 1 | 6 | [Madeleine](transcendence/madeleine.md) | Done |
-| 1 | 7 | Smooth green helmet or mask | To do |
+| 1 | 7 | Smooth green helmet or mask (possibly Basilisk) | To confirm |
 | 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done |
 | 2 | 1 | [Vespera](transcendence/vespera.md) | Done |
 | 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done |
@@ -42,7 +42,7 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 2 | 5 | Tan horned helmet, green eyes | To do |
 | 2 | 6 | Thorn crown, red flower over one eye | To do |
 | 2 | 7 | Lime-green hair with bangs | To do |
-| 2 | 8 | Dark blue face, pale blue hair, white markings | To do |
+| 2 | 8 | [Alikita](transcendence/alikita.md) | Done |
 | 3 | 1 | White hair, headset, violet eyes | To do |
 | 3 | 2 | White hair, gold mask around the eyes | To do |
 | 3 | 3 | Dark face, pale hair, glowing gold eyes | To do |
