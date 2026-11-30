@@ -45,5 +45,5 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Vespera, Stygian Twilight](transcendence/vespera.md) | Transcendence | Priest: Lethal Incense debuff, team buffs, Stygian Mark | 2026-11-24 |
 | [Vulcan, Doom Terminator](transcendence/vulcan.md) | Transcendence | Warrior: Charged Energy burst, Freeze, self-shield | 2026-11-29 |
 | [Williams, Roseheart Fanatic](transcendence/williams.md) | Transcendence | Ranger: Silence, Energy denial, burst | 2026-11-29 |
-| [Xia, Sword Flash](transcendence/xia.md) | Transcendence | Assassin: Armor-ignoring damage, dodge (Tier 6 TODO) | 2026-11-29 |
+| [Xia, Sword Flash](transcendence/xia.md) | Transcendence | Assassin: Armor-ignoring damage, dodge, Impeccable Flow | 2026-11-29 |
 | [Yorhm Tum, Lord of Sparkles](transcendence/yorhm-tum.md) | Transcendence | Assassin: lowest-HP burst, chase-and-attacks, Dodge | 2026-11-29 |

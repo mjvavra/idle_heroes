@@ -16,8 +16,8 @@ Which heroes still need a page. This tracks documentation only and says nothing 
 
 | Status | Count |
 |---|---|
-| Done | 37 |
-| Partial | 1 (Xia: Tier 6 skill missing) |
+| Done | 38 |
+| Partial | 0 |
 | To do | 0 |
 | **Total** | **38** (complete grid, confirmed by the player 2026-11-29) |
 
@@ -62,7 +62,7 @@ Slots run left to right, with 8 columns per row. Documented heroes were matched 
 | 5 | 3 | [Jahra](transcendence/jahra.md) | Done |
 | 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done |
 | 5 | 5 | [Halora](transcendence/halora.md) | Done |
-| 5 | 6 | [Xia](transcendence/xia.md) | Partial |
+| 5 | 6 | [Xia](transcendence/xia.md) | Done |
 
 ## Other factions
 

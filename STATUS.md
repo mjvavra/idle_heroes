@@ -6,13 +6,12 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-29_
 
 ## Now
-- Documenting hero base skills from the in-game Hero Document (37 of 38 Transcendence heroes done).
+- Documenting hero base skills from the in-game Hero Document (all 38 Transcendence heroes done).
 
 ## Next
 - Send the player's own roster screenshots so the roster can be compared with the reference stats.
 - Document the upgrade systems listed in `systems/hero-progression.md`.
 - Answer open questions Q1–Q9, Q12, Q13, Q16 and Q18–Q26 in `reference/open-questions.md`.
-- Finish the last Transcendence hero: Xia's Tier 6 skill (see `heroes/tracker.md`).
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -28,3 +27,4 @@ _Last updated: 2026-11-29_
 - 2026-11-29: Mockman, Freya and Holmes Young pages added.
 - 2026-11-29: Eos, Aspen, Vesa, Jahra, Asmodel, Halora and Xia pages added; Q15 answered from Aspen's text.
 - 2026-11-29: Hero progression overview added; hero pages labeled as 10 Star.
+- 2026-11-29: Xia completed; base skills documented for all 38 Transcendence heroes.

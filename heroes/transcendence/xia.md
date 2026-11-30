@@ -40,12 +40,13 @@ After releasing the active skill or basic attack, [Sword Flash - Xia] obtains 1 
 
 - **Sharpness:** Skill effect. Has a 100% chance to dodge the next active skill or basic attack received, deals Armor-ignoring damage by 750% of Attack against the enemy with the lowest HP for 2 times, and has a 33% chance to deal extra damage by 15% of max HP against all enemies (damage caps at 1500% of Attack).
 
-### Passive: TODO (Tier 6 unlock)
-TODO: the Tier 6 popup hasn't been captured. The text so far doesn't say how **Impeccable Flow** is gained.
+### Passive: Will of the Sword (Tier 6 unlock)
+Every 8 successful dodges or blocks grants [Sword Flash - Xia] 1 layer of **Impeccable Flow**. Each kill by [Sword Flash - Xia] grants her 1 layer of **Impeccable Flow**.
 
 ## How they work (analysis, unverified in play)
 - **Impeccable Flow changes the active skill** from a single target to all enemies, with healing.
 - **Sharpness guarantees a dodge** after each of Xia's attacks and turns it into damage.
+- **Impeccable Flow comes from kills and from every 8 dodges or blocks**, and Sharpness dodges should count toward those 8.
 
 ## Best game modes
 | Mode | Rating | Notes |
