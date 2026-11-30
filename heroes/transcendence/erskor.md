@@ -57,7 +57,7 @@ Each time self chases and attacks or counterattacks through **Relentless Devouri
 - **Stellar Collapse:** Skill effect. Increases Control Immunity by 20%, Damage Reduction by 15%, Damage Reduction Offset by 10%, chase-and-attack's and counterattack's All Damage Dealt by 20%, and damage dealt by **Astral Rupture** by 50%.
 
 ## Void Imprint skills
-Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge. Unlike Lethia, Erskor's Void Imprint enhanced skill names are the same as his base skill names.
+Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge.
 
 ### Active: Starburn Annihilation (Void Imprint)
 Active Skill: Deals (2000% of Attack) damage to all enemies, additionally deals (2000% of Attack) damage to targets with **Star-Devouring Mark**, and additionally deals damage equal to 20% of their Max. HP to them (caps at 3000% of self Attack). For every 1 target with **Star-Devouring Mark** hit, self gains 1 layer of **Devouring Power**.

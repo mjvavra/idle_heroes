@@ -40,15 +40,15 @@ Purple nodes shown as single-stat choosable imprints (Armor / Armor Break / Prec
 ### Lethia (captured 2026-11-30)
 Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost). This is different from Alikita's single-stat purple nodes. See Q36 for whether Resonance Imprint is the default node type or a separate choosable option.
 
+Note: Lethia's VI node popups show different internal titles from her skill names (e.g. the active skill "Dream's End · Soul Requiem" has a VI popup titled "Umbral Centipede's Embrace"), but the skill names on her hero page remain the same as 10 Star.
+
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
-| 1 | +123,975 | +2,700 | Resonance Imprint: Attack +1,600 / HP +88,160 | Venomous Heart (Tier 2 skill) |
-| 2 | +165,300 | +3,600 | Resonance Imprint: Attack +2,000 / HP +110,200 | Soul Offering (Tier 4 skill) |
-| 3 | +206,625 | +4,500 | Resonance Imprint: Attack +2,900 / HP +132,240 | Prayer of Suffering (Tier 6 skill) |
-| 4 | +330,600 | +7,200 | Imprint of Speed: Speed +100 | Umbral Centipede's Embrace (active skill) |
+| 1 | +123,975 | +2,700 | Resonance Imprint: Attack +1,600 / HP +88,160 | Spirit Butterfly's Bloom (Tier 2 skill) |
+| 2 | +165,300 | +3,600 | Resonance Imprint: Attack +2,000 / HP +110,200 | Lament of the Sunken Abyss (Tier 4 skill) |
+| 3 | +206,625 | +4,500 | Resonance Imprint: Attack +2,900 / HP +132,240 | Embrace of the Beyond (Tier 6 skill) |
+| 4 | +330,600 | +7,200 | Imprint of Speed: Speed +100 | Dream's End · Soul Requiem (active skill) |
 | **Total** | **HP +826,500** | **Attack +18,000** | | |
-
-Note: Lethia's Void Imprint skill names are entirely different from her base 10 Star skill names (e.g. the active skill is "Dream's End · Soul Requiem" at base, and "Umbral Centipede's Embrace" after the Void Imprint). Alikita's and Erskor's Void Imprint skill names match their base names.
 
 ### Erskor (captured 2026-11-30)
 Purple nodes (groups 1–3) not captured in this batch — screenshots show only the blue HP/Attack nodes and the Speed node. The node 3 type (Resonance Imprint or single-stat) is unknown for Erskor.

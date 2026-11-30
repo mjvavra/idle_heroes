@@ -48,10 +48,10 @@ At the start of each battle, she gains **Crimson Soul Pact** until the battle en
 - **Shield:** Skill effect. Absorbs direct damage and damage over time, and disappears when it reaches 0. Shield strength is capped at 100% of the owner's HP.
 
 ## Void Imprint skills
-Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge. Unlike Alikita, Lethia's Void Imprint enhanced skill names are entirely different from her base skill names; the original skill is noted in parentheses.
+Enhanced skill text from [Void Imprints](../../systems/void-imprints.md), copied from the game (captured 2026-11-30). The base 10 Star text is above. Every skill node is 1/1 with a "2" badge. Lethia's skills keep their original names on her hero page; the VI popup for each skill shows a different internal title (noted in italics below).
 
-### Active: Umbral Centipede's Embrace (Void Imprint)
-*(enhances Dream's End · Soul Requiem)*
+### Active: Dream's End · Soul Requiem (Void Imprint)
+*(VI popup title: Umbral Centipede's Embrace)*
 
 Deals (500% of Attack) damage to all enemies and **Poisons** them, dealing (1000% of Attack) damage for 3 rounds. Meanwhile, changes the basic attacks of targets with **Bewitching Venom** to: deals (800% of Attack) damage to self, while Lethia restores HP equal to 25% of lost HP, lasting for 2 rounds.
 
@@ -59,22 +59,22 @@ Deals (500% of Attack) damage to all enemies and **Poisons** them, dealing (1000
 
 *Enhance the original active skill (Umbral Centipede's Embrace)*
 
-### Passive: Venomous Heart (Void Imprint)
-*(enhances Spirit Butterfly's Bloom)*
+### Passive: Spirit Butterfly's Bloom (Void Imprint)
+*(VI popup title: Venomous Heart)*
 
 HP +30%, Control Immunity +20%, Attack +20%, and Effect of Being Healed +30%.
 
 *Enhance the original passive skill (Venomous Heart)*
 
-### Passive: Soul Offering (Void Imprint)
-*(enhances Lament of the Sunken Abyss)*
+### Passive: Lament of the Sunken Abyss (Void Imprint)
+*(VI popup title: Soul Offering)*
 
 Changes the basic attack to: Deals (600% of Attack) damage to 3 enemies. If the target has **Bewitching Venom**, additionally reduces their Energy by 20.
 
 *Enhance the original passive skill (Soul Offering)*
 
-### Passive: Prayer of Suffering (Void Imprint)
-*(enhances Embrace of the Beyond)*
+### Passive: Embrace of the Beyond (Void Imprint)
+*(VI popup title: Prayer of Suffering)*
 
 At the beginning of each round or when self enters the battle, inflicts **Bewitching Venom** on 1 ally with the highest Attack and 1 ally with the highest Speed for 1 round, and reduces their effect of being healed by 25% for 1 round. Whenever self takes damage, deals damage equal to 70% of that damage taken to targets with **Bewitching Venom**, and **Poison** them, dealing (250% of Attack) damage for 2 rounds.
 
@@ -86,7 +86,7 @@ At the beginning of each round or when self enters the battle, inflicts **Bewitc
 ## Tree of Origin skills
 Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), captured 2026-11-30. Three levels unlock per skill in sequence: **Pure** → **Deep** → **Noble**. The effects add on top of the Void Imprint skill text above.
 
-Note: skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Dream's End shows 5000% vs Void Imprint Umbral Centipede's Embrace 500% AoE). The same unexplained gap applies to all four skills — see open question Q32.
+Note: skill popups viewed within the Tree of Origin show damage values higher than the Void Imprint text (e.g. Dream's End · Soul Requiem shows 5000% vs the Void Imprint version's 500% AoE). The same unexplained gap applies to all four skills — see open question Q32.
 
 Sublimation effects are matched to skills by content; the screenshots do not clearly show which node is selected.
 
