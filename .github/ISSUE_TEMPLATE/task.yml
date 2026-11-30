@@ -1,6 +1,7 @@
 name: Task
 description: A piece of work for the wiki. Add the `ai-ready` label when Claude can do it alone.
 labels: ["triage"]
+projects: ["mjvavra/1"]
 body:
   - type: markdown
     attributes:
