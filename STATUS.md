@@ -6,12 +6,12 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-11-30_
 
 ## Now
-- Void Imprint documentation in progress: Alikita and Lethia complete.
+- Nothing in progress.
 
 ## Next
 - Continue Void Imprints for other heroes (send screenshots).
 - Verify Transition Temple capacity table `?` values from in-game (Q35).
-- Send Destiny Transition screenshots for Alikita (skill changes per rank).
+- Send Destiny Transition screenshots for Alikita (skill changes per rank, option 1 and 2 unlock thresholds).
 - Clarify what Divine Power stars actually do in gameplay (Q33).
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
@@ -19,7 +19,7 @@ _Last updated: 2026-11-30_
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
-- Destiny Transition page waiting on screenshots.
+- Destiny Transition D1–D5 Spiritual Pivot options waiting on screenshots (rank thresholds for options 1 and 2 not captured).
 
 ## Done
 - 2026-11-24: Knowledge base, templates, screenshot skill and public wiki set up; 8 Transcendence hero pages added.
@@ -38,3 +38,5 @@ _Last updated: 2026-11-30_
 - 2026-11-30: Void Imprint V1–V4 costs, Tree of Origin level progression, and Destiny Transition page added from web research (hekym.github.io/ih-tool, unverified). Q24, Q25, Q26 answered (unverified). Unlock order documented.
 - 2026-11-30: Transition Temple page added from in-game screenshots; 30-level table (many `?` values need in-game verification). Q1 answered (winged star = Divine Power). Q26 fully confirmed from screenshots. Added Q33–Q35.
 - 2026-11-30: Lethia Void Imprint skills added (all 4 enhanced skills captured). Q31 answered (node values differ per hero). Q36 added (Resonance Imprint). Discovery: Lethia's enhanced skill names differ from base names; Alikita's kept the same names.
+- 2026-11-30: Lethia Tree of Origin skills added (12 sublimation effects + Core of Origin). Q32 updated (confirmed on Lethia: in-tree values higher than Void Imprint text).
+- 2026-11-30: Lethia Destiny Transition D6 Nirvana skills added (Transition Skill, 6 Spiritual Pivots, Moon Abyss). Q37 answered (Spiritual Pivots are pick-one-of-three; option 3 = Nirvana). DT system page updated with pick-one mechanic and hero reference.

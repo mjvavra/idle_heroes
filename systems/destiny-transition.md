@@ -83,7 +83,7 @@ The totals (Lv 1→100) are confirmed by the AkuDemon table above.
 
 ## Skills and effects
 
-Each hero has a **Transition Skill** (a triggered in-battle ability) and **Spiritual Pivot** upgrade slots, each with 3 upgrade levels. A special pivot called **Moon Abyss** (at D6 Nirvana) replaces the Transition Skill with an enhanced version.
+Each hero has a **Transition Skill** (a triggered in-battle ability) and several **Spiritual Pivot** upgrade slots. Each Spiritual Pivot has 3 options; you **pick exactly one**. Options unlock progressively by DT rank — option 3 becomes available at D6 Nirvana. A special pivot called **Moon Abyss** (D6 Nirvana unlock) replaces the Transition Skill with an enhanced version.
 
 **Battle resources introduced by Destiny Transition:**
 
