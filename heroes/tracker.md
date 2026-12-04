@@ -1,6 +1,6 @@
 ---
 name: Hero documentation tracker
-last_updated: 2026-11-30
+last_updated: 2026-12-04
 sources: in-game Transcendence hero grid, captured 2026-11-29
 ---
 
@@ -27,8 +27,8 @@ Each hero can be documented at up to four levels:
 |---|---|---|---|---|---|---|
 | 1 | 1 | [Lethia](transcendence/lethia.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 2 | [Erskor](transcendence/erskor.md) | Done | Partial | Done | D6 Nirvana |
-| 1 | 3 | [Umbrion](transcendence/umbrion.md) | Done | — | — | — |
-| 1 | 4 | [Mareia](transcendence/mareia.md) | Done | — | — | — |
+| 1 | 3 | [Umbrion](transcendence/umbrion.md) | Done | Done | Done | D6 Nirvana |
+| 1 | 4 | [Mareia](transcendence/mareia.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 5 | [Oscar](transcendence/oscar.md) | Done | — | — | — |
 | 1 | 6 | [Madeleine](transcendence/madeleine.md) | Done | — | — | — |
 | 1 | 7 | [Basilisk](transcendence/basilisk.md) | Done | — | — | — |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-**Summary (2026-11-30):** Base 38/38 · VI 3/38 (Erskor partial — purple nodes not captured) · ToO 3/38 · DT 2/38
+**Summary (2026-11-30):** Base 38/38 · VI 5/38 (Erskor partial — purple nodes not captured; Mareia and Umbrion purple nodes also not captured) · ToO 5/38 · DT 4/38
 
 ## Other factions
 

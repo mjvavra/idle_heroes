@@ -32,6 +32,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q33 | 2026-11-30 | Progression | What do **Divine Power stars** actually do in gameplay? The Transition Temple Help screen says the upgraded Temple "can also provide more Divine Power bonus effects" but does not say what those effects are. | Transition Temple Help screen, 2026-11-30 |
 | Q34 | 2026-11-30 | Transition Temple | What are the exact **Temple upgrade requirements** (how many heroes at which DT rank and level are needed to upgrade each Temple Level)? | Not shown in the capacity table screenshots |
 | Q35 | 2026-11-30 | Transition Temple | Many capacity values in the 30-level table are unread (`?`). **Verify the `?` cells** (especially Temple Levels 7–9, columns D3–D6 for levels 12–17, and all of level 19) from the in-game Transition Temple screen. | `systems/transition-temple.md` table |
+| Q38 | 2026-11-30 | Destiny Transition | At what **DT level** do Spiritual Pivot options 1 and 2 unlock? Option 3 is confirmed at D6 Nirvana (Lv 100); options 1 and 2 unlock earlier but exact thresholds not yet captured. | All four hero DT sections (`heroes/transcendence/lethia.md`, `erskor.md`, `umbrion.md`, `mareia.md`) |
 
 ## Answered
 

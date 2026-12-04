@@ -153,7 +153,7 @@ Core Liberation (Lv: 3): At the end of each round, for 1 layer of **Devouring Po
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
-Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. The options unlock progressively by DT rank; option 3 becomes available at Nirvana. Exact rank thresholds for options 1 and 2 are not yet captured.
+Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. The options unlock progressively by DT level; option 3 becomes available at D6 Nirvana (Lv 100). Exact level thresholds for options 1 and 2 are not yet captured.
 
 Note: Erskor's 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are identical to Lethia's. The options within each pivot are hero-specific.
 
@@ -165,40 +165,40 @@ Governs how **Transition Power** is generated. Pick one option.
 
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | Earlier rank | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
-| 2 | Earlier rank | When active skill hits a target, obtains 6 layers of **Transition Power**. |
-| 3 | Nirvana | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+| 1 | DT level (unknown) | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | DT level (unknown) | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 3 | D6 Nirvana (Lv 100) | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
 
 ### Spiritual Pivot · Glowed Glory
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | Earlier rank | Deals extra damage equal to 10% of the target's Max. HP (caps at 1500% of self Attack). |
-| 2 | Earlier rank | Additionally deals (1000% of Attack) damage to the targets. |
-| 3 | Nirvana | Additionally increases all allies' Crit by 10% and Crit Damage by 20% for 2 rounds. |
+| 1 | DT level (unknown) | Deals extra damage equal to 10% of the target's Max. HP (caps at 1500% of self Attack). |
+| 2 | DT level (unknown) | Additionally deals (1000% of Attack) damage to the targets. |
+| 3 | D6 Nirvana (Lv 100) | Additionally increases all allies' Crit by 10% and Crit Damage by 20% for 2 rounds. |
 
 ### Spiritual Pivot · Acheron Barque
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | Earlier rank | Additionally increases all front-line allies' Control Immunity by 10% for 2 rounds. |
-| 2 | Earlier rank | Additionally reduces the target's Armor by 20% for 2 rounds. |
-| 3 | Nirvana | Additionally reduces the targets' Attack by 15% for 2 rounds. |
+| 1 | DT level (unknown) | Additionally increases all front-line allies' Control Immunity by 10% for 2 rounds. |
+| 2 | DT level (unknown) | Additionally reduces the target's Armor by 20% for 2 rounds. |
+| 3 | D6 Nirvana (Lv 100) | Additionally reduces the targets' Attack by 15% for 2 rounds. |
 
 ### Spiritual Pivot · Comet Hop
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | Earlier rank | Additionally deals damage equal to 15% of the Max. HP of targets with **Star-Devouring Mark** (caps at 1500% of self Attack). |
-| 2 | Earlier rank | Additionally increases self Control Immunity by 15% for 2 rounds. |
-| 3 | Nirvana | Additionally grants self a **Shield** equal to 1200% of Attack. |
+| 1 | DT level (unknown) | Additionally deals damage equal to 15% of the Max. HP of targets with **Star-Devouring Mark** (caps at 1500% of self Attack). |
+| 2 | DT level (unknown) | Additionally increases self Control Immunity by 15% for 2 rounds. |
+| 3 | D6 Nirvana (Lv 100) | Additionally grants self a **Shield** equal to 1200% of Attack. |
 
 ### Spiritual Pivot · Sun Halo
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | Earlier rank | Increases self All Damage Dealt by 15% for 2 rounds. |
-| 2 | Earlier rank | Additionally increases self All-damage Reduction by 15% for 2 rounds. |
-| 3 | Nirvana | Additionally increases self Speed by 100 for 2 rounds. |
+| 1 | DT level (unknown) | Increases self All Damage Dealt by 15% for 2 rounds. |
+| 2 | DT level (unknown) | Additionally increases self All-damage Reduction by 15% for 2 rounds. |
+| 3 | D6 Nirvana (Lv 100) | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss
-Replaces the Transition Skill with an enhanced version (Nirvana unlock).
+Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock).
 
 Changes the Transition Skill to: When self has 12 layers of **Transition Power**, consumes all **Transition Power** to inflict **Astral Ruptures** on all enemies 1 time, additionally deals (2000% of Attack) damage, and reduces their Damage Reduction by 12% and Speed by 50; if self is in **Stellar Collapse**, at the beginning of the next round, has a 80% chance to inflict **Star-Devouring Mark** on 2 enemies without **Star-Devouring Mark** for 1 round.
 

@@ -3,23 +3,25 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-11-30_
+_Last updated: 2026-12-04_
 
 ## Now
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 2/38 · ToO 2/38 · DT 1/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 5/38 · ToO 5/38 · DT 4/38. Priority: heroes you actively use or plan to invest in.
+- Erskor VI purple nodes (groups 1–3) not yet captured.
+- Alikita DT not yet captured.
 - Verify Transition Temple capacity table `?` values from in-game (Q35).
-- Send Destiny Transition screenshots for Alikita (remaining ranks, option 1 and 2 unlock thresholds).
+- Capture DT option 1 and 2 unlock level thresholds in-game (Q38).
 - Clarify what Divine Power stars actually do in gameplay (Q33).
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
-- Answer open questions Q2–Q9, Q12, Q13, Q18–Q23, Q28, Q30, Q32 in `reference/open-questions.md`.
+- Answer open questions Q2–Q9, Q12, Q13, Q18–Q23, Q28, Q30 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
-- Destiny Transition D1–D5 Spiritual Pivot options waiting on screenshots (rank thresholds for options 1 and 2 not captured).
+- Destiny Transition D1–D5 Spiritual Pivot options waiting on screenshots (level thresholds for options 1 and 2 not captured — Q38).
 
 ## Done
 - 2026-11-24: Knowledge base, templates, screenshot skill and public wiki set up; 8 Transcendence hero pages added.
@@ -41,4 +43,5 @@ _Last updated: 2026-11-30_
 - 2026-11-30: Lethia Tree of Origin skills added (12 sublimation effects + Core of Origin). Q32 updated (confirmed on Lethia: in-tree values higher than Void Imprint text).
 - 2026-11-30: Lethia Destiny Transition D6 Nirvana skills added (Transition Skill, 6 Spiritual Pivots, Moon Abyss). Q37 answered (Spiritual Pivots are pick-one-of-three; option 3 = Nirvana). DT system page updated with pick-one mechanic and hero reference.
 - 2026-11-30: Erskor Void Imprint, Tree of Origin, and Destiny Transition D6 Nirvana skills added. Discovery: Spiritual Pivot names are the same for Lethia and Erskor (likely universal). Note: Erskor's VI purple nodes (groups 1–3) not captured yet.
-- 2026-11-30: Lethia VI skills corrected — previous batch was the wrong hero. Correct VI skills added from new screenshots. Q32 answered (in-tree values are at Pure sublimation level). ToO notes updated on Alikita, Lethia, Erskor pages.
+- 2026-11-30: Lethia VI skills corrected — previous batch was the wrong hero. Correct VI skills added from new screenshots.
+- 2026-12-04: Q32 answer corrected: in-tree popup shows the **ToO base upgrade** values (a one-time pre-sublimation upgrade), not Pure sublimation values. ToO base upgrade comparison tables added to Alikita, Lethia, and Erskor pages. ToO system page updated with "Skill base upgrade" section. DT pivot option labels corrected to be level-based (Q38 added). TP threshold table added to DT system page (Lethia 5, Mareia 6, Erskor 12, Umbrion 12). Umbrion and Mareia VI / ToO / DT D6 Nirvana sections added. Void Imprints page updated with Umbrion and Mareia node tables. Tracker: VI 5/38 · ToO 5/38 · DT 4/38.
