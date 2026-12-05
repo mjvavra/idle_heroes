@@ -83,7 +83,18 @@ The totals (Lv 1→100) are confirmed by the AkuDemon table above.
 
 ## Skills and effects
 
-Each hero has a **Transition Skill** (a triggered in-battle ability) and several **Spiritual Pivot** upgrade slots. Each Spiritual Pivot has 3 options; you **pick exactly one**. Options unlock progressively by DT **level** (not by rank name) — option 3 becomes available at D6 Nirvana (Lv 100, the cumulative level 600 cap). The specific level thresholds for options 1 and 2 are not yet captured. A special pivot called **Moon Abyss** (D6 Nirvana unlock) replaces the Transition Skill with an enhanced version.
+Each hero has a **Transition Skill** (a triggered in-battle ability) and 6 **Spiritual Pivot** upgrade slots. Each Spiritual Pivot has 3 options; you **pick exactly one**. The pivots unlock one per DT rank:
+
+| Rank | Pivot unlocked |
+|---|---|
+| D1 Origin | Phantom Dawn |
+| D2 Surge | Glowed Glory |
+| D3 Chaos | Acheron Barque |
+| D4 Core | Comet Hop |
+| D5 Polystar | Sun Halo |
+| D6 Nirvana | Moon Abyss |
+
+Within each pivot, options 1 and 2 are available as soon as the pivot unlocks. Option 3 within every pivot requires D6 Nirvana (Lv 100). **Moon Abyss** (D6 Nirvana) is special — it replaces the Transition Skill entirely with an enhanced version, and has only one option.
 
 **Battle resources introduced by Destiny Transition:**
 
@@ -101,9 +112,9 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Erskor | 12 |
 | Umbrion | 12 |
 
-Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot skills for each rank are not yet captured.
+Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) appear to be universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, and Mareia. The options within each pivot are hero-specific.
+The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, and Mareia. The options within each pivot are hero-specific.
 
 | Hero | DT rank captured | Page |
 |---|---|---|

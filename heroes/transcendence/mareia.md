@@ -163,49 +163,49 @@ Core Liberation (Lv: 3): At the end of each round, for every 1 enemy with **Stai
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
-Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. The options unlock progressively by DT level; option 3 becomes available at D6 Nirvana (Lv 100). Exact level thresholds for options 1 and 2 are not yet captured.
+Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. Each pivot unlocks at a specific DT rank (D1–D5); options 1 and 2 within each pivot are available when the pivot first unlocks. Option 3 within each pivot becomes available at D6 Nirvana (Lv 100). Moon Abyss (D6 Nirvana) replaces the Transition Skill entirely.
 
 ### Transition Skill
 When self has 6 layers of **Transition Power**, consumes 6 layers of them to deal (1000% of Attack) damage to all enemies, with a 40% chance to respectively **Freeze** each target for 2 rounds. Afterward, inflicts **Stain** on targets with control effects for 4 rounds. For Bosses that cannot be controlled, additionally deals (1500% of Attack) damage to them.
 
-### Spiritual Pivot · Phantom Dawn
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
 Governs how **Transition Power** is generated. Pick one option.
 
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | DT level (unknown) | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
-| 2 | DT level (unknown) | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 1 | D1 Origin | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | D1 Origin | When active skill hits a target, obtains 6 layers of **Transition Power**. |
 | 3 | D6 Nirvana | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
 
-### Spiritual Pivot · Glowed Glory
+### Spiritual Pivot · Glowed Glory (D2 Surge)
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | DT level (unknown) | Additionally reduces all enemies' Armor by 15% and Precision by 15% for 2 rounds. |
-| 2 | DT level (unknown) | Deals extra damage equal to 15% of the target's Max. HP (caps at 1500% of self Attack). |
+| 1 | D2 Surge | Additionally reduces all enemies' Armor by 15% and Precision by 15% for 2 rounds. |
+| 2 | D2 Surge | Deals extra damage equal to 15% of the target's Max. HP (caps at 1500% of self Attack). |
 | 3 | D6 Nirvana | Deals extra damage equal to 20% of the target's lost HP (caps at 1500% of self Attack). |
 
-### Spiritual Pivot · Acheron Barque
+### Spiritual Pivot · Acheron Barque (D3 Chaos)
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | DT level (unknown) | Additionally reduces the targets' Control Immunity by 10% for 2 rounds. |
-| 2 | DT level (unknown) | Additionally reduces targets' Damage Reduction by 10% for 2 rounds. |
+| 1 | D3 Chaos | Additionally reduces the targets' Control Immunity by 10% for 2 rounds. |
+| 2 | D3 Chaos | Additionally reduces targets' Damage Reduction by 10% for 2 rounds. |
 | 3 | D6 Nirvana | Additionally reduces the targets' Speed by 50 for 2 rounds. |
 
-### Spiritual Pivot · Comet Hop
+### Spiritual Pivot · Comet Hop (D4 Core)
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | DT level (unknown) | Additionally reduces the front-line enemies' Energy by 15. |
-| 2 | DT level (unknown) | Additionally deals (1300% of Attack) damage to back-line enemies 1 time. |
+| 1 | D4 Core | Additionally reduces the front-line enemies' Energy by 15. |
+| 2 | D4 Core | Additionally deals (1300% of Attack) damage to back-line enemies 1 time. |
 | 3 | D6 Nirvana | Additionally deals (1800% of Attack) damage to front-line enemies 1 time. |
 
-### Spiritual Pivot · Sun Halo
+### Spiritual Pivot · Sun Halo (D5 Polystar)
 | Option | Unlocks | Effect |
 |---|---|---|
-| 1 | DT level (unknown) | Additionally deals (1200% of Attack) damage to targets with **Stain**. |
-| 2 | DT level (unknown) | Additionally increases self All-damage Reduction by 8% for 2 rounds. |
+| 1 | D5 Polystar | Additionally deals (1200% of Attack) damage to targets with **Stain**. |
+| 2 | D5 Polystar | Additionally increases self All-damage Reduction by 8% for 2 rounds. |
 | 3 | D6 Nirvana | Additionally increases self Speed by 70 for 2 rounds. |
 
-### Spiritual Pivot · Moon Abyss
+### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock).
 
 Changes the Transition Skill to: When self has 6 layers of **Transition Power**, consumes 6 layers of them to deal (2000% of Attack) damage to all enemies, with a 60% chance to respectively **Freeze** each target for 2 rounds. Afterward, inflicts **Stain** on targets with control effects for 4 rounds. For heroes without Control effects, reduces their Speed by 30 and Attack by 15% for 2 rounds; for Bosses that cannot be controlled, additionally deals (2500% of Attack) damage to them.
