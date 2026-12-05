@@ -175,35 +175,35 @@ Governs how **Transition Power** is generated. Pick one option.
 |---|---|
 | 1 | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
 | 2 | When active skill hits a target, obtains 6 layers of **Transition Power**. |
-| 3 | D6 Nirvana | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+| 3 | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
 
 ### Spiritual Pivot · Glowed Glory (D2 Surge)
 | Option | Effect |
 |---|---|
 | 1 | Additionally reduces all enemies' Armor by 15% and Precision by 15% for 2 rounds. |
 | 2 | Deals extra damage equal to 15% of the target's Max. HP (caps at 1500% of self Attack). |
-| 3 | D6 Nirvana | Deals extra damage equal to 20% of the target's lost HP (caps at 1500% of self Attack). |
+| 3 | Deals extra damage equal to 20% of the target's lost HP (caps at 1500% of self Attack). |
 
 ### Spiritual Pivot · Acheron Barque (D3 Chaos)
 | Option | Effect |
 |---|---|
 | 1 | Additionally reduces the targets' Control Immunity by 10% for 2 rounds. |
 | 2 | Additionally reduces targets' Damage Reduction by 10% for 2 rounds. |
-| 3 | D6 Nirvana | Additionally reduces the targets' Speed by 50 for 2 rounds. |
+| 3 | Additionally reduces the targets' Speed by 50 for 2 rounds. |
 
 ### Spiritual Pivot · Comet Hop (D4 Core)
 | Option | Effect |
 |---|---|
 | 1 | Additionally reduces the front-line enemies' Energy by 15. |
 | 2 | Additionally deals (1300% of Attack) damage to back-line enemies 1 time. |
-| 3 | D6 Nirvana | Additionally deals (1800% of Attack) damage to front-line enemies 1 time. |
+| 3 | Additionally deals (1800% of Attack) damage to front-line enemies 1 time. |
 
 ### Spiritual Pivot · Sun Halo (D5 Polystar)
 | Option | Effect |
 |---|---|
 | 1 | Additionally deals (1200% of Attack) damage to targets with **Stain**. |
 | 2 | Additionally increases self All-damage Reduction by 8% for 2 rounds. |
-| 3 | D6 Nirvana | Additionally increases self Speed by 70 for 2 rounds. |
+| 3 | Additionally increases self Speed by 70 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock).
