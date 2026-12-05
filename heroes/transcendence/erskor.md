@@ -163,39 +163,39 @@ When self has 12 layers of **Transition Power**, consumes all **Transition Power
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 Governs how **Transition Power** is generated. Pick one option.
 
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D1 Origin | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
-| 2 | D1 Origin | When active skill hits a target, obtains 6 layers of **Transition Power**. |
-| 3 | D1 Origin | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+| Option | Effect |
+|---|---|
+| 1 | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 3 | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
 
 ### Spiritual Pivot · Glowed Glory (D2 Surge)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D2 Surge | Deals extra damage equal to 10% of the target's Max. HP (caps at 1500% of self Attack). |
-| 2 | D2 Surge | Additionally deals (1000% of Attack) damage to the targets. |
-| 3 | D2 Surge | Additionally increases all allies' Crit by 10% and Crit Damage by 20% for 2 rounds. |
+| Option | Effect |
+|---|---|
+| 1 | Deals extra damage equal to 10% of the target's Max. HP (caps at 1500% of self Attack). |
+| 2 | Additionally deals (1000% of Attack) damage to the targets. |
+| 3 | Additionally increases all allies' Crit by 10% and Crit Damage by 20% for 2 rounds. |
 
 ### Spiritual Pivot · Acheron Barque (D3 Chaos)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D3 Chaos | Additionally increases all front-line allies' Control Immunity by 10% for 2 rounds. |
-| 2 | D3 Chaos | Additionally reduces the target's Armor by 20% for 2 rounds. |
-| 3 | D3 Chaos | Additionally reduces the targets' Attack by 15% for 2 rounds. |
+| Option | Effect |
+|---|---|
+| 1 | Additionally increases all front-line allies' Control Immunity by 10% for 2 rounds. |
+| 2 | Additionally reduces the target's Armor by 20% for 2 rounds. |
+| 3 | Additionally reduces the targets' Attack by 15% for 2 rounds. |
 
 ### Spiritual Pivot · Comet Hop (D4 Core)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D4 Core | Additionally deals damage equal to 15% of the Max. HP of targets with **Star-Devouring Mark** (caps at 1500% of self Attack). |
-| 2 | D4 Core | Additionally increases self Control Immunity by 15% for 2 rounds. |
-| 3 | D4 Core | Additionally grants self a **Shield** equal to 1200% of Attack. |
+| Option | Effect |
+|---|---|
+| 1 | Additionally deals damage equal to 15% of the Max. HP of targets with **Star-Devouring Mark** (caps at 1500% of self Attack). |
+| 2 | Additionally increases self Control Immunity by 15% for 2 rounds. |
+| 3 | Additionally grants self a **Shield** equal to 1200% of Attack. |
 
 ### Spiritual Pivot · Sun Halo (D5 Polystar)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D5 Polystar | Increases self All Damage Dealt by 15% for 2 rounds. |
-| 2 | D5 Polystar | Additionally increases self All-damage Reduction by 15% for 2 rounds. |
-| 3 | D5 Polystar | Additionally increases self Speed by 100 for 2 rounds. |
+| Option | Effect |
+|---|---|
+| 1 | Increases self All Damage Dealt by 15% for 2 rounds. |
+| 2 | Additionally increases self All-damage Reduction by 15% for 2 rounds. |
+| 3 | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock).
@@ -209,7 +209,7 @@ Changes the Transition Skill to: When self has 12 layers of **Transition Power**
 
 ## Best game modes
 | Mode | Rating | Notes |
-|---|---|---|
+|---|---|
 | PvP | TODO | |
 | Boss fights | TODO | Max HP damage is capped by Erskor's Attack |
 | PvE waves | TODO | |

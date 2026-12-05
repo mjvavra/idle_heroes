@@ -153,39 +153,39 @@ When an ally with **Crimson Soul Pact** takes damage, consumes 5 layers of **Tra
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 Governs how **Transition Power** is generated. Pick one option.
 
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D1 Origin | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
-| 2 | D1 Origin | When active skill hits a target, obtains 6 layers of **Transition Power**. |
-| 3 | D1 Origin | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+| Option | Effect |
+|---|---|
+| 1 | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 3 | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
 
 ### Spiritual Pivot · Glowed Glory (D2 Surge)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D2 Surge | Additionally reduces all enemies' Armor by 15% and Damage Reduction by 10% for 2 rounds. |
-| 2 | D2 Surge | Additionally deals damage equal to 15% of the target's Max. HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
-| 3 | D2 Surge | Additionally deals damage equal to 30% of the target's lost HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
+| Option | Effect |
+|---|---|
+| 1 | Additionally reduces all enemies' Armor by 15% and Damage Reduction by 10% for 2 rounds. |
+| 2 | Additionally deals damage equal to 15% of the target's Max. HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
+| 3 | Additionally deals damage equal to 30% of the target's lost HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
 
 ### Spiritual Pivot · Acheron Barque (D3 Chaos)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D3 Chaos | Additionally reduces Speed of targets with **Wailing Soul Mark** by 50 for 2 rounds. |
-| 2 | D3 Chaos | Additionally reduces Damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
-| 3 | D3 Chaos | Additionally reduces Control Immunity of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+| Option | Effect |
+|---|---|
+| 1 | Additionally reduces Speed of targets with **Wailing Soul Mark** by 50 for 2 rounds. |
+| 2 | Additionally reduces Damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+| 3 | Additionally reduces Control Immunity of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
 
 ### Spiritual Pivot · Comet Hop (D4 Core)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D4 Core | Additionally reduces the front-line enemies' Energy by 25. |
-| 2 | D4 Core | Additionally deals (2000% of Attack) damage to back-line enemies 1 time. |
-| 3 | D4 Core | Additionally reduces All-damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+| Option | Effect |
+|---|---|
+| 1 | Additionally reduces the front-line enemies' Energy by 25. |
+| 2 | Additionally deals (2000% of Attack) damage to back-line enemies 1 time. |
+| 3 | Additionally reduces All-damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
 
 ### Spiritual Pivot · Sun Halo (D5 Polystar)
-| Option | Unlocks | Effect |
-|---|---|---|
-| 1 | D5 Polystar | Additionally increases All Damage Dealt by targets with **Crimson Soul Pact** by 15% for 2 rounds. |
-| 2 | D5 Polystar | Additionally restores all allies' (1200% of Attack) HP. |
-| 3 | D5 Polystar | Additionally increases self Speed by 100 for 2 rounds. |
+| Option | Effect |
+|---|---|
+| 1 | Additionally increases All Damage Dealt by targets with **Crimson Soul Pact** by 15% for 2 rounds. |
+| 2 | Additionally restores all allies' (1200% of Attack) HP. |
+| 3 | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock). Text stitched from two scrolled screenshots.
@@ -201,7 +201,7 @@ Changes the Transition Skill to: When an ally with **Crimson Soul Pact** takes d
 
 ## Best game modes
 | Mode | Rating | Notes |
-|---|---|---|
+|---|---|
 | PvP (Arena etc.) | TODO | Anti-heal and Soul Bewitchment look strong here |
 | Guild Boss / boss fights | TODO | Soul Bewitchment doesn't work on bosses, and the poison is capped at 1500% of her Attack |
 | PvE waves | TODO | |
