@@ -1,8 +1,8 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30
-last_updated: 2026-11-30
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04
+last_updated: 2026-12-04
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
 
@@ -83,7 +83,29 @@ Purple nodes (groups 1–3) not captured.
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Execution · Decree of Annihilation (active skill) |
 | **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
 
-Note: Mareia, Umbrion, and Erskor all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Whether this reflects shared design or coincidence is unknown.
+### Oscar (captured 2026-12-04)
+Purple nodes: group 1 shows Armor +80.0%; groups 2–3 not captured.
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | Imprint of Armor: Armor +80.0% | Arbiter's Stance (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | not captured | Domain of Pacification (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | not captured | Perpetual Reasoning (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Stellar Ordinance (active skill) |
+| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+
+### Madeleine (captured 2026-12-04)
+Purple nodes (groups 1–3) not captured.
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | not captured | Ravenous Hunger (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | not captured | Boundless Sepal (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | not captured | Infuse with Flavor (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Time to Feast! (active skill) |
+| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+
+Note: Mareia, Umbrion, Erskor, Oscar, and Madeleine all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Whether this reflects shared design or coincidence is unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -111,7 +133,9 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Alikita](../heroes/transcendence/alikita.md) | All 4 |
 | [Erskor](../heroes/transcendence/erskor.md) | All 4 |
 | [Lethia](../heroes/transcendence/lethia.md) | All 4 |
+| [Madeleine](../heroes/transcendence/madeleine.md) | All 4 |
 | [Mareia](../heroes/transcendence/mareia.md) | All 4 |
+| [Oscar](../heroes/transcendence/oscar.md) | All 4 |
 | [Umbrion](../heroes/transcendence/umbrion.md) | All 4 |
 
 ## Costs

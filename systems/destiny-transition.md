@@ -65,6 +65,20 @@ Drop rates from campaign stages (AkuDemon v1.2 data, approximate daily/monthly r
 
 At 5,000 Aurora Gem Shards per Aurora Gem (conversion rate), a 6-1-1 farmer earns ~1.8 Aurora Gems/month. Reaching D6 max requires 60 Gems total (~33 months of pure farming at 6-1-1, before other acquisition methods).
 
+## Divine Power bonus per rank
+Confirmed from in-game Destiny Rank Preview screen, 2026-12-04. Each rank's icon shows the DP contribution that rank adds to a hero's Divine Power score.
+
+| Rank | Name | Divine Power bonus |
+|---|---|---|
+| D1 | Origin | +1 |
+| D2 | Surge | +2 |
+| D3 | Chaos | +3 |
+| D4 | Core | +4 |
+| D5 | Polystar | +5 |
+| D6 | Nirvana | +6 |
+
+A hero at D6 Nirvana contributes +6 DP, plus the account-wide Transition Temple bonus. See [Transition Temple](transition-temple.md).
+
 ## Leveling within each rank
 Levels are numbered **cumulatively** across all 6 ranks: D1 = levels 1–100, D2 = 101–200, D3 = 201–300, D4 = 301–400, D5 = 401–500, D6 = 501–600. Total: **600 levels**.
 
@@ -110,17 +124,21 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Lethia | 5 |
 | Mareia | 6 |
 | Erskor | 12 |
+| Madeleine | 12 |
+| Oscar | 12 |
 | Umbrion | 12 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, and Mareia. The options within each pivot are hero-specific.
+The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, and Madeleine. The options within each pivot are hero-specific.
 
 | Hero | DT rank captured | Page |
 |---|---|---|
 | [Erskor](../heroes/transcendence/erskor.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Lethia](../heroes/transcendence/lethia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
+| [Madeleine](../heroes/transcendence/madeleine.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Mareia](../heroes/transcendence/mareia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
+| [Oscar](../heroes/transcendence/oscar.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Umbrion](../heroes/transcendence/umbrion.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 
 ## Relationship with Star Souls

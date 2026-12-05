@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-30
+last_updated: 2026-12-04
 ---
 
 # Open Questions
@@ -32,6 +32,8 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q33 | 2026-11-30 | Progression | What do **Divine Power stars** actually do in gameplay? The Transition Temple Help screen says the upgraded Temple "can also provide more Divine Power bonus effects" but does not say what those effects are. | Transition Temple Help screen, 2026-11-30 |
 | Q34 | 2026-11-30 | Transition Temple | What are the exact **Temple upgrade requirements** (how many heroes at which DT rank and level are needed to upgrade each Temple Level)? | Not shown in the capacity table screenshots |
 | Q35 | 2026-11-30 | Transition Temple | Many capacity values in the 30-level table are unread (`?`). **Verify the `?` cells** (especially Temple Levels 7–9, columns D3–D6 for levels 12–17, and all of level 19) from the in-game Transition Temple screen. | `systems/transition-temple.md` table |
+| Q39 | 2026-12-04 | Combat | What is **Divine Retribution** — is it a named damage type, an effect with special properties (e.g. ignoring defenses), or just a label for the damage? | Oscar Stellar Ordinance Deep sublimation; Oscar Moon Abyss |
+| Q40 | 2026-12-04 | Combat | What is the **Shield percentage** in Madeleine's base Transition Skill ("grant 1 random ally without **Frantic Gluttony** a Shield equal to TODO% of their Max. HP")? The popup was cut off at the bottom of the screen. | Madeleine Transition Skill screenshot 2026-12-04 |
 
 ## Answered
 
