@@ -94,7 +94,7 @@ Each hero has a **Transition Skill** (a triggered in-battle ability) and 6 **Spi
 | D5 Polystar | Sun Halo |
 | D6 Nirvana | Moon Abyss |
 
-Within each pivot, options 1 and 2 are available as soon as the pivot unlocks. Option 3 within every pivot requires D6 Nirvana (Lv 100). **Moon Abyss** (D6 Nirvana) is special — it replaces the Transition Skill entirely with an enhanced version, and has only one option.
+All options within a pivot unlock simultaneously when that pivot's rank is first reached. **Moon Abyss** (D6 Nirvana) is special — it replaces the Transition Skill entirely with an enhanced version, and has only one option.
 
 **Battle resources introduced by Destiny Transition:**
 

@@ -145,7 +145,7 @@ Core Liberation (Lv: 3): When an ally with **Crimson Soul Pact** acts a total of
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
-Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. Each pivot unlocks at a specific DT rank (D1–D5); options 1 and 2 within each pivot are available when the pivot first unlocks. Option 3 within each pivot becomes available at D6 Nirvana (Lv 100). Moon Abyss (D6 Nirvana) replaces the Transition Skill entirely.
+Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. Each pivot and all its options unlock simultaneously when that DT rank is reached (D1 Origin → Phantom Dawn, D2 Surge → Glowed Glory, D3 Chaos → Acheron Barque, D4 Core → Comet Hop, D5 Polystar → Sun Halo, D6 Nirvana → Moon Abyss).
 
 ### Transition Skill
 When an ally with **Crimson Soul Pact** takes damage, consumes 5 layers of **Transition Power** to deal (1500% of Attack) damage to enemies with **Wailing Soul Mark**. Cannot be released if there is insufficient **Transition Power**.
@@ -157,35 +157,35 @@ Governs how **Transition Power** is generated. Pick one option.
 |---|---|---|
 | 1 | D1 Origin | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
 | 2 | D1 Origin | When active skill hits a target, obtains 6 layers of **Transition Power**. |
-| 3 | D6 Nirvana (Lv 100) | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+| 3 | D1 Origin | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
 
 ### Spiritual Pivot · Glowed Glory (D2 Surge)
 | Option | Unlocks | Effect |
 |---|---|---|
 | 1 | D2 Surge | Additionally reduces all enemies' Armor by 15% and Damage Reduction by 10% for 2 rounds. |
 | 2 | D2 Surge | Additionally deals damage equal to 15% of the target's Max. HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
-| 3 | D6 Nirvana (Lv 100) | Additionally deals damage equal to 30% of the target's lost HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
+| 3 | D2 Surge | Additionally deals damage equal to 30% of the target's lost HP to targets with **Wailing Soul Mark** (caps at 1500% of self Attack). |
 
 ### Spiritual Pivot · Acheron Barque (D3 Chaos)
 | Option | Unlocks | Effect |
 |---|---|---|
 | 1 | D3 Chaos | Additionally reduces Speed of targets with **Wailing Soul Mark** by 50 for 2 rounds. |
 | 2 | D3 Chaos | Additionally reduces Damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
-| 3 | D6 Nirvana (Lv 100) | Additionally reduces Control Immunity of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+| 3 | D3 Chaos | Additionally reduces Control Immunity of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
 
 ### Spiritual Pivot · Comet Hop (D4 Core)
 | Option | Unlocks | Effect |
 |---|---|---|
 | 1 | D4 Core | Additionally reduces the front-line enemies' Energy by 25. |
 | 2 | D4 Core | Additionally deals (2000% of Attack) damage to back-line enemies 1 time. |
-| 3 | D6 Nirvana (Lv 100) | Additionally reduces All-damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
+| 3 | D4 Core | Additionally reduces All-damage Reduction of targets with **Wailing Soul Mark** by 10% for 2 rounds. |
 
 ### Spiritual Pivot · Sun Halo (D5 Polystar)
 | Option | Unlocks | Effect |
 |---|---|---|
 | 1 | D5 Polystar | Additionally increases All Damage Dealt by targets with **Crimson Soul Pact** by 15% for 2 rounds. |
 | 2 | D5 Polystar | Additionally restores all allies' (1200% of Attack) HP. |
-| 3 | D6 Nirvana (Lv 100) | Additionally increases self Speed by 100 for 2 rounds. |
+| 3 | D5 Polystar | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock). Text stitched from two scrolled screenshots.

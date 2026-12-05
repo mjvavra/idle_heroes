@@ -188,7 +188,7 @@ Core Liberation (Lv: 3): At the end of each round, for every 1 layer of **Void V
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
-Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. Each pivot unlocks at a specific DT rank (D1–D5); options 1 and 2 within each pivot are available when the pivot first unlocks. Option 3 within each pivot becomes available at D6 Nirvana (Lv 100). Moon Abyss (D6 Nirvana) replaces the Transition Skill entirely.
+Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-11-30). Each Spiritual Pivot shows 3 options — you pick exactly one. Each pivot and all its options unlock simultaneously when that DT rank is reached (D1 Origin → Phantom Dawn, D2 Surge → Glowed Glory, D3 Chaos → Acheron Barque, D4 Core → Comet Hop, D5 Polystar → Sun Halo, D6 Nirvana → Moon Abyss).
 
 ### Transition Skill
 When self has 12 layers of **Transition Power**, consumes 12 layers of **Transition Power** to deal (1500% of Attack) damage to all enemies. Each has a 60% chance to inflict additional effects based on the target's class:
