@@ -9,7 +9,7 @@ _Last updated: 2026-12-05_
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 8/38 · ToO 8/38 · DT 7/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 9/38 · ToO 9/38 · DT 8/38. Priority: heroes you actively use or plan to invest in.
 - Alikita DT not yet captured.
 - Madeleine Transition Skill base shield % not visible in screenshot — re-capture needed (Q40).
 - Confirm what **Divine Retribution** means in-game (Q39).
@@ -46,3 +46,4 @@ _Last updated: 2026-12-05_
 - 2026-11-30: Lethia VI skills corrected — previous batch was the wrong hero. Correct VI skills added from new screenshots.
 - 2026-12-04: Q32 answer corrected: in-tree popup shows the **ToO base upgrade** values (a one-time pre-sublimation upgrade), not Pure sublimation values. ToO base upgrade comparison tables added to Alikita, Lethia, and Erskor pages. ToO system page updated with "Skill base upgrade" section. DT pivot option labels corrected to be level-based (Q38 added). TP threshold table added to DT system page (Lethia 5, Mareia 6, Erskor 12, Umbrion 12). Umbrion and Mareia VI / ToO / DT D6 Nirvana sections added. Void Imprints page updated with Umbrion and Mareia node tables. Tracker: VI 5/38 · ToO 5/38 · DT 4/38. Q38 answered (all 3 pivot options unlock at the same rank).
 - 2026-12-04: Oscar and Madeleine VI / ToO / DT D6 Nirvana sections added. Destiny Transition system page updated: DP bonus per rank (+1 to +6) confirmed from Destiny Rank Preview screenshot; Oscar and Madeleine added to TP threshold table (both 12). Void Imprints page updated with Oscar and Madeleine node tables (blue nodes identical to Erskor/Mareia/Umbrion). Q39 added (Divine Retribution — appears in Oscar's Deep sublimation and Moon Abyss). Q40 added (Madeleine Transition Skill shield % cut off in screenshot). Tracker: VI 7/38 · ToO 7/38 · DT 6/38.
+- 2026-12-05: Ignacia VI / ToO / DT D6 Nirvana sections added. TP threshold = 12; blue nodes identical to other row-1 heroes. Tracker: VI 9/38 · ToO 9/38 · DT 8/38. Note: Enlightenment active skill Shaping damage % at ToO base needs verification (marked TODO).
