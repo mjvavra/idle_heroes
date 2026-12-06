@@ -19,7 +19,7 @@ Node text:
 - **Imprint of Lifeforce** (blue): "Imbued with mysterious void energy, this imprint increases your hero's max HP."
 - **Imprint of Strength** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Attack."
 - **Imprint of Speed** (blue): "Imbued with mysterious void energy, this imprint increases your hero's Speed."
-- **Purple nodes** are the 3 stat boosts the player can choose, using **Switch Imprint**: "Imbued with unstable void energy, this imprint increases one of your hero's stats."
+- **Purple nodes** are the 3 stat boosts the player can choose, using **Switch Imprint**: "Imbued with unstable void energy, this imprint increases one of your hero's stats." The choosable options are the same for all Transcendence heroes — see the Switch Imprint table below. Which option is shown on a reference screenshot reflects what that capture happened to have selected, not a hero-specific value.
 - **Skill nodes** replace the skill's text with an enhanced version and show a badge with the number 2, probably meaning skill level 2 (not confirmed, see open question Q28).
 
 ## Hero stat node values
@@ -27,7 +27,7 @@ Node text:
 Stat node values differ per hero. Captured references:
 
 ### Alikita (captured 2026-11-29)
-Purple nodes shown as single-stat choosable imprints (Armor / Armor Break / Precision — the ones selected on this reference screen, not a recommendation).
+Purple nodes: Armor / Armor Break / Precision selected on this reference screenshot (player choice — not a recommendation).
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
@@ -38,7 +38,7 @@ Purple nodes shown as single-stat choosable imprints (Armor / Armor Break / Prec
 | **Total** | **HP +1,648,500** | **Attack +27,000** | | |
 
 ### Lethia (captured 2026-11-30)
-Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost). This is different from Alikita's single-stat purple nodes. See Q36 for whether Resonance Imprint is the default node type or a separate choosable option.
+Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost) on this reference screenshot. Resonance Imprint does not appear in the Switch Imprint menu — see Q36.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
@@ -49,74 +49,69 @@ Purple nodes shown as **Resonance Imprint** (dual Attack+HP boost). This is diff
 | **Total** | **HP +826,500** | **Attack +18,000** | | |
 
 ### Erskor (captured 2026-11-30)
-Purple nodes (groups 1–3) not captured in this batch — screenshots show only the blue HP/Attack nodes and the Speed node. The node 3 type (Resonance Imprint or single-stat) is unknown for Erskor.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
-| 1 | +450,000 | +2,025 | not captured | Piercing Stinger (Tier 2 skill) |
-| 2 | +600,000 | +2,700 | not captured | Relentless Devouring (Tier 4 skill) |
-| 3 | +750,000 | +3,375 | not captured | Starcrystal Claws (Tier 6 skill) |
+| 1 | +450,000 | +2,025 | choosable | Piercing Stinger (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Relentless Devouring (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Starcrystal Claws (Tier 6 skill) |
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Starburn Annihilation (active skill) |
-| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
 Note: Erskor's blue HP nodes (+3,000,000 total) are much larger than Lethia's (+826,500) despite Erskor having lower base HP (826,210 vs 997,150). The earlier assumption that VI node values scale with base hero stats does not hold across these three heroes — the pattern is currently unknown.
 
 ### Mareia (captured 2026-11-30)
-Purple nodes (groups 1–3) not captured.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
-| 1 | +450,000 | +2,025 | not captured | Rippling Chromatics (Tier 2 skill) |
-| 2 | +600,000 | +2,700 | not captured | Purifying Tidal Waves (Tier 4 skill) |
-| 3 | +750,000 | +3,375 | not captured | Ephemeral Canvas Realm (Tier 6 skill) |
+| 1 | +450,000 | +2,025 | choosable | Rippling Chromatics (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Purifying Tidal Waves (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Ephemeral Canvas Realm (Tier 6 skill) |
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Phantom Sea Canvases (active skill) |
-| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
 ### Umbrion (captured 2026-11-30)
-Purple nodes (groups 1–3) not captured.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
-| 1 | +450,000 | +2,025 | not captured | Nether Void (Tier 2 skill) |
-| 2 | +600,000 | +2,700 | not captured | Annihilation (Tier 4 skill) |
-| 3 | +750,000 | +3,375 | not captured | Crime Inscription (Tier 6 skill) |
+| 1 | +450,000 | +2,025 | choosable | Nether Void (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Annihilation (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Crime Inscription (Tier 6 skill) |
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Execution · Decree of Annihilation (active skill) |
-| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
 ### Oscar (captured 2026-12-04)
-Purple nodes: group 1 shows Armor +80.0%; groups 2–3 not captured.
+Purple nodes: group 1 shows Armor +80.0% selected on this reference screenshot.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
 | 1 | +450,000 | +2,025 | Imprint of Armor: Armor +80.0% | Arbiter's Stance (Tier 2 skill) |
-| 2 | +600,000 | +2,700 | not captured | Domain of Pacification (Tier 4 skill) |
-| 3 | +750,000 | +3,375 | not captured | Perpetual Reasoning (Tier 6 skill) |
+| 2 | +600,000 | +2,700 | choosable | Domain of Pacification (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Perpetual Reasoning (Tier 6 skill) |
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Stellar Ordinance (active skill) |
-| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
 ### Madeleine (captured 2026-12-04)
-Purple nodes (groups 1–3) not captured.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
-| 1 | +450,000 | +2,025 | not captured | Ravenous Hunger (Tier 2 skill) |
-| 2 | +600,000 | +2,700 | not captured | Boundless Sepal (Tier 4 skill) |
-| 3 | +750,000 | +3,375 | not captured | Infuse with Flavor (Tier 6 skill) |
+| 1 | +450,000 | +2,025 | choosable | Ravenous Hunger (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Boundless Sepal (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Infuse with Flavor (Tier 6 skill) |
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Time to Feast! (active skill) |
-| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
 ### Basilisk (captured 2026-12-04)
-Purple nodes (groups 1–3) not captured.
 
 | Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
 |---|---|---|---|---|
-| 1 | +450,000 | +2,025 | not captured | War Machine (Tier 2 skill) |
-| 2 | +600,000 | +2,700 | not captured | Devouring Jaw (Tier 4 skill) |
-| 3 | +750,000 | +3,375 | not captured | Destruction Command (Tier 6 skill) |
+| 1 | +450,000 | +2,025 | choosable | War Machine (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Devouring Jaw (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Destruction Command (Tier 6 skill) |
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Overload · Annihilation Protocol (active skill) |
-| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, and Basilisk all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Whether this reflects shared design or coincidence is unknown.
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, and Basilisk all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack), while Alikita and Lethia differ significantly. The pattern is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.

@@ -3,16 +3,13 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-05_
 
 ## Now
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 7/38 · ToO 7/38 · DT 6/38. Priority: heroes you actively use or plan to invest in.
-- Erskor VI purple nodes (groups 1–3) not yet captured.
-- Oscar VI purple nodes (groups 2–3) not yet captured.
-- Madeleine VI purple nodes (all groups) not yet captured.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 8/38 · ToO 8/38 · DT 7/38. Priority: heroes you actively use or plan to invest in.
 - Alikita DT not yet captured.
 - Madeleine Transition Skill base shield % not visible in screenshot — re-capture needed (Q40).
 - Confirm what **Divine Retribution** means in-game (Q39).

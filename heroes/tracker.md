@@ -26,7 +26,7 @@ Each hero can be documented at up to four levels:
 | Row | Col | Hero | Base | VI | ToO | DT |
 |---|---|---|---|---|---|---|
 | 1 | 1 | [Lethia](transcendence/lethia.md) | Done | Done | Done | D6 Nirvana |
-| 1 | 2 | [Erskor](transcendence/erskor.md) | Done | Partial | Done | D6 Nirvana |
+| 1 | 2 | [Erskor](transcendence/erskor.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 3 | [Umbrion](transcendence/umbrion.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 4 | [Mareia](transcendence/mareia.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 5 | [Oscar](transcendence/oscar.md) | Done | Done | Done | D6 Nirvana |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-**Summary (2026-12-05):** Base 38/38 · VI 8/38 (Erskor partial — purple nodes not captured; Mareia, Umbrion, Oscar partial — purple nodes partially captured; Madeleine, Basilisk partial — purple nodes not captured) · ToO 8/38 · DT 7/38
+**Summary (2026-12-05):** Base 38/38 · VI 8/38 · ToO 8/38 · DT 7/38
 
 ## Other factions
 
