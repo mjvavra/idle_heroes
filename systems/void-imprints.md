@@ -1,8 +1,8 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04
-last_updated: 2026-12-04
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04
+last_updated: 2026-12-05
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
 
@@ -105,7 +105,18 @@ Purple nodes (groups 1–3) not captured.
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Time to Feast! (active skill) |
 | **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
 
-Note: Mareia, Umbrion, Erskor, Oscar, and Madeleine all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Whether this reflects shared design or coincidence is unknown.
+### Basilisk (captured 2026-12-04)
+Purple nodes (groups 1–3) not captured.
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | not captured | War Machine (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | not captured | Devouring Jaw (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | not captured | Destruction Command (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Overload · Annihilation Protocol (active skill) |
+| **Total (blue nodes only)** | **HP +3,000,000** | **Attack +13,500** | | |
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, and Basilisk all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Whether this reflects shared design or coincidence is unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -131,6 +142,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | Hero | Void Imprint skills captured |
 |---|---|
 | [Alikita](../heroes/transcendence/alikita.md) | All 4 |
+| [Basilisk](../heroes/transcendence/basilisk.md) | All 4 |
 | [Erskor](../heroes/transcendence/erskor.md) | All 4 |
 | [Lethia](../heroes/transcendence/lethia.md) | All 4 |
 | [Madeleine](../heroes/transcendence/madeleine.md) | All 4 |

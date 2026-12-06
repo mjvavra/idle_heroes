@@ -124,16 +124,18 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Lethia | 5 |
 | Mareia | 6 |
 | Erskor | 12 |
+| Basilisk | 12 |
 | Madeleine | 12 |
 | Oscar | 12 |
 | Umbrion | 12 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, and Madeleine. The options within each pivot are hero-specific.
+The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, Madeleine, and Basilisk. The options within each pivot are hero-specific.
 
 | Hero | DT rank captured | Page |
 |---|---|---|
+| [Basilisk](../heroes/transcendence/basilisk.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Erskor](../heroes/transcendence/erskor.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Lethia](../heroes/transcendence/lethia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Madeleine](../heroes/transcendence/madeleine.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
