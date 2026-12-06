@@ -121,7 +121,17 @@ Purple nodes: group 1 shows Armor +80.0% selected on this reference screenshot.
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Enlightenment · Life Weaving (active skill) |
 | **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, and Ignacia all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack), while Alikita and Lethia differ significantly. The pattern is currently unknown.
+### Vespera (captured 2026-12-06)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Ferrywoman of Abyss (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Faint Fragrance (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Fatal Allure (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Soulcall of Stygian Night (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, and Vespera all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack), while Alikita and Lethia differ significantly. The pattern is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -150,6 +160,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Basilisk](../heroes/transcendence/basilisk.md) | All 4 |
 | [Erskor](../heroes/transcendence/erskor.md) | All 4 |
 | [Ignacia](../heroes/transcendence/ignacia.md) | All 4 |
+| [Vespera](../heroes/transcendence/vespera.md) | All 4 |
 | [Lethia](../heroes/transcendence/lethia.md) | All 4 |
 | [Madeleine](../heroes/transcendence/madeleine.md) | All 4 |
 | [Mareia](../heroes/transcendence/mareia.md) | All 4 |

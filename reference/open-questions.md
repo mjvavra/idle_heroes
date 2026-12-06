@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-04
+last_updated: 2026-12-06
 ---
 
 # Open Questions
@@ -21,7 +21,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (scrolled screenshots confirm there is no hidden text) |
 | Q13 | 2026-11-29 | Combat | What counts as a **debuff** for Alikita's active skill: only Attribute Reductions, or also DoT, control effects and marks? | Alikita: Law of Infinite Era |
 | Q18 | 2026-11-29 | Combat | Does Luna gain **Star Core Charge** in any way other than entering Alpha - Devastating Form (which stacks it to 3)? | Luna: not defined in any of the four popups |
-| Q19 | 2026-11-29 | Skills | What does the **"I"** at the end of some effect names mean (Starlit Beacon I, Breath of Sparkles I, Lethal Incense I)? Does it change with skill level? | Patricia, Yorhm Tum, Vespera and Eos skill text |
+| Q19 | 2026-11-29 | Skills | What does the **"I"** at the end of some effect names mean (Starlit Beacon I, Breath of Sparkles I, Lethal Incense I)? Does it change with skill level? **Partial:** For Vespera's Lethal Incense I: it upgrades to Lethal Incense II at VI (stronger values). The numeral likely indicates the upgrade tier. Starlit Beacon I and Breath of Sparkles I not yet captured at VI level to confirm same pattern. | Patricia, Yorhm Tum, Vespera and Eos skill text |
 | Q20 | 2026-11-29 | Combat | Does Betty's **Blood Binding - Twine** stop active skills? Its definition leaves them out, but the general Twine definition includes them. | Betty: Scarlet Therapy and Doomed Death |
 | Q21 | 2026-11-29 | Combat | Does **"current Max. HP"** mean current HP or Max HP? | Luna: Devastating Ivory Beam; Aylamak: Bullet Dance |
 | Q22 | 2026-11-29 | Hero screen | What is the **green book-and-pen button** beside Xia in the Hero Document? No other hero's info page captured on 2026-11-29 shows it. | Xia info page |
@@ -34,6 +34,9 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q35 | 2026-11-30 | Transition Temple | Many capacity values in the 30-level table are unread (`?`). **Verify the `?` cells** (especially Temple Levels 7–9, columns D3–D6 for levels 12–17, and all of level 19) from the in-game Transition Temple screen. | `systems/transition-temple.md` table |
 | Q39 | 2026-12-04 | Combat | What is **Divine Retribution** — is it a named damage type, an effect with special properties (e.g. ignoring defenses), or just a label for the damage? | Oscar Stellar Ordinance Deep sublimation; Oscar Moon Abyss |
 | Q40 | 2026-12-04 | Combat | What is the **Shield percentage** in Madeleine's base Transition Skill ("grant 1 random ally without **Frantic Gluttony** a Shield equal to TODO% of their Max. HP")? The popup was cut off at the bottom of the screen. | Madeleine Transition Skill screenshot 2026-12-04 |
+| Q41 | 2026-12-06 | Destiny Transition | What is the **full text of Vespera's Moon Abyss** second condition? Screenshot captured: "If self has 12 or more layers of Transition Power, consumes 12 layers of them to attack targets with Lethal Incense, dealing (25% of their lost HP) damage" — but the cap and remaining text were cut off. | Vespera Moon Abyss screenshot 2026-12-06 |
+| Q42 | 2026-12-06 | Combat | What is **Taunt** — does it force enemies to target the taunted unit, and are there any other properties? | Vespera Core of Origin (Core Liberation inflicts Veil of Mist and Taunt on 1 enemy) |
+| Q43 | 2026-12-06 | Hero | What is the **missing text in Vespera's Core Liberation** between "lasting for 1 round;" and "when an enemy's Lethal Incense is removed..."? The scroll between the two screenshots missed a portion of the text. | Vespera Core of Origin screenshots 2026-12-06 (082553 → 082601) |
 
 ## Answered
 

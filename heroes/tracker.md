@@ -1,6 +1,6 @@
 ---
 name: Hero documentation tracker
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 sources: in-game Transcendence hero grid, captured 2026-11-29
 ---
 
@@ -33,7 +33,7 @@ Each hero can be documented at up to four levels:
 | 1 | 6 | [Madeleine](transcendence/madeleine.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 7 | [Basilisk](transcendence/basilisk.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done | Done | Done | D6 Nirvana |
-| 2 | 1 | [Vespera](transcendence/vespera.md) | Done | — | — | — |
+| 2 | 1 | [Vespera](transcendence/vespera.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done | — | — | — |
 | 2 | 3 | [Finn](transcendence/finn.md) | Done | — | — | — |
 | 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done | — | — | — |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-**Summary (2026-12-05):** Base 38/38 · VI 9/38 · ToO 9/38 · DT 8/38
+**Summary (2026-12-06):** Base 38/38 · VI 10/38 · ToO 10/38 · DT 9/38
 
 ## Other factions
 
