@@ -37,6 +37,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q41 | 2026-12-06 | Destiny Transition | What is the **full text of Vespera's Moon Abyss** second condition? Screenshot captured: "If self has 12 or more layers of Transition Power, consumes 12 layers of them to attack targets with Lethal Incense, dealing (25% of their lost HP) damage" — but the cap and remaining text were cut off. | Vespera Moon Abyss screenshot 2026-12-06 |
 | Q42 | 2026-12-06 | Combat | What is **Taunt** — does it force enemies to target the taunted unit, and are there any other properties? | Vespera Core of Origin (Core Liberation inflicts Veil of Mist and Taunt on 1 enemy) |
 | Q43 | 2026-12-06 | Hero | What is the **missing text in Vespera's Core Liberation** between "lasting for 1 round;" and "when an enemy's Lethal Incense is removed..."? The scroll between the two screenshots missed a portion of the text. | Vespera Core of Origin screenshots 2026-12-06 (082553 → 082601) |
+| Q44 | 2026-12-06 | Combat | What is **Twine** as a control effect? It appears in Williams' DT Comet Hop option 2: "extra 50% chance to Twine the back-line enemies for 2 rounds". How does it differ from, or relate to, Betty's **Blood Binding - Twine**? | Williams Destiny Transition Comet Hop, 2026-12-06 |
 
 ## Answered
 

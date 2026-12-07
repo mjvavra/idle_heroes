@@ -124,11 +124,16 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Lethia | 5 |
 | Mareia | 6 |
 | Vespera | 6 |
+| Sylvie | 6 |
+| Williams | 6 |
 | Erskor | 12 |
 | Basilisk | 12 |
+| Finn | 12 |
 | Ignacia | 12 |
 | Madeleine | 12 |
+| Norton Haig | 12 |
 | Oscar | 12 |
+| Sun Wukong | 12 |
 | Umbrion | 12 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
