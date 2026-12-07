@@ -228,7 +228,19 @@ Note: Betty's HP nodes follow the same 3:4:5:8 ratio but at a smaller scale (×6
 
 Note: Group 4 stat nodes not captured. Groups 1–3 match Williams' node values exactly (+315K/+420K/+525K HP; +2250/+3000/+3750 Attack).
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). The pattern across heroes is currently unknown.
+### Geester (captured 2026-12-07)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +247,275 | +5,850 | choosable | Blindside (Tier 2 skill) |
+| 2 | +329,700 | +7,800 | choosable | Mutated Detonation (Tier 4 skill) |
+| 3 | +412,125 | +9,750 | choosable | Fungi Nourishing (Tier 6 skill) |
+| 4 | +659,400 | +15,600 | Imprint of Speed: Speed +100 | Fiery Venom (active skill) |
+| **Total** | **HP +1,648,500** | **Attack +39,000** | | |
+
+Note: Geester's HP nodes match Alikita's exactly (+247.3K/+329.7K/+412.1K/+659.4K, ×82,425 base, 3:4:5:8 ratio). Attack nodes are the highest total seen (+39,000; ×1,950 base, same 3:4:5:8 ratio but larger scale than Alikita's ×1,350).
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). Geester shares Alikita's HP scale but has larger Attack nodes than any other hero captured. The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -272,6 +284,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Gaggie](../heroes/transcendence/gaggie.md) | All 4 |
 | [Betty](../heroes/transcendence/betty.md) | All 4 |
 | [Natalia](../heroes/transcendence/natalia.md) | All 4 |
+| [Geester](../heroes/transcendence/geester.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.

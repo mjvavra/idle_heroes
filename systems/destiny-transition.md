@@ -121,6 +121,7 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 
 | Hero | TP to trigger |
 |---|---|
+| Geester | 2 |
 | Patricia | 4 |
 | Lethia | 5 |
 | Yorhm Tum | 12 |
@@ -146,7 +147,7 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-Note: **Vespera**, **Patricia**, and **Natalia** all have dual-tier Moon Abyss — Vespera at ≥6 TP / ≥12 TP, Patricia at ≥4 TP / ≥12 TP, Natalia at ≥3 TP (free, no consumption) / ≥12 TP (consumes 12). All other captured heroes have single-tier Moon Abyss only.
+Note: **Vespera**, **Patricia**, **Natalia**, and **Geester** all have dual-tier Moon Abyss — Vespera at ≥6 TP / ≥12 TP, Patricia at ≥4 TP / ≥12 TP, Natalia at ≥3 TP (free) / ≥12 TP (consumes 12), Geester at ≥3 TP (free) / ≥12 TP (consumes 12). All other captured heroes have single-tier Moon Abyss only.
 
 The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, Madeleine, Basilisk, Ignacia, and Vespera. The options within each pivot are hero-specific.
 
@@ -174,6 +175,7 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Gaggie](../heroes/transcendence/gaggie.md) | D6 Nirvana (Moon Abyss may be cut off) | Destiny Transition skills section |
 | [Betty](../heroes/transcendence/betty.md) | D6 Nirvana | Destiny Transition skills section |
 | [Natalia](../heroes/transcendence/natalia.md) | D6 Nirvana | Destiny Transition skills section |
+| [Geester](../heroes/transcendence/geester.md) | D6 Nirvana | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.
