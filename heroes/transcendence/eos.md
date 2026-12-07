@@ -46,6 +46,20 @@ When self dies, inflicts **Energy Oscillation I** on all enemies and summons a *
 - **Engulfing Sun I:** Skill effect. It cannot be stacked. At the end of each round, it inflicts **Energy Oscillation I** on all enemies, with a 30% chance to reduce the target's Energy by 50.
 - **Energy Oscillation I:** Skill effect. For every 1 Energy the target has, it deals (5% of Attack) Damage.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **The first active skill sets up Everlasting Sun**, and later ones add fixed damage to all enemies.
 - **Everlasting Sun is lost when Eos dies**, but Engulfing Sun replaces it with Energy-based damage each round.

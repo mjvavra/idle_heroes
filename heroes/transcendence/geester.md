@@ -47,6 +47,20 @@ At the beginning of each battle, grants self 3 layers of **Mutated Genes**. Cons
 
 - **Mutated Genes:** Skill effect. Each layer increases self Control Immunity by 10%. When self has Mutated Genes, restores self (800% of Attack) HP.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Geester ramps up.** It takes 3 active skills to use up Mutated Genes and enter Mutation Awakening.
 - **Burn and Poison do double duty:** they deal damage over time and raise the extra damage from Tier 4.

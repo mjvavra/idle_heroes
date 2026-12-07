@@ -44,6 +44,20 @@ During the battle, when [Fairy Queen - Vesa]'s HP is lower than 50% for the firs
 
 - **Silence - Gag Order:** Control effect of Silence. Heroes with Gag Order are unable to release their active skill and Crit.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Vesa ramps up.** Each active skill adds a Newborn Radiance layer for 8 rounds, with 12% more healing and 1 more attack.
 - **One full heal per battle** when Vesa first drops below 50% HP, which also buffs the team.

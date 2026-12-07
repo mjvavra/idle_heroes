@@ -71,6 +71,20 @@ Effect definitions:
 
 **(Trick image of a Crown represents Deception; Trick image of a Staff represents Memento Mori; Trick image of a Sword represents Uprising.)**
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Mystical Veil is the main defense:** up to 3 layers, or a 45% chance to dodge an active skill or basic attack, losing a layer per dodge.
 - **Enemy active skills trigger Tier 4**, which removes a control effect from an ally and raises Control Immunity for the others.

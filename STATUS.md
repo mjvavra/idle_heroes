@@ -21,6 +21,7 @@ _Last updated: 2026-12-07 (Betty session)_
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
 - Betty: capture group 4 Attack VI stat node (not in this batch). Verify Bloodletting Ritual VI Bleed value (340%?) — could be hard to read in overview screen.
+- 17 heroes (Natalia through Xia): send VI/ToO screenshots + remaining DT pivots (Glowed Glory → Moon Abyss) + TP threshold. Phantom Dawn is already filled in.
 - Answer open questions Q2–Q9, Q12, Q13, Q18, Q21–Q23, Q28, Q30 in `reference/open-questions.md`.
 
 ## Blocked

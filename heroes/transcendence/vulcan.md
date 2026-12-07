@@ -63,6 +63,20 @@ When the cap of any Charged Energy is reached, increases self Attack by 10% for 
 
 - **Fear:** Control effect. Target with Fear are unable to release their basic skills. *([Aspen's](aspen.md) text for Fear says "basic attacks".)*
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **The kit depends on Tier 6**, the only skill shown that generates Charged Energy.
 - **The active skill spends everything.** A full load is 6 Concentrated Ray, 4 Magic Explosion and 2 Freezing Piece.

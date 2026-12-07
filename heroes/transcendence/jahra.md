@@ -45,6 +45,20 @@ When an enemy is **Frozen**, deals (800% of Attack) damage to all **Frozen** ene
 - **Freeze:** Control effect. Frozen heroes are unable to release their active skills, basic attacks, extra attacks, or counterattacks.
 - **Petrify:** Control effect. Petrified heroes are unable to release their active skills, basic attacks, extra attacks, or counterattacks.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Acting after allies helps.** Each ally active skill adds 15 Energy and a Focus layer before Jahra's own active skill.
 - **150 Energy is the target**, since it gives a second chance to control uncontrolled enemies.

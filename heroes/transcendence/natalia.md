@@ -45,6 +45,20 @@ At the beginning of each battle or when self is in the battle as a substitute, i
 ### Passive: Double Nature (Tier 6 unlock)
 When self or an ally with **Bright Blessing** is under a basic attack or takes damage from an active skill, deals (560% of Attack) damage to the attacker and reduces the attacker's Crit by 10% for 2 rounds. When self or an ally with **Bright Blessing** launches basic attacks or releases the active skill on a target with **Undying Shadow**, there is a 100% chance to replicate 2 random Attribute Reduction effects from the target to front-line enemies. The remaining duration and 50% of debuff effects will be reserved.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **The kit depends on Tier 4**, the only skill shown that applies Undying Shadow and Bright Blessing at the start of battle.
 - **More Attribute Reductions mean more damage:** 380% of Attack extra for each one on the target, for both the active skill and basic attack.

@@ -46,25 +46,25 @@ Each hero can be documented at up to four levels:
 | 3 | 3 | [Yorhm Tum](transcendence/yorhm-tum.md) | Done | Done | Done | D6 Nirvana |
 | 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done | Done | Done | D6 Nirvana |
 | 3 | 5 | [Betty](transcendence/betty.md) | Done | Done | Done | D6 Nirvana |
-| 3 | 6 | [Natalia](transcendence/natalia.md) | Done | — | — | — |
-| 3 | 7 | [Geester](transcendence/geester.md) | Done | — | — | — |
-| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done | — | — | — |
-| 4 | 1 | [Elena](transcendence/elena.md) | Done | — | — | — |
-| 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done | — | — | — |
-| 4 | 3 | [Aranea](transcendence/aranea.md) | Done | — | — | — |
-| 4 | 4 | [Azrael](transcendence/azrael.md) | Done | — | — | — |
-| 4 | 5 | [Mockman](transcendence/mockman.md) | Done | — | — | — |
-| 4 | 6 | [Freya](transcendence/freya.md) | Done | — | — | — |
-| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | — | — | — |
-| 4 | 8 | [Eos](transcendence/eos.md) | Done | — | — | — |
-| 5 | 1 | [Aspen](transcendence/aspen.md) | Done | — | — | — |
-| 5 | 2 | [Vesa](transcendence/vesa.md) | Done | — | — | — |
-| 5 | 3 | [Jahra](transcendence/jahra.md) | Done | — | — | — |
-| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | — | — | — |
-| 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
-| 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
+| 3 | 6 | [Natalia](transcendence/natalia.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 3 | 7 | [Geester](transcendence/geester.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 1 | [Elena](transcendence/elena.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 3 | [Aranea](transcendence/aranea.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 4 | [Azrael](transcendence/azrael.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 5 | [Mockman](transcendence/mockman.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 6 | [Freya](transcendence/freya.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 8 | [Eos](transcendence/eos.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 1 | [Aspen](transcendence/aspen.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 2 | [Vesa](transcendence/vesa.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 3 | [Jahra](transcendence/jahra.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | Partial (Phantom Dawn only) |
 
-**Summary (2026-12-07):** Base 38/38 · VI 21/38 · ToO 21/38 · DT 21/38
+**Summary (2026-12-07):** Base 38/38 · VI 21/38 · ToO 21/38 · DT 38/38 (21 full · 17 Phantom Dawn only)
 
 ## Other factions
 

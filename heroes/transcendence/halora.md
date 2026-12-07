@@ -42,6 +42,20 @@ When battle starts, grants all allies (except self) **Queen' Guard** and increas
 
 - **Queen' Guard:** Skill effect. Whenever Halora is attacked by active skill or basic attack, all of the guards will attack the attacker, dealing damage equal to 800% of their Attack. *("Queen' Guard" is the game's spelling.)*
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Attacking Halora is costly.** Every other ally hits the attacker for 800% of their own Attack.
 - **Abyssal Corruption helps crit-based teams**; no duration is stated.

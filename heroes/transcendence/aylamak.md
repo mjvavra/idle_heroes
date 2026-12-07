@@ -46,6 +46,20 @@ When self blocks successfully, counterattacks the attacker, dealing (400% of Att
 
 - **Burn:** DoT. When Burn is inflicted, it'll cause damage once; during its effectiveness, it'll cause damage at the end of each round.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Blocking drives the kit.** Ally blocks give shields and Elegance, and Aylamak's own blocks set off counterattacks.
 - **Scar builds on itself.** A counterattack applies Scar, and the next counterattack on that enemy Burns and has a 100% Stun chance.

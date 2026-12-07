@@ -42,6 +42,20 @@ Whenever an enemy is inflicted with **Fear**, restores self HP equal to 8% of Ma
 
 - **Fear:** Control effect. Targets with Fear are unable to launch basic attacks.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Fear feeds Aspen.** Each Fear restores HP and Energy and raises Attack, and Feared enemies lose 50 Energy at the end of each round.
 - **Placement matters.** The active skill prefers the enemy in the same position.

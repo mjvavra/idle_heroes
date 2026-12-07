@@ -43,6 +43,20 @@ After releasing the active skill or basic attack, [Sword Flash - Xia] obtains 1 
 ### Passive: Will of the Sword (Tier 6 unlock)
 Every 8 successful dodges or blocks grants [Sword Flash - Xia] 1 layer of **Impeccable Flow**. Each kill by [Sword Flash - Xia] grants her 1 layer of **Impeccable Flow**.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Impeccable Flow changes the active skill** from a single target to all enemies, with healing.
 - **Sharpness guarantees a dodge** after each of Xia's attacks and turns it into damage.

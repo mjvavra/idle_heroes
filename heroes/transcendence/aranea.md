@@ -47,6 +47,20 @@ When a battle starts or when self is in the battle as a substitute, inflicts **B
 ### Passive: Queen's Command (Tier 6 unlock)
 At the end of each round, for every enemy with **Black Kindling**, grants self 1 layer of **Queen's Core** and increases self Damage Reduction by 5% for 2 rounds. When self takes damage dealt by basic attacks or active skills from enemies with **Black Kindling**, **Burns** the 2 enemies with the lowest HP, dealing (400% of Attack) damage for 2 rounds. Meanwhile, restores all allies (320% of Attack) HP for 2 rounds and increases their All-damage Reduction by 3% for 2 rounds.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Black Kindling starts on 1 enemy and spreads on death** to 2 more, so Aranea gets stronger as marked enemies die.
 - **Queen's Core needs 6 layers**, gained 1 per marked enemy each round.

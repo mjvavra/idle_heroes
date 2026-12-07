@@ -41,6 +41,20 @@ At the beginning of battle and the end of each round, grants 1 ally with the low
 
 - **Glorious Support:** Skill effect. Increases the All-damage Reduction by 25%. Whenever the affected hero takes damage from active skills or basic attacks, inflicts 1 stack of **Revenge** to the attacker and increases Asmodel the Dauntless's Precision by 12% for 3 rounds.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Being attacked builds damage.** Attackers of Asmodel or the protected ally take up to 3 extra 640% hits from the next active skill.
 - **Glorious Support** gives the weakest ally 25% All-damage Reduction each round.

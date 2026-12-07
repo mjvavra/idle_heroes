@@ -53,6 +53,20 @@ When a battle starts or when self is in the battle as a substitute, inflicts **O
 ### Passive: Resolute Swordsmanship (Tier 6 unlock)
 When taking active skills or basic attacks in the state of **Star Ascending**, there is a 35% chance to gain 1 layer of **Awakening Energy** and restores self HP equal to 3% of Max. HP; When releasing active skills or basic attacks in the state of **Star Descending**, self gains 1 layer of **Awakening Energy**.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Placement chooses the starting state.** Front line starts in Star Ascending, back line in Star Descending.
 - **Star Ascending rewards being attacked.** With Ascending Energy, each hit taken deals 1200% of Attack to all enemies. Taunt - Confrontation draws those attacks.

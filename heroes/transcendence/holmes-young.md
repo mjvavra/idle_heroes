@@ -53,6 +53,20 @@ When a battle starts and at the end of each round, self has a 100% chance to gai
 ### Passive: The Portal of Stars (Tier 6 unlock)
 For every 6 rounds, self gains 2 bottles of **Void Extraction Potion** and **Star Prophecy Potion** respectively. Meanwhile, clears a debuff from self immediately and restores self Energy by 100 and HP equal to 30% of Max. HP. Besides, increases self All Damage Dealt by 12% for 3 rounds.
 
+## Destiny Transition skills
+Transition Power threshold: **TODO** (not yet captured).
+
+### Spiritual Pivot · Phantom Dawn (D1 Origin)
+*(pick one)*
+
+1. When basic attack hits a target, obtains 3 layers of **Transition Power**.
+2. When active skill hits a target, obtains 6 layers of **Transition Power**.
+3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
+
+Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+
+---
+
 ## How they work (analysis, unverified in play)
 - **Tier 4 potions last only 1 round**, so the active skill's bonus depends on which potion is held that round.
 - **Perceptual Disorder targets the highest-Attack enemy** and replaces both its active skill and basic attack, but not on Bosses.
