@@ -123,6 +123,7 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 |---|---|
 | Patricia | 4 |
 | Lethia | 5 |
+| Yorhm Tum | 12 |
 | Mareia | 6 |
 | Vespera | 6 |
 | Sylvie | 6 |
@@ -166,6 +167,7 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Umbrion](../heroes/transcendence/umbrion.md) | D6 Nirvana | Destiny Transition skills section |
 | [Vespera](../heroes/transcendence/vespera.md) | D6 Nirvana | Destiny Transition skills section |
 | [Williams](../heroes/transcendence/williams.md) | D6 Nirvana | Destiny Transition skills section |
+| [Yorhm Tum](../heroes/transcendence/yorhm-tum.md) | D6 Nirvana | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.
