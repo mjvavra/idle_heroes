@@ -34,10 +34,10 @@ Each hero can be documented at up to four levels:
 | 1 | 7 | [Basilisk](transcendence/basilisk.md) | Done | Done | Done | D6 Nirvana |
 | 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 1 | [Vespera](transcendence/vespera.md) | Done | Done | Done | D6 Nirvana |
-| 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done | — | — | — |
-| 2 | 3 | [Finn](transcendence/finn.md) | Done | — | — | — |
-| 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done | — | — | — |
-| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done | — | — | — |
+| 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done | Done | Done | D6 Nirvana |
+| 2 | 3 | [Finn](transcendence/finn.md) | Done | Done | Done | Partial (Sun Halo opts 2–3 and Moon Abyss not captured) |
+| 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done | Done | Done | Partial (Moon Abyss 12+ TP text cut off) |
+| 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 6 | [Williams](transcendence/williams.md) | Done | — | — | — |
 | 2 | 7 | [Melissa](transcendence/melissa.md) | Done | — | — | — |
 | 2 | 8 | [Alikita](transcendence/alikita.md) | Done | Done | Done | — |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-**Summary (2026-12-06):** Base 38/38 · VI 10/38 · ToO 10/38 · DT 9/38
+**Summary (2026-12-06):** Base 38/38 · VI 14/38 · ToO 14/38 · DT 11/38
 
 ## Other factions
 

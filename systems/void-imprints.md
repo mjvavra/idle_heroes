@@ -1,8 +1,8 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04
-last_updated: 2026-12-05
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig stat nodes 2026-12-06
+last_updated: 2026-12-06
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
 
@@ -131,7 +131,47 @@ Purple nodes: group 1 shows Armor +80.0% selected on this reference screenshot.
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Soulcall of Stygian Night (active skill) |
 | **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, and Vespera all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack), while Alikita and Lethia differ significantly. The pattern is currently unknown.
+### Sylvie (captured 2026-12-06)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Radiant Light Piercing (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Potent Drive (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Starlight Support (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Swift Fury Onslaught (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
+
+### Finn (captured 2026-12-06)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Servants, Beg Me (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Nightmare, Nourish Me (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Reality, Nowhere to Hide (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Whining, Twined by Pain (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
+
+### Sun Wukong (captured 2026-12-06)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Invulnerable Body (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Immortal Spell of Universe (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Havoc in Lingxiao Palace (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Great Sage's Rage (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
+
+### Norton Haig (captured 2026-12-06)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Chant · Ambition of Dark Tides (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Overturn of Dark Depths (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Arcane Waves (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Advent · Legacy of Abysmal Sea (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, and Norton Haig all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack), while Alikita and Lethia differ significantly. The pattern is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -161,6 +201,10 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Erskor](../heroes/transcendence/erskor.md) | All 4 |
 | [Ignacia](../heroes/transcendence/ignacia.md) | All 4 |
 | [Vespera](../heroes/transcendence/vespera.md) | All 4 |
+| [Sylvie](../heroes/transcendence/sylvie.md) | All 4 |
+| [Finn](../heroes/transcendence/finn.md) | All 4 |
+| [Sun Wukong](../heroes/transcendence/sun-wukong.md) | All 4 |
+| [Norton Haig](../heroes/transcendence/norton-haig.md) | All 4 |
 | [Lethia](../heroes/transcendence/lethia.md) | All 4 |
 | [Madeleine](../heroes/transcendence/madeleine.md) | All 4 |
 | [Mareia](../heroes/transcendence/mareia.md) | All 4 |
