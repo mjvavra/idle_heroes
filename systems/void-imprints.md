@@ -1,7 +1,7 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig/Williams stat nodes 2026-12-06
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig/Williams/Melissa stat nodes 2026-12-06
 last_updated: 2026-12-06
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
@@ -182,7 +182,17 @@ Node values are smaller than many other heroes but follow the same 3:4:5:8 ratio
 | 4 | +840,000 | +6,000 | Imprint of Speed: Speed +100 | Bloom in the Rosy Sky (active skill) |
 | **Total** | **HP +2,100,000** | **Attack +15,000** | | |
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, and Norton Haig all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams' values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack) are smaller but follow the same 3:4:5:8 ratio. Alikita and Lethia also differ. The pattern across heroes is currently unknown.
+### Melissa (captured 2026-12-06)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Shadow of Blossom Realm (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Brilliant Boon (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Dreamlike Illusion (Tier 6 skill) |
+| 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Dreamland Dominion (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +13,500** | | |
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams' values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack) are smaller but follow the same 3:4:5:8 ratio. Alikita and Lethia also differ. The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -217,6 +227,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Sun Wukong](../heroes/transcendence/sun-wukong.md) | All 4 |
 | [Norton Haig](../heroes/transcendence/norton-haig.md) | All 4 |
 | [Williams](../heroes/transcendence/williams.md) | All 4 |
+| [Melissa](../heroes/transcendence/melissa.md) | All 4 |
 | [Lethia](../heroes/transcendence/lethia.md) | All 4 |
 | [Madeleine](../heroes/transcendence/madeleine.md) | All 4 |
 | [Mareia](../heroes/transcendence/mareia.md) | All 4 |

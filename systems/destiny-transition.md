@@ -135,6 +135,7 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Oscar | 12 |
 | Sun Wukong | 12 |
 | Umbrion | 12 |
+| Melissa | 6 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
@@ -153,6 +154,7 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Mareia](../heroes/transcendence/mareia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Oscar](../heroes/transcendence/oscar.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Umbrion](../heroes/transcendence/umbrion.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
+| [Melissa](../heroes/transcendence/melissa.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.

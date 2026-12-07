@@ -9,7 +9,7 @@ _Last updated: 2026-12-06_
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 15/38 · ToO 15/38 · DT 12/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 16/38 · ToO 16/38 · DT 13/38. Priority: heroes you actively use or plan to invest in.
 - Alikita DT not yet captured.
 - Madeleine Transition Skill base shield % not visible in screenshot — re-capture needed (Q40).
 - Confirm what **Divine Retribution** means in-game (Q39).
@@ -50,3 +50,4 @@ _Last updated: 2026-12-06_
 - 2026-12-06: Vespera VI / ToO / DT D6 Nirvana sections added. TP threshold = 6 (also lowest among captured heroes). Moon Abyss is unique: dual-tier (≥6 TP and ≥12 TP). Discovery: Lethal Incense I upgrades to Lethal Incense II at VI (partially answers Q19). New questions: Q41 (Moon Abyss text cut off), Q42 (Taunt definition), Q43 (Core of Origin text gap). Tracker: VI 10/38 · ToO 10/38 · DT 9/38.
 - 2026-12-06: Williams VI / ToO / DT D6 Nirvana sections added. TP threshold = 6; Moon Abyss upgrades TS to 12 TP / 1000% × 10 / Silence 3 enemies / 1200% DR + 80% Parasitic Rose. Discovery: Vow of Blood BSF chance decreases 65% (base) → 60% (VI) then 100% (ToO base) — unusual dip. New Q44 (Twine control effect). DT system page TP table updated with Sylvie/Finn/Sun Wukong/Norton Haig/Williams. Tracker: VI 15/38 · ToO 15/38 · DT 12/38.
 - 2026-12-06: Sylvie, Finn, Sun Wukong, and Norton Haig VI / ToO / DT D6 Nirvana sections added. TP thresholds: Sylvie 6, Finn/Sun Wukong/Norton Haig 12. Sylvie and Norton Haig DT fully captured (D6 Nirvana). Finn DT partial (Sun Halo options 2–3 and Moon Abyss not captured). Sun Wukong DT partial (Moon Abyss 12+ TP text cut off). Discovery: Sun Wukong VI shows "Immune to Shapeshifting" under Immortal Soul — base text says "Immune to Petrify" — flagged for in-game verification. void-imprints.md updated with 4 new node tables. Tracker: VI 14/38 · ToO 14/38 · DT 11/38.
+- 2026-12-06: Melissa VI / ToO / DT D6 Nirvana sections added. TP threshold = 6. DM/MM prefix: Dream Magic buffs allies (via Dreamland Dominion), Mirror Magic buffs self (via Dreamlike Illusion). Core Liberation grants all allies Speed/AllDmg/Shield buffs each round based on Melissa's active Mirror Magic types. New Q45 (Bee Sugar-coat — unknown effect in TS and Moon Abyss). Note: MM-Protection initial shield shows 800% in VI popup vs 2400% base and 2800% ToO base — possible OCR error, flagged for verification. Tracker: VI 16/38 · ToO 16/38 · DT 13/38.

@@ -39,7 +39,7 @@ Each hero can be documented at up to four levels:
 | 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done | Done | Done | Partial (Moon Abyss 12+ TP text cut off) |
 | 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 6 | [Williams](transcendence/williams.md) | Done | Done | Done | D6 Nirvana |
-| 2 | 7 | [Melissa](transcendence/melissa.md) | Done | — | — | — |
+| 2 | 7 | [Melissa](transcendence/melissa.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 8 | [Alikita](transcendence/alikita.md) | Done | Done | Done | — |
 | 3 | 1 | [Luna](transcendence/luna.md) | Done | — | — | — |
 | 3 | 2 | [Patricia](transcendence/patricia.md) | Done | — | — | — |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-**Summary (2026-12-06):** Base 38/38 · VI 15/38 · ToO 15/38 · DT 12/38
+**Summary (2026-12-06):** Base 38/38 · VI 16/38 · ToO 16/38 · DT 13/38
 
 ## Other factions
 
