@@ -3,13 +3,13 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-07_
+_Last updated: 2026-12-07 (Betty session)_
 
 ## Now
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 20/38 · ToO 20/38 · DT 20/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 21/38 · ToO 21/38 · DT 21/38. Priority: heroes you actively use or plan to invest in.
 - Luna: verify Star Power Overdrive VI Suppressed Form values (Speed +30 or +36?). Recapture Star Power Overdrive ToO popup (not captured in this session). Answer Q47 (Moon Abyss Destiny Buff text).
 - Patricia: verify Starlit Beacon II exact values (DR% and CI% at 1 and 2 layers) from VI popup. Capture Noble Core of Origin stat %. Recapture ToO in-tree popups for base upgrade comparison table. Verify Core Liberation text is not truncated.
 - Yorhm Tum: verify Blocking Kick Seal of Light duration at VI (not visible in screenshots). Answer Q48 (Core Liberation Speed value). Verify Majesty of Divine Sparkles ToO text is not cut off.
@@ -20,7 +20,8 @@ _Last updated: 2026-12-07_
 - Clarify what Divine Power stars actually do in gameplay (Q33).
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
-- Answer open questions Q2–Q9, Q12, Q13, Q18–Q23, Q28, Q30 in `reference/open-questions.md`.
+- Betty: capture group 4 Attack VI stat node (not in this batch). Verify Bloodletting Ritual VI Bleed value (340%?) — could be hard to read in overview screen.
+- Answer open questions Q2–Q9, Q12, Q13, Q18, Q21–Q23, Q28, Q30 in `reference/open-questions.md`.
 
 ## Blocked
 - Roster comparison is waiting on screenshots of your own heroes.
@@ -58,4 +59,5 @@ _Last updated: 2026-12-07_
 - 2026-12-07: Luna VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. VI stat nodes: HP +3M (4 nodes), Attack +8,100 (3 nodes), Speed +100 (1 node). Structural Breakdown enhanced: Armor 30% → 50% (layer 1), 30% → 40% (layers 2–5). DT Glowed Glory and Comet Hop use Divine Retribution (same type as Oscar). Moon Abyss Destiny Buff text cut off → Q47. ToO popup for Star Power Overdrive not captured; VI Speed/Attack Suppressed Form value ambiguous (30% or 36%) — needs verification. Tracker: VI 17/38 · ToO 17/38 · DT 15/38.
 - 2026-12-07: Patricia VI / ToO / DT D6 Nirvana sections added. TP threshold = 4 (new lowest). Phantom Dawn option 3 is Patricia-specific (IA-triggered TP gain instead of generic "when taking damage"). Moon Abyss is dual-tier (≥4 TP and ≥12 TP), same pattern as Vespera. Discovery: Starlit Beacon I upgrades to Starlit Beacon II at VI (second hero confirming Q19 pattern). DT system page updated: Patricia added to TP table, Luna added to TP table, 7 missing heroes added to reference table, dual-tier Moon Abyss note updated. TODOs: Starlit Beacon II exact values (DR% and CI%), Noble Core stats, ToO base comparison, Core Liberation truncation check. Tracker: VI 18/38 · ToO 18/38 · DT 16/38.
 - 2026-12-07: Gaggie VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. Discovery: Gaggie's group 4 Attack node (+6,400) differs from the standard +5,400 seen across other heroes. JoI at VI loses the global Cold Chill chance (20% all enemies → 40% trigger only) and JoF countdown reduction drops 50% → 30% — unusual nerfs at VI. Moon Abyss adds "reduces countdown of all Judgment by 1" and "if no Judgment, 35% chance to inflict both on each enemy" to the TS. Q42 answered (Taunt: forces all enemy skills to target the taunted hero). Chaotic Touch ToO base popup not captured. Moon Abyss text may be cut off (verify). Tracker: VI 20/38 · ToO 20/38 · DT 20/38.
+- 2026-12-07: Betty VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. Discovery: Bloodletting Ritual Bleed damage dips at VI (480% base → 340% VI → 640% ToO base) — third "unusual nerf at VI" pattern observed. Discovery: Blood Binding - Twine confirmed NOT to stop active skills (plain Twine does); Blood Binding - Twine also applies Bleed (800%/round) each round. Q20 answered (Blood Binding - Twine does not stop active skills). Q44 answered (plain Twine stops active skills; Blood Binding - Twine blocks basic/extra/counter only + applies Bleed). Group 4 Attack node not captured — TODO. Tracker: VI 21/38 · ToO 21/38 · DT 21/38.
 - 2026-12-07: Yorhm Tum VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. Discovery: Breath of Sparkles I→II (VI)→III (ToO base) confirmed with values +4%→+6%→+8% per layer, fully answering Q19. Discovery: Soul-stirring buff (new term) introduced by Core Liberation — granted to all allies each time Yorhm Tum acts. Notable: Blocking Kick MaxHP% decreases base 12%→VI 10% (unusual); Majesty of Divine Sparkles flips "cannot gain BoS" at base and ToO but "can gain BoS" at VI. Comet Hop options 1 & 2 both use Divine Retribution (hero-specific). Q48 added (Core Liberation Speed value cut off). Tracker: VI 19/38 · ToO 19/38 · DT 19/38.

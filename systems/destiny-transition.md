@@ -141,6 +141,7 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Sun Wukong | 12 |
 | Umbrion | 12 |
 | Gaggie | 12 |
+| Betty | 12 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
@@ -170,6 +171,7 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Williams](../heroes/transcendence/williams.md) | D6 Nirvana | Destiny Transition skills section |
 | [Yorhm Tum](../heroes/transcendence/yorhm-tum.md) | D6 Nirvana | Destiny Transition skills section |
 | [Gaggie](../heroes/transcendence/gaggie.md) | D6 Nirvana (Moon Abyss may be cut off) | Destiny Transition skills section |
+| [Betty](../heroes/transcendence/betty.md) | D6 Nirvana | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.
