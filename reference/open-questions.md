@@ -39,6 +39,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q43 | 2026-12-06 | Hero | What is the **missing text in Vespera's Core Liberation** between "lasting for 1 round;" and "when an enemy's Lethal Incense is removed..."? The scroll between the two screenshots missed a portion of the text. | Vespera Core of Origin screenshots 2026-12-06 (082553 → 082601) |
 | Q44 | 2026-12-06 | Combat | What is **Twine** as a control effect? It appears in Williams' DT Comet Hop option 2: "extra 50% chance to Twine the back-line enemies for 2 rounds". How does it differ from, or relate to, Betty's **Blood Binding - Twine**? | Williams Destiny Transition Comet Hop, 2026-12-06 |
 | Q45 | 2026-12-06 | Combat | What does **Bee Sugar-coat** do? It appears in Melissa's Transition Skill and Moon Abyss — granted to allies with the **Protection** Dream Magic buff for the duration of their Shield. The popup does not define the effect. | Melissa Destiny Transition Transition Skill and Moon Abyss, 2026-12-06 |
+| Q46 | 2026-12-06 | Combat | What is **Control Immunity Offset**? Alikita's Sun Halo option 2 grants "15% Control Immunity Offset" for 2 rounds. Is it the ability to bypass an enemy's Control Immunity (i.e., Control Immunity Penetration), or something else? How does it differ from plain Control Immunity? | Alikita Destiny Transition Sun Halo, 2026-12-06 |
 
 ## Answered
 

@@ -3,8 +3,8 @@ name: Infinite Era - Alikita
 faction: Transcendence
 class: Mage
 role: AoE damage / Attribute Reduction / buff conversion (based on skill text)
-patch: in-game skill text, captured 2026-11-29
-last_updated: 2026-11-29
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-29; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-12-06
+last_updated: 2026-12-06
 sources: in-game screenshots (personal)
 ---
 
@@ -156,6 +156,54 @@ Captured from in-tree skill popups, 2026-11-30.
 
 ### Core of Origin
 Noble Core of Origin (Infinite Era - Alikita): +12.0% Attack, +18.0% HP. See [Tree of Origin](../../systems/tree-of-origin.md) for the full Core Liberation (Lv: 3) effect.
+
+## Destiny Transition skills
+Transition Power threshold: **12**. Skill text from Destiny Transition D6 Nirvana, copied from the game (captured 2026-12-06).
+
+### Transition Skill
+When self has 12 layers of **Transition Power**, consumes all of them to deal (1200% of Attack) damage to all enemies, and for every 1 debuff the target has, deals extra (1200% of Attack) damage.
+
+### Spiritual Pivot: Phantom Dawn (D1 Origin)
+| Option | Effect |
+|---|---|
+| 1 | When basic attack hits a target, obtains 3 layers of **Transition Power**. |
+| 2 | When active skill hits a target, obtains 6 layers of **Transition Power**. |
+| 3 | When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**. |
+
+### Spiritual Pivot: Glowed Glory (D2 Surge)
+| Option | Effect |
+|---|---|
+| 1 | Additionally deals (600% of Attack) damage to the targets. |
+| 2 | Deals extra damage equal to 8% of the target's Max. HP (caps at 1500% of Infinite Era - Alikita's Attack). |
+| 3 | Deals extra damage equal to 20% of the target's lost HP (caps at 1500% of Infinite Era - Alikita's Attack). |
+
+### Spiritual Pivot: Acheron Barque (D3 Chaos)
+| Option | Effect |
+|---|---|
+| 1 | Additionally reduces the target's Crit Damage by 15% for 2 rounds. |
+| 2 | Additionally reduces the targets' Armor by 20% for 2 rounds. |
+| 3 | Additionally reduces the target's Speed by 20 for 2 rounds. |
+
+### Spiritual Pivot: Comet Hop (D4 Core)
+| Option | Effect |
+|---|---|
+| 1 | There is a 50% chance to additionally inflict **Petrify - Rock Lock** on the enemy with no less than 50% HP for 2 rounds. |
+| 2 | There is a 50% chance to additionally inflict **Freeze - Cold Chill** on the enemy with no more than 50% HP for 2 rounds. |
+| 3 | Additionally increases self Energy by 50. |
+
+### Spiritual Pivot: Sun Halo (D5 Polystar)
+| Option | Effect |
+|---|---|
+| 1 | Additionally increases self All Damage Dealt by 15% for 2 rounds. |
+| 2 | Additionally grants self 15% **Control Immunity Offset** for 2 rounds. |
+| 3 | Additionally increases self Speed by 100 for 2 rounds. |
+
+### Spiritual Pivot: Moon Abyss (D6 Nirvana)
+Changes the Transition Skill to: When self has 12 layers of **Transition Power**, consumes all of them to inflict **Data Destruction** on all enemies 3 times. Afterward, deals (1500% of Attack) damage to all enemies. For every 1 debuff the target has, deals extra (1500% of Attack) damage. When self dies, triggers the same effect once with no consumption.
+
+- **Data Destruction** (Moon Abyss version): Randomly inflicts 1 of the following effects for 2 rounds: Attack -10%, Speed -25, Energy -40 (not affected by the lasting rounds), Armor -18%, Crit -12%, and Crit Damage -25%.
+
+Note: The Moon Abyss **Data Destruction** differs from both the base 10★ version (1 round, weaker values, includes DR -7%) and the ToO base version (Attack -15%, DR -10% also present). The Moon Abyss version omits Damage Reduction and shows Attack -10%.
 
 ## How they work (analysis, unverified in play)
 - **The active skill rewards debuffs.** Extra damage starts at 400% of Attack and grows by 400% per debuff. Which effects count as a debuff is open question Q13.

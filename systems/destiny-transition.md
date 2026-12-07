@@ -2,7 +2,7 @@
 name: Destiny Transition
 type: system
 patch: community data 2026-11-30 (AkuDemon v1.2 via Reddit); no in-game screenshots yet
-last_updated: 2026-11-30
+last_updated: 2026-12-06
 sources: hekym.github.io/ih-tool (web); reddit.com/r/IdleHeroes/comments/15yw4fm (AkuDemon v1.2, shared by player as screenshot 2026-11-30)
 ---
 
@@ -136,6 +136,7 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Sun Wukong | 12 |
 | Umbrion | 12 |
 | Melissa | 6 |
+| Alikita | 12 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
@@ -155,6 +156,7 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Oscar](../heroes/transcendence/oscar.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Umbrion](../heroes/transcendence/umbrion.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 | [Melissa](../heroes/transcendence/melissa.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
+| [Alikita](../heroes/transcendence/alikita.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.
