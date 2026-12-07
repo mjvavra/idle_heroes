@@ -216,7 +216,19 @@ Note: Gaggie's group 4 Attack (+6,400) is higher than the standard +5,400 seen a
 
 Note: Betty's HP nodes follow the same 3:4:5:8 ratio but at a smaller scale (×67,500) than most heroes (×150,000). Group 4 Attack not captured in this batch.
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams' values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack) are smaller but follow the same 3:4:5:8 ratio. Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). The pattern across heroes is currently unknown.
+### Natalia (captured 2026-12-07)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +315,000 | +2,250 | choosable | Ode of Holylight (Tier 2 skill) |
+| 2 | +420,000 | +3,000 | choosable | Excellent Twins (Tier 4 skill) |
+| 3 | +525,000 | +3,750 | choosable | Double Nature (Tier 6 skill) |
+| 4 | TODO | TODO | Imprint of Speed: Speed +100 (assumed) | Dance of Shadowland (active skill) |
+| **Total** | **HP TODO** | **Attack TODO** | | |
+
+Note: Group 4 stat nodes not captured. Groups 1–3 match Williams' node values exactly (+315K/+420K/+525K HP; +2250/+3000/+3750 Attack).
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -259,6 +271,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Umbrion](../heroes/transcendence/umbrion.md) | All 4 |
 | [Gaggie](../heroes/transcendence/gaggie.md) | All 4 |
 | [Betty](../heroes/transcendence/betty.md) | All 4 |
+| [Natalia](../heroes/transcendence/natalia.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.

@@ -3,13 +3,13 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-07 (Betty session)_
+_Last updated: 2026-12-07 (Natalia session)_
 
 ## Now
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 21/38 · ToO 21/38 · DT 21/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 22/38 · ToO 22/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
 - Luna: verify Star Power Overdrive VI Suppressed Form values (Speed +30 or +36?). Recapture Star Power Overdrive ToO popup (not captured in this session). Answer Q47 (Moon Abyss Destiny Buff text).
 - Patricia: verify Starlit Beacon II exact values (DR% and CI% at 1 and 2 layers) from VI popup. Capture Noble Core of Origin stat %. Recapture ToO in-tree popups for base upgrade comparison table. Verify Core Liberation text is not truncated.
 - Yorhm Tum: verify Blocking Kick Seal of Light duration at VI (not visible in screenshots). Answer Q48 (Core Liberation Speed value). Verify Majesty of Divine Sparkles ToO text is not cut off.
@@ -21,7 +21,8 @@ _Last updated: 2026-12-07 (Betty session)_
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)
 - Send roster screenshots for comparison against reference stats.
 - Betty: capture group 4 Attack VI stat node (not in this batch). Verify Bloodletting Ritual VI Bleed value (340%?) — could be hard to read in overview screen.
-- 17 heroes (Natalia through Xia): send VI/ToO screenshots + remaining DT pivots (Glowed Glory → Moon Abyss) + TP threshold. Phantom Dawn is already filled in.
+- Natalia: capture group 4 stat nodes + Speed node; recapture Dance of Shadowland ToO base popup; verify Core Liberation exact text.
+- 16 heroes (Geester through Xia): send VI/ToO screenshots + remaining DT pivots (Glowed Glory → Moon Abyss) + TP threshold. Phantom Dawn is already filled in.
 - Answer open questions Q2–Q9, Q12, Q13, Q18, Q21–Q23, Q28, Q30 in `reference/open-questions.md`.
 
 ## Blocked
@@ -62,3 +63,4 @@ _Last updated: 2026-12-07 (Betty session)_
 - 2026-12-07: Gaggie VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. Discovery: Gaggie's group 4 Attack node (+6,400) differs from the standard +5,400 seen across other heroes. JoI at VI loses the global Cold Chill chance (20% all enemies → 40% trigger only) and JoF countdown reduction drops 50% → 30% — unusual nerfs at VI. Moon Abyss adds "reduces countdown of all Judgment by 1" and "if no Judgment, 35% chance to inflict both on each enemy" to the TS. Q42 answered (Taunt: forces all enemy skills to target the taunted hero). Chaotic Touch ToO base popup not captured. Moon Abyss text may be cut off (verify). Tracker: VI 20/38 · ToO 20/38 · DT 20/38.
 - 2026-12-07: Betty VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. Discovery: Bloodletting Ritual Bleed damage dips at VI (480% base → 340% VI → 640% ToO base) — third "unusual nerf at VI" pattern observed. Discovery: Blood Binding - Twine confirmed NOT to stop active skills (plain Twine does); Blood Binding - Twine also applies Bleed (800%/round) each round. Q20 answered (Blood Binding - Twine does not stop active skills). Q44 answered (plain Twine stops active skills; Blood Binding - Twine blocks basic/extra/counter only + applies Bleed). Group 4 Attack node not captured — TODO. Tracker: VI 21/38 · ToO 21/38 · DT 21/38.
 - 2026-12-07: Yorhm Tum VI / ToO / DT D6 Nirvana sections added. TP threshold = 12. Discovery: Breath of Sparkles I→II (VI)→III (ToO base) confirmed with values +4%→+6%→+8% per layer, fully answering Q19. Discovery: Soul-stirring buff (new term) introduced by Core Liberation — granted to all allies each time Yorhm Tum acts. Notable: Blocking Kick MaxHP% decreases base 12%→VI 10% (unusual); Majesty of Divine Sparkles flips "cannot gain BoS" at base and ToO but "can gain BoS" at VI. Comet Hop options 1 & 2 both use Divine Retribution (hero-specific). Q48 added (Core Liberation Speed value cut off). Tracker: VI 19/38 · ToO 19/38 · DT 19/38.
+- 2026-12-07: Natalia VI / ToO / DT D6 Nirvana sections added. TP threshold = 3 (new lowest — previous was Patricia at 4). Discovery: Transition Skill fires passively at end of each round (unique mechanism among captured heroes). Discovery: Moon Abyss is dual-tier (3rd hero after Vespera and Patricia) — ≥3 TP trigger is FREE (no consumption); ≥12 TP consumes 12 for stronger 3-debuff effect. VI nodes match Williams exactly (groups 1–3). Dance of Shadowland ToO base popup not captured; group 4 stat nodes not captured. TODOs: group 4 nodes, Dance of Shadowland ToO base, verify Core Liberation exact text. Tracker: VI 22/38 · ToO 22/38 · DT 38/38.
