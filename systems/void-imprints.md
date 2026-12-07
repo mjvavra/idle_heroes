@@ -192,7 +192,19 @@ Node values are smaller than many other heroes but follow the same 3:4:5:8 ratio
 | 4 | +1,200,000 | +5,400 | Imprint of Speed: Speed +100 | Dreamland Dominion (active skill) |
 | **Total** | **HP +3,000,000** | **Attack +13,500** | | |
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams' values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack) are smaller but follow the same 3:4:5:8 ratio. Alikita and Lethia also differ. The pattern across heroes is currently unknown.
+### Gaggie (captured 2026-12-07)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Chaotic Touch (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Soul Absorption (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Spirit Bliss (Tier 6 skill) |
+| 4 | +1,200,000 | +6,400 | Imprint of Speed: Speed +100 | Judgment in Chaos (active skill) |
+| **Total** | **HP +3,000,000** | **Attack +14,500** | | |
+
+Note: Gaggie's group 4 Attack (+6,400) is higher than the standard +5,400 seen across all other captured heroes. HP values follow the standard +450K/+600K/+750K/+1,200K pattern.
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams' values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack) are smaller but follow the same 3:4:5:8 ratio. Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -233,6 +245,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Mareia](../heroes/transcendence/mareia.md) | All 4 |
 | [Oscar](../heroes/transcendence/oscar.md) | All 4 |
 | [Umbrion](../heroes/transcendence/umbrion.md) | All 4 |
+| [Gaggie](../heroes/transcendence/gaggie.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.
