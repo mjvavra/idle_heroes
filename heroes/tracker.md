@@ -42,7 +42,7 @@ Each hero can be documented at up to four levels:
 | 2 | 7 | [Melissa](transcendence/melissa.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 8 | [Alikita](transcendence/alikita.md) | Done | Done | Done | D6 Nirvana |
 | 3 | 1 | [Luna](transcendence/luna.md) | Done | Done | Done | D6 Nirvana |
-| 3 | 2 | [Patricia](transcendence/patricia.md) | Done | — | — | — |
+| 3 | 2 | [Patricia](transcendence/patricia.md) | Done | Done | Done | D6 Nirvana |
 | 3 | 3 | [Yorhm Tum](transcendence/yorhm-tum.md) | Done | — | — | — |
 | 3 | 4 | [Gaggie](transcendence/gaggie.md) | Done | — | — | — |
 | 3 | 5 | [Betty](transcendence/betty.md) | Done | — | — | — |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | — |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | — |
 
-**Summary (2026-12-07):** Base 38/38 · VI 17/38 · ToO 17/38 · DT 15/38
+**Summary (2026-12-07):** Base 38/38 · VI 18/38 · ToO 18/38 · DT 16/38
 
 ## Other factions
 

@@ -2,7 +2,7 @@
 name: Destiny Transition
 type: system
 patch: community data 2026-11-30 (AkuDemon v1.2 via Reddit); no in-game screenshots yet
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 sources: hekym.github.io/ih-tool (web); reddit.com/r/IdleHeroes/comments/15yw4fm (AkuDemon v1.2, shared by player as screenshot 2026-11-30)
 ---
 
@@ -121,42 +121,51 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 
 | Hero | TP to trigger |
 |---|---|
+| Patricia | 4 |
 | Lethia | 5 |
 | Mareia | 6 |
 | Vespera | 6 |
 | Sylvie | 6 |
 | Williams | 6 |
+| Melissa | 6 |
+| Alikita | 12 |
 | Erskor | 12 |
 | Basilisk | 12 |
 | Finn | 12 |
 | Ignacia | 12 |
+| Luna | 12 |
 | Madeleine | 12 |
 | Norton Haig | 12 |
 | Oscar | 12 |
 | Sun Wukong | 12 |
 | Umbrion | 12 |
-| Melissa | 6 |
-| Alikita | 12 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-Note: Vespera's **Moon Abyss** is unique — it adds a second trigger condition at ≥12 TP (consuming 12) on top of the standard ≥6 trigger. The 6 shown above is her base Transition Skill threshold; Moon Abyss lets her trigger a stronger version at higher TP stacks as well.
+Note: **Vespera** and **Patricia** both have dual-tier Moon Abyss — Vespera at ≥6 TP (base trigger) and ≥12 TP (stronger version), Patricia at ≥4 TP (base trigger) and ≥12 TP (stronger version). All other captured heroes have single-tier Moon Abyss only.
 
 The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, Madeleine, Basilisk, Ignacia, and Vespera. The options within each pivot are hero-specific.
 
 | Hero | DT rank captured | Page |
 |---|---|---|
-| [Basilisk](../heroes/transcendence/basilisk.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Erskor](../heroes/transcendence/erskor.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Ignacia](../heroes/transcendence/ignacia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Vespera](../heroes/transcendence/vespera.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Lethia](../heroes/transcendence/lethia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Madeleine](../heroes/transcendence/madeleine.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Mareia](../heroes/transcendence/mareia.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Oscar](../heroes/transcendence/oscar.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Umbrion](../heroes/transcendence/umbrion.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Melissa](../heroes/transcendence/melissa.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
-| [Alikita](../heroes/transcendence/alikita.md) | D6 Nirvana (Lv 100) | Destiny Transition skills section |
+| [Alikita](../heroes/transcendence/alikita.md) | D6 Nirvana | Destiny Transition skills section |
+| [Basilisk](../heroes/transcendence/basilisk.md) | D6 Nirvana | Destiny Transition skills section |
+| [Erskor](../heroes/transcendence/erskor.md) | D6 Nirvana | Destiny Transition skills section |
+| [Finn](../heroes/transcendence/finn.md) | Partial (Sun Halo opts 2–3 and Moon Abyss not captured) | Destiny Transition skills section |
+| [Ignacia](../heroes/transcendence/ignacia.md) | D6 Nirvana | Destiny Transition skills section |
+| [Lethia](../heroes/transcendence/lethia.md) | D6 Nirvana | Destiny Transition skills section |
+| [Luna](../heroes/transcendence/luna.md) | D6 Nirvana | Destiny Transition skills section |
+| [Madeleine](../heroes/transcendence/madeleine.md) | D6 Nirvana | Destiny Transition skills section |
+| [Mareia](../heroes/transcendence/mareia.md) | D6 Nirvana | Destiny Transition skills section |
+| [Melissa](../heroes/transcendence/melissa.md) | D6 Nirvana | Destiny Transition skills section |
+| [Norton Haig](../heroes/transcendence/norton-haig.md) | D6 Nirvana | Destiny Transition skills section |
+| [Oscar](../heroes/transcendence/oscar.md) | D6 Nirvana | Destiny Transition skills section |
+| [Patricia](../heroes/transcendence/patricia.md) | D6 Nirvana | Destiny Transition skills section |
+| [Sun Wukong](../heroes/transcendence/sun-wukong.md) | Partial (Moon Abyss 12+ TP text cut off) | Destiny Transition skills section |
+| [Sylvie](../heroes/transcendence/sylvie.md) | D6 Nirvana | Destiny Transition skills section |
+| [Umbrion](../heroes/transcendence/umbrion.md) | D6 Nirvana | Destiny Transition skills section |
+| [Vespera](../heroes/transcendence/vespera.md) | D6 Nirvana | Destiny Transition skills section |
+| [Williams](../heroes/transcendence/williams.md) | D6 Nirvana | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.
