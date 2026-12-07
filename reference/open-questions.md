@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Open Questions
@@ -40,6 +40,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q44 | 2026-12-06 | Combat | What is **Twine** as a control effect? It appears in Williams' DT Comet Hop option 2: "extra 50% chance to Twine the back-line enemies for 2 rounds". How does it differ from, or relate to, Betty's **Blood Binding - Twine**? | Williams Destiny Transition Comet Hop, 2026-12-06 |
 | Q45 | 2026-12-06 | Combat | What does **Bee Sugar-coat** do? It appears in Melissa's Transition Skill and Moon Abyss — granted to allies with the **Protection** Dream Magic buff for the duration of their Shield. The popup does not define the effect. | Melissa Destiny Transition Transition Skill and Moon Abyss, 2026-12-06 |
 | Q46 | 2026-12-06 | Combat | What is **Control Immunity Offset**? Alikita's Sun Halo option 2 grants "15% Control Immunity Offset" for 2 rounds. Is it the ability to bypass an enemy's Control Immunity (i.e., Control Immunity Penetration), or something else? How does it differ from plain Control Immunity? | Alikita Destiny Transition Sun Halo, 2026-12-06 |
+| Q47 | 2026-12-07 | Destiny Transition | What is the full text of **Luna's Moon Abyss Destiny Buff**? The last screenshot ends with "Destiny Buff" and nothing more — the definition is cut off. | Luna Moon Abyss screenshots 2026-12-07 |
 
 ## Answered
 
