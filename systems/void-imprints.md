@@ -240,7 +240,19 @@ Note: Group 4 stat nodes not captured. Groups 1–3 match Williams' node values 
 
 Note: Geester's HP nodes match Alikita's exactly (+247.3K/+329.7K/+412.1K/+659.4K, ×82,425 base, 3:4:5:8 ratio). Attack nodes are the highest total seen (+39,000; ×1,950 base, same 3:4:5:8 ratio but larger scale than Alikita's ×1,350).
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). Geester shares Alikita's HP scale but has larger Attack nodes than any other hero captured. The pattern across heroes is currently unknown.
+### Aylamak (captured 2026-12-07)
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Bullet Dance (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Splendid Block (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Sacred Sword (Tier 6 skill) |
+| 4 | +1,200,000 | TODO (not captured) | Imprint of Speed: Speed +100 | Sacred Chest (active skill) |
+| **Total** | **HP +3,000,000** | **TODO** | | |
+
+Note: Aylamak's HP nodes and groups 1–3 Attack match the standard blue-group pattern (+450K/+600K/+750K/+1,200K HP; +2,025/+2,700/+3,375 Attack). Group 4 Attack not captured — likely +5,400 if the pattern holds.
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, and Melissa all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Aylamak's captured nodes match this group (group 4 Attack pending). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). Alikita and Lethia also differ. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). Geester shares Alikita's HP scale but has larger Attack nodes than any other hero captured. The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -285,6 +297,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Betty](../heroes/transcendence/betty.md) | All 4 |
 | [Natalia](../heroes/transcendence/natalia.md) | All 4 |
 | [Geester](../heroes/transcendence/geester.md) | All 4 |
+| [Aylamak](../heroes/transcendence/aylamak.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.

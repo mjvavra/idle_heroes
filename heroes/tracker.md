@@ -48,7 +48,7 @@ Each hero can be documented at up to four levels:
 | 3 | 5 | [Betty](transcendence/betty.md) | Done | Done | Done | D6 Nirvana |
 | 3 | 6 | [Natalia](transcendence/natalia.md) | Done | Done | Done | D6 Nirvana |
 | 3 | 7 | [Geester](transcendence/geester.md) | Done | Done | Done | D6 Nirvana |
-| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 3 | 8 | [Aylamak](transcendence/aylamak.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 1 | [Elena](transcendence/elena.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 4 | 3 | [Aranea](transcendence/aranea.md) | Done | — | — | Partial (Phantom Dawn only) |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | Partial (Phantom Dawn only) |
 
-**Summary (2026-12-07):** Base 38/38 · VI 23/38 · ToO 23/38 · DT 38/38 (23 full · 15 Phantom Dawn only)
+**Summary (2026-12-07):** Base 38/38 · VI 24/38 · ToO 24/38 · DT 38/38 (24 full · 14 Phantom Dawn only)
 
 ## Other factions
 
