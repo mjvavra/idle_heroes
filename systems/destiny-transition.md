@@ -2,7 +2,7 @@
 name: Destiny Transition
 type: system
 patch: community data 2026-11-30 (AkuDemon v1.2 via Reddit); no in-game screenshots yet
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 sources: hekym.github.io/ih-tool (web); reddit.com/r/IdleHeroes/comments/15yw4fm (AkuDemon v1.2, shared by player as screenshot 2026-11-30)
 ---
 
@@ -146,10 +146,12 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Natalia | 3 |
 | Aylamak | 3 |
 | Elena | 3 |
+| Vulcan | 3 |
+| Aranea | 3 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-Note: **Vespera**, **Patricia**, **Natalia**, **Geester**, **Aylamak**, and **Elena** all have dual-tier Moon Abyss — Vespera at ≥6 TP / ≥12 TP, Patricia at ≥4 TP / ≥12 TP, Natalia at ≥3 TP (free) / ≥12 TP (consumes 12), Geester at ≥3 TP (free) / ≥12 TP (consumes 12), Aylamak at ≥3 TP (free, up to 3×) / ≥15 TP (consumes 15), Elena at ≥8 TP (free) / ≥18 TP (consumes 18; new highest tier-2 threshold). All other captured heroes have single-tier Moon Abyss only.
+Note: **Vespera**, **Patricia**, **Natalia**, **Geester**, **Aylamak**, **Elena**, **Vulcan**, and **Aranea** all have dual-tier Moon Abyss — Vespera at ≥6 TP / ≥12 TP, Patricia at ≥4 TP / ≥12 TP, Natalia at ≥3 TP (free) / ≥12 TP (consumes 12), Geester at ≥3 TP (free) / ≥12 TP (consumes 12), Aylamak at ≥3 TP (free) / ≥15 TP (consumes 15), Elena at ≥8 TP (free) / ≥18 TP (consumes 18; new highest tier-2 threshold), Vulcan at ≥3 TP (free) / ≥18 TP (consumes 18; ties Elena for highest tier-2), Aranea at ≥3 TP (free) / ≥15 TP (consumes 15; ties Aylamak). All other captured heroes have single-tier Moon Abyss only.
 
 The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, Madeleine, Basilisk, Ignacia, and Vespera. The options within each pivot are hero-specific.
 
@@ -180,6 +182,8 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Geester](../heroes/transcendence/geester.md) | D6 Nirvana | Destiny Transition skills section |
 | [Aylamak](../heroes/transcendence/aylamak.md) | D6 Nirvana | Destiny Transition skills section |
 | [Elena](../heroes/transcendence/elena.md) | D6 Nirvana | Destiny Transition skills section |
+| [Vulcan](../heroes/transcendence/vulcan.md) | D6 Nirvana | Destiny Transition skills section |
+| [Aranea](../heroes/transcendence/aranea.md) | D6 Nirvana | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.

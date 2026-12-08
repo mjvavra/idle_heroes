@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Open Questions
@@ -43,6 +43,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q51 | 2026-12-07 | Hero | **Aylamak Core Liberation 6-blocks trigger**: Text reads "there is a 40% chance to Taunt 2 enemies with the highest Attack for 2 rounds. Reduces their Crit by 50% and the Holy Damage by 15% for 3 rounds" — verify the 40% chance and confirm whether "their" Crit/Holy refers to the 2 Taunted enemies or all enemies. Also confirm if the final "reduces all enemies' Precision by 30%" is part of the same trigger. | Aylamak Core of Origin screenshots (164314 + 164318), 2026-12-07 |
 | Q52 | 2026-12-08 | Destiny Transition | **Elena Moon Abyss text completeness**: The popup ends at "Those with **Darkness Cloak** have a 100% chance to dodge the active skill or basic attack they received each round." — verify this is the complete text and nothing is cut off at the bottom of the screen. | Elena Moon Abyss screenshot 101511, 2026-12-08 |
 | Q53 | 2026-12-08 | Hero | **Elena Core Liberation Absolute Power text**: The popup reads "**Absolute Power** (2800% of Attack): Deals (Attack) HP for all allies. Meanwhile, increases their Attack by 8%, Speed by 18, and All-damage Reduction by 12% for 3 rounds." The phrase "Deals (Attack) HP for all allies" is unclear — does it mean damage + HP restoration, or just HP restoration at 2800% of Attack? | Elena Core of Origin screenshot 101439, 2026-12-08 |
+| Q54 | 2026-12-08 | Hero | **Aranea Core Liberation Bloodtide Wrath Burn damage**: The Bloodtide Burst Core Liberation popup shows an updated Bloodtide Wrath Burn value inside the **Bloodtide Wrath** block. The number is small text and reads as approximately 1000% (consistent with base 600% → VI 800% progression), but needs verification. | Aranea Core Liberation screenshot ~105256, 2026-12-08 |
 
 ## Answered
 
