@@ -1,7 +1,7 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig/Williams/Melissa stat nodes 2026-12-06; Gaggie/Betty/Natalia/Geester/Aylamak stat nodes 2026-12-07; Elena/Vulcan/Aranea stat nodes 2026-12-08
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig/Williams/Melissa stat nodes 2026-12-06; Gaggie/Betty/Natalia/Geester/Aylamak stat nodes 2026-12-07; Elena/Vulcan/Aranea stat nodes 2026-12-08; Azrael stat nodes 2026-12-08
 last_updated: 2026-12-08
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
@@ -288,7 +288,20 @@ Note: Vulcan's node values match the standard large-HP pattern (Erskor, Mareia, 
 
 Note: Aranea's node values match Alikita's and Elena's exactly (+247,275/+329,700/+412,125/+659,400 HP; +4,050/+5,400/+6,750/+10,800 Attack).
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, Melissa, and **Vulcan** all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Aylamak's captured nodes match this group (group 4 Attack pending). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). **Alikita, Elena, and Aranea** share the smaller HP scale (+247,275/+329,700/+412,125/+659,400) with matching Attack (+4,050/+5,400/+6,750/+10,800 = +27,000 total). Lethia differs. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). Geester shares Alikita's HP scale but has larger Attack nodes than any other hero captured. The pattern across heroes is currently unknown.
+### Azrael (captured 2026-12-08)
+Group 3 Speed node: +100 (confirmed).
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +247,275 | +5,850 | choosable | Annihilating Reaper (Tier 2 skill) |
+| 2 | +329,700 | +7,800 | choosable | Breath of Death (Tier 4 skill) |
+| 3 | +412,125 | +9,750 | Imprint of Speed: Speed +100 | Phantom Shadow (Tier 6 skill) |
+| 4 | +659,400 | +15,600 | choosable | Advent of Doom (active skill) |
+| **Total** | **+1,648,500** | **+39,000** | | |
+
+Note: Azrael's HP nodes match Alikita/Elena/Aranea/Geester (+247,275/+329,700/+412,125/+659,400). Attack nodes match Geester exactly (+5,850/+7,800/+9,750/+15,600 = +39,000), the highest Attack total across all captured heroes. Speed node is in group 3 (not group 4 as in most heroes) — only the second hero observed with Speed in group 3 (the first being Alikita).
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, Melissa, and **Vulcan** all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Aylamak's captured nodes match this group (group 4 Attack pending). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). **Alikita, Elena, and Aranea** share the smaller HP scale (+247,275/+329,700/+412,125/+659,400) with Alikita Attack (+4,050/+5,400/+6,750/+10,800 = +27,000 total). **Geester and Azrael** share both Alikita's HP scale and a higher Attack scale (+5,850/+7,800/+9,750/+15,600 = +39,000 total). Lethia differs. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -337,6 +350,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Elena](../heroes/transcendence/elena.md) | All 4 |
 | [Vulcan](../heroes/transcendence/vulcan.md) | All 4 |
 | [Aranea](../heroes/transcendence/aranea.md) | All 4 |
+| [Azrael](../heroes/transcendence/azrael.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.

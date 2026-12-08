@@ -3,8 +3,8 @@ name: Lord of Death - Azrael
 faction: Transcendence
 class: Assassin
 role: Self-damage burst / finishing low-HP enemies / revival (based on skill text)
-patch: in-game skill text, captured 2026-11-29
-last_updated: 2026-11-29
+patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08
+last_updated: 2026-12-08
 sources: in-game screenshots (personal)
 ---
 
@@ -40,8 +40,71 @@ Whenever a hero dies (except self), self gains 1 layer of **Curse of Doomsday**,
 ### Passive: Phantom Shadow (Tier 6 unlock)
 When self dies, self transforms into the **Phantom Remnant** for 4 rounds and then revives self. During the existence of **Phantom Remnant** and at the end of each round, deals (400% of Attack) damage that ignores Armor to all enemies, and extra damage (caps at 1500% of Lord of Death - Azrael's Attack) equal to 8% of the targets' Max. HP, and reduces their effect of being healed by 30% for 2 rounds. Meanwhile, every 1 hero killed reduces self revival countdown by 1 round; if **Phantom Remnant** or the active skill's **Soul Castigation** kills any enemy, Lord of Death - Azrael will be revived with 100% of HP and 100 Energy at the beginning of next round and gains 1 layer of **Curse of Doomsday**.
 
+## Void Imprint skills
+
+### Stat nodes
+| Group | HP | Attack | Speed |
+|---|---|---|---|
+| 1 | +247,275 | +5,850 | — |
+| 2 | +329,700 | +7,800 | — |
+| 3 | +412,125 | +9,750 | +100 |
+| 4 | +659,400 | +15,600 | — |
+| **Total** | **+1,648,500** | **+39,000** | **+100** |
+
+### Enhanced skills
+
+| Skill | Base (10 Star) | Void Imprint enhanced |
+|---|---|---|
+| Advent of Doom | (1500%) self 1×; (800%) per CoD to self; **Soul Castigation** on 2 lowest HP; (680% + 15% lost HP, cap 2500%) to 2 lowest HP | (1000%) self 1× [Q55]; (900%) per CoD to self; (600% + 20% lost HP, cap 2500%) to all enemies |
+| Annihilating Reaper | (220%) + (220%) per CoD | (280%) + (280%) per CoD |
+| Breath of Death | enemy dies: 20E + 30% → 20E extra; ally dies: Speed +15 + Holy +20% 2r | enemy dies: 30E + 30% → 30E extra; ally dies: Speed +25 + Holy +30% 2r |
+| Phantom Shadow | (400%) AoE + 8% Max HP; heal reduction 30% 2r | (600%) AoE + 10% Max HP; heal reduction 50% 2r |
+
+## Tree of Origin skills
+
+### Core Liberation (VI skill → Core Liberation upgrade)
+| Skill | Void Imprint | Core Liberation |
+|---|---|---|
+| Advent of Doom | (1000%) self [Q55]; (900%) per CoD; (600% + 20% lost HP) all enemies | (2000%) self; (1000%) per CoD; (1000% + 20% lost HP) all enemies |
+| Annihilating Reaper | (280%) + (280%) per CoD | (320%) + (320%) per CoD |
+| Breath of Death | 30E + 30% → 30E extra; Speed +25 + Holy +30% 2r | 30E + 50% → 50E extra; Speed +30 + Holy +35% 2r |
+| Phantom Shadow | (600%) AoE + 10% Max HP; heal reduction 50% 2r | (900%) AoE + 12% Max HP; heal reduction 50% 2r |
+
+### Sublimations
+*(pick one option per skill)*
+
+**Advent of Doom**
+1. **Pure:** All Damage +12%
+2. **Deep:** extra (600% of Attack) damage to 2 enemies with the lowest HP, guaranteed Crit
+3. **Noble:** **Soul Castigation** = 110% of Advent of Doom's self-damage (instead of 100%)
+
+**Annihilating Reaper**
+1. **Pure:** Crit +10%
+2. **Deep:** ignores Armor
+3. **Noble:** 1st hit: target All Damage Received +10% 2r + heal reduction 25% 2r
+
+**Breath of Death**
+1. **Pure:** HP +8%, Attack +6%
+2. **Deep:** when any ally dies, enemy Crit Damage -40% for 2 rounds
+3. **Noble:** when any enemy dies, all allies Attack +10% for 2 rounds
+
+**Phantom Shadow**
+1. **Pure:** HP +8%, Attack +6%
+2. **Deep:** **Phantom Remnant**: at end of each round, reduces the All Damage of the enemy with the highest Attack by 10% for 2 rounds
+3. **Noble:** **Phantom Remnant**: at end of each round, grants 1 random ally +50 Energy
+
+### Core of Origin
+Stats: Attack +12%, HP +18%
+
+**Core Liberation:** When any ally dies, deals (TODO% of Attack) [Q56] damage to 2 enemies, and grants **Distant Blessing** to all surviving allies: Holy Damage +12%, Crit Immunity +18%, Speed +TODO [Q57] for 2 rounds (stackable up to 6 times; triggers once per ally death per battle).
+
+- **Distant Blessing:** Skill effect. Grants Holy Damage +12%, Crit Immunity +18%, and Speed +TODO [Q57] for 2 rounds to all surviving allies; stackable up to 6 times; triggered by Core Liberation when an ally dies.
+
 ## Destiny Transition skills
-Transition Power threshold: **TODO** (not yet captured).
+Transition Power threshold: **5**.
+
+### Transition Skill
+Whenever self takes damage, consumes 5 **Transition Power** to deal (1200% of Attack) damage to 2 enemies with the lowest HP 1 time.
 
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 *(pick one)*
@@ -50,7 +113,38 @@ Transition Power threshold: **TODO** (not yet captured).
 2. When active skill hits a target, obtains 6 layers of **Transition Power**.
 3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
 
-Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+### Spiritual Pivot · Glowed Glory (D2 Surge)
+*(pick one)*
+
+1. Transition Skill damage +15%.
+2. Transition Skill deals extra damage equal to 8% of the target's Max. HP (caps at 1500% of Attack).
+3. Transition Skill deals extra damage equal to 20% of the target's lost HP (caps at 1500% of Attack).
+
+### Spiritual Pivot · Acheron Barque (D3 Chaos)
+*(pick one)*
+
+1. Transition Skill decreases the target's Attack by 15% for 2 rounds.
+2. Transition Skill decreases the target's Armor by 20% for 2 rounds.
+3. Transition Skill decreases the target's Speed by 20 for 2 rounds.
+
+### Spiritual Pivot · Comet Hop (D4 Core)
+*(pick one)*
+
+1. Transition Skill inflicts **Bleed** dealing (1200% of Attack) damage over 3 rounds on the target, with a 50% chance to remove 20 Energy from the target.
+2. Transition Skill deals ([3500% of Attack] ÷ number of surviving enemies) damage to each surviving enemy.
+3. Transition Skill decreases the target's All Damage Received by 12% for 2 rounds.
+
+### Spiritual Pivot · Sun Halo (D5 Polystar)
+*(pick one)*
+
+1. Transition Skill increases self's All Damage by 15% for 2 rounds.
+2. When self dies, deals (1200% of Attack) damage to all enemies with less than 50% HP remaining, plus extra damage equal to 20% of the targets' lost HP (caps at 1500% of Attack).
+3. Transition Skill increases self Speed by 100 for 2 rounds.
+
+### Spiritual Pivot · Moon Abyss (D6 Nirvana)
+*Single tier — replaces the Transition Skill.*
+
+If self has ≥5 **Transition Power**, deals (1200% of Attack) damage to 2 enemies with the lowest HP 1 time. When self dies, for every 5 **Transition Power** self has, deals (2000% of Attack) damage to all enemies 1 time (up to 4 times), and reduces the effect of being healed by 100% for 2 rounds.
 
 ---
 

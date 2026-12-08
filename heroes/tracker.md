@@ -52,7 +52,7 @@ Each hero can be documented at up to four levels:
 | 4 | 1 | [Elena](transcendence/elena.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 2 | [Vulcan](transcendence/vulcan.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 3 | [Aranea](transcendence/aranea.md) | Done | Done | Done | D6 Nirvana |
-| 4 | 4 | [Azrael](transcendence/azrael.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 4 | [Azrael](transcendence/azrael.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 5 | [Mockman](transcendence/mockman.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 4 | 6 | [Freya](transcendence/freya.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | — | — | Partial (Phantom Dawn only) |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | Partial (Phantom Dawn only) |
 
-**Summary (2026-12-08):** Base 38/38 · VI 27/38 · ToO 27/38 · DT 38/38 (27 full · 11 Phantom Dawn only)
+**Summary (2026-12-08):** Base 38/38 · VI 28/38 · ToO 28/38 · DT 38/38 (28 full · 10 Phantom Dawn only)
 
 ## Other factions
 
