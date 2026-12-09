@@ -123,7 +123,7 @@ Sublimation options (pick one):
 
 Stats: **+12.0% Attack**, **+18.0% HP**
 
-Core Liberation (Lv: 3): When obtaining **Impeccable Flow**, grants **Flow Incarnation** to all allies (except self) for 2 rounds. **Flow Incarnation** increases the owner's All Damage Dealt by 15% and reduces the damage taken equal to 80% of the owner's Attack. **Flow Incarnation** is not stackable. [TODO — verify text complete; see Q72]
+Core Liberation (Lv: 3): When obtaining **Impeccable Flow**, grants **Flow Incarnation** to all allies (except self) for 2 rounds. **Flow Incarnation** increases the owner's All Damage Dealt by 15% and reduces the damage taken equal to 80% of the owner's Attack. **Flow Incarnation** is not stackable.
 
 ## Destiny Transition skills
 Captured 2026-12-09. Transition Power threshold: **minimum 2 TP per activation, up to 12 TP for 6 triggers** (see Transition Skill). D6 Nirvana.

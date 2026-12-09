@@ -3,8 +3,8 @@ name: Great Sage - Sun Wukong
 faction: Transcendence
 class: Warrior
 role: Two-mode fighter: team shields (Immortal Soul) or fixed damage (Universe Imitation) (based on skill text)
-patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
-last_updated: 2026-12-06
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Moon Abyss completed 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -223,7 +223,7 @@ Governs how **Transition Power** is generated. Pick one option.
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced dual-tier version (D6 Nirvana unlock).
 
-Changes the Transition Skill to: At the end of each round, if self has 6 or more layers but fewer than 12 layers of **Transition Power**, inflicts **Fragile** on 3 random enemies and deals (2000% of Attack) damage to them; if self is under **Immortal Soul** status, deals extra (1500% of Attack) Armor-ignoring damage to targets and reduces their Damage Reduction by 20% for 2 rounds; if self is under **Universe Imitation** status, deals extra (2000% of Attack) Armor-ignoring damage to targets, ignoring 100% Armor, Damage Reduction, All-damage Reduction, Block, Dodge, and Crit Damage Resistance, and restores HP equal to 20% of the damage dealt. If self has 12 or more layers of **Transition Power**, consumes 12 layers of them to inflict **Fragile** on all enemies and deal (2000% of Attack) damage to them (TODO — the remaining text was cut off; both Immortal Soul and Universe Imitation bonuses likely apply at this tier as well).
+Changes the Transition Skill to: At the end of each round, if self has 6 or more layers but fewer than 12 layers of **Transition Power**, inflicts **Fragile** on 3 random enemies and deals (2000% of Attack) damage to them; if self is under **Immortal Soul** status, deals extra (1500% of Attack) Armor-ignoring damage to targets and reduces their Damage Reduction by 20% for 2 rounds; if self is under **Universe Imitation** status, deals extra (2000% of Attack) Armor-ignoring damage to targets, ignoring 100% Armor, Damage Reduction, All-damage Reduction, Block, Dodge, and Crit Damage Resistance, and restores HP equal to 20% of the damage dealt. If self has 12 or more layers of **Transition Power**, consumes 12 layers of them to inflict **Fragile** on all enemies and deal (2000% of Attack) damage to them; if self is under **Immortal Soul** status, deals extra (1500% of Attack) Armor-ignoring damage to targets and reduces their Damage Reduction by 20% for 2 rounds; if self is under **Universe Imitation** status, deals extra (2000% of Attack) Armor-ignoring damage to targets, ignoring 100% Armor, Damage Reduction, All-damage Reduction, Block, Dodge, and Crit Damage Resistance, and restores HP equal to 20% of the damage dealt.
 
 ## How he works (analysis, unverified in play)
 - **His mode depends on HP.** He enters Immortal Soul when he's above 50% HP after a heal, and Universe Imitation when he's at or below 50% after taking damage. If he starts a battle with under 100 Energy, he begins in Immortal Soul.

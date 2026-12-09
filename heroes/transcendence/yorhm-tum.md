@@ -3,8 +3,8 @@ name: Lord of Sparkles - Yorhm Tum
 faction: Transcendence
 class: Assassin
 role: Lowest-HP burst / chase-and-attacks / Dodge (based on skill text)
-patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-07; Tree of Origin skills 2026-12-07; Destiny Transition D6 Nirvana 2026-12-07
-last_updated: 2026-12-07
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-07; Tree of Origin skills 2026-12-07; Destiny Transition D6 Nirvana 2026-12-07; Core Liberation completed 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -197,9 +197,9 @@ Captured from in-tree skill popups, 2026-12-07.
 ### Core of Origin
 Noble Core of Origin (Lord of Sparkles - Yorhm Tum): +12.0% Attack, +18.0% HP.
 
-Core Liberation (Lv: 3): After releasing active skills or basic attacks each time, grants all allies (excluding self) 5 layers of **Soul-stirring** for 1 round. When any ally releases active skills or basic attacks, removes 1 layer of **Soul-stirring** from all allies, increasing all allies' Control Immunity by 3% and All-damage Reduction by 3% for 1 round. This effect increases the owner's All Damage Dealt by 4% and Speed by TODO (see Q48).
+Core Liberation (Lv: 3): After releasing active skills or basic attacks each time, grants all allies (excluding self) 5 layers of **Soul-stirring** for 1 round. When any ally releases active skills or basic attacks, removes 1 layer of **Soul-stirring** from all allies, increasing all allies' Control Immunity by 3% and All-damage Reduction by 3% for 1 round.
 
-- **Soul-stirring:** Stack. Granted to all allies by Lord of Sparkles - Yorhm Tum's actions; each time an ally uses a skill or basic attack, 1 layer is consumed from all allies, granting them Control Immunity +3% and All-damage Reduction +3% for 1 round.
+- **Soul-stirring:** Stack. Each layer increases the owner's All Damage Dealt by 2% and Speed by 2. Granted to all allies by Lord of Sparkles - Yorhm Tum; each time an ally uses a skill or basic attack, 1 layer is consumed from all allies, granting them Control Immunity +3% and All-damage Reduction +3% for 1 round.
 
 ## Destiny Transition skills
 Transition Power threshold: **12**. Skill text from Destiny Transition D6 Nirvana, copied from the game (captured 2026-12-07). Transition Skill hits all **back-line enemies**.

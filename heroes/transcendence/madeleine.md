@@ -3,8 +3,8 @@ name: Star-devouring Bloom - Madeleine
 faction: Transcendence
 class: Priest
 role: Shield support / self-sustain / Stun (based on skill text)
-patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-04; Tree of Origin skills 2026-12-04; Destiny Transition D6 Nirvana 2026-12-04
-last_updated: 2026-12-04
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-04; Tree of Origin skills 2026-12-04; Destiny Transition D6 Nirvana 2026-12-04; Transition Skill Shield % resolved 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -138,9 +138,7 @@ Skill effects come into force after Core of Origin is activated on the Hero Depl
 Skill effects from [Destiny Transition](../../systems/destiny-transition.md) at **D6 Nirvana (Lv 100)**, copied from the game (captured 2026-12-04). Each Spiritual Pivot shows 3 options — you pick exactly one. Each pivot and all its options unlock simultaneously when that DT rank is reached (D1 Origin → Phantom Dawn, D2 Surge → Glowed Glory, D3 Chaos → Acheron Barque, D4 Core → Comet Hop, D5 Polystar → Sun Halo, D6 Nirvana → Moon Abyss).
 
 ### Transition Skill
-When self has 12 layers of **Transition Power**, consumes 12 layers of them to grant 1 random ally without **Frantic Gluttony** a **Shield** equal to TODO% of their Max. HP and **Frantic Gluttony** for 2 rounds. As for allies who gain the most extra effects from **Frantic Gluttony**, additionally increases their Attack by 15% and Crit Damage by 15% for 3 rounds.
-
-*(The Shield percentage is not visible in the screenshot — the popup is cut off at the bottom.)*
+When self has 12 layers of **Transition Power**, consumes 12 layers of them to grant 1 random ally without **Frantic Gluttony** a **Shield** equal to 25% of their Max. HP and **Frantic Gluttony** for 2 rounds. As for allies who gain the most extra effects from **Frantic Gluttony**, additionally increases their Attack by 15% and Crit Damage by 15% for 3 rounds.
 
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 Governs how **Transition Power** is generated. Pick one option.

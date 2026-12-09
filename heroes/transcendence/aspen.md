@@ -143,7 +143,7 @@ Sublimation options (pick one):
 
 Stats: **+12.0% Attack**, **+18.0% HP**
 
-Core Liberation (Lv: 3): At the beginning of the battle, grants all allies 1 layer of **Devil Armor**. If Lord of Fear – Aspen defeats any enemy, grants all allies 1 layer of **Devil Armor** immediately. When an ally releases basic attacks or active skills [trigger condition partially obscured — see Q68], Lord of Fear – Aspen additionally launches an attack, dealing (400% of Attack) damage to them. When any enemy is Feared, increases all allies' (except Lord of Fear – Aspen) Attack by 4% and Damage Reduction by 3% for 2 rounds. **Devil Armor:** Every layer of Devil Armor increases Control Immunity by 15% for 3 rounds. This effect decreases by 5% every round. Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
+Core Liberation (Lv: 3): At the beginning of the battle, grants all allies 1 layer of **Devil Armor**. If Lord of Fear – Aspen defeats any enemy, grants all allies 1 layer of **Devil Armor** immediately. When an ally releases basic attacks or active skills to **Feared** enemies, Lord of Fear – Aspen additionally launches an attack, dealing (400% of Attack) damage to them. When any enemy is Feared, increases all allies' (except Lord of Fear – Aspen) Attack by 4% and Damage Reduction by 3% for 2 rounds. **Devil Armor:** Every layer of Devil Armor increases Control Immunity by 15% for 3 rounds. This effect decreases by 5% every round. Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
 Transition Power threshold: **12** (Transition Skill fires when ≥12 TP available).
@@ -195,6 +195,7 @@ Single-tier. Changes the Transition Skill to: After releasing active skills, if 
 - **Fear feeds Aspen.** Each Fear restores HP and Energy and raises Attack, and Feared enemies lose 50 Energy at the end of each round.
 - **Placement matters.** The active skill prefers the enemy in the same position.
 - **Built-in boss damage:** Demon King's Might adds 100% of the skill's damage against Bosses immune to Fear.
+- **Core Liberation** grants all allies 1 Devil Armor at the start (CI +15%, −5%/round) and again on each kill. When any ally attacks a Feared enemy, Aspen launches a 400% bonus hit; while any enemy is Feared, all other allies gain Attack +4% and DR +3% for 2 rounds.
 
 ## Best game modes
 | Mode | Rating | Notes |

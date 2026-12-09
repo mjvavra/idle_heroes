@@ -128,7 +128,7 @@ Sublimation options (pick one):
 
 Stats: **+12.0% Attack**, **+18.0% HP**
 
-Core Liberation (Lv: 3): When allies with **Queen's Guard** take damage, restores them HP equal to 320% of Scarlet Queen - Halora's Attack. Meanwhile, increases their Crit by 10% for 3 rounds, which can only be triggered 1 time for each ally every round. When a [TODO — text cut off at screen bottom; see Q71].
+Core Liberation (Lv: 3): When allies with **Queen's Guard** take damage, restores them HP equal to 320% of Scarlet Queen - Halora's Attack. Meanwhile, increases their Crit by 10% for 3 rounds, which can only be triggered 1 time for each ally every round. When an enemy takes Crit damage, Scarlet Queen - Halora pursues and attacks them, dealing (400% of Attack) damage.
 
 ## Destiny Transition skills
 Captured 2026-12-09. Transition Power threshold: **12** (Transition Skill fires when ≥12 TP available). D6 Nirvana.
@@ -181,7 +181,7 @@ Single-tier. Changes the Transition Skill to: When self has 12 layers of **Trans
 - **Abyssal Corruption helps crit-based teams**; at CL enemies deal 24% less Crit Damage and take 24% more. Deep sublimation on Crimson Abyss also reduces corrupted enemies' Crit by 10%.
 - **More surviving allies** means more healing each round (8% per ally at CL) and more guards; Noble sublimation on Ultimate Queenship also heals all guards by [allies × 1.6% MaxHP] when it triggers.
 - **Noble sublimation on Queen's Edict** extends the basic attack from 3 to 4 targets, increasing Bleed and Crit debuff coverage.
-- **Core Liberation heals guards** when they take damage (320% heal per hit, Crit +10% 3r, once per ally per round) — text cut off, see Q71 for the remaining effect.
+- **Core Liberation heals guards** when they take damage (320% heal per hit, Crit +10% 3r, once per ally per round). When an enemy takes Crit damage, Halora also pursues and attacks them for 400%.
 
 ## Best game modes
 | Mode | Rating | Notes |

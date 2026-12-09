@@ -3,8 +3,8 @@ name: Cosmic Enforcer - Luna
 faction: Transcendence
 class: Assassin
 role: Single-target burst / form switching / Structural Breakdown debuff (based on skill text)
-patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
-last_updated: 2026-12-06
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Moon Abyss completed 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -260,12 +260,10 @@ When self has 12 layers of **Transition Power**, consumes 12 layers of them to i
 | 3 | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
-Changes the Transition Skill to: When self has 12 layers of **Transition Power**, consumes 12 layers of them to inflict 3 layers of **Structural Breakdown** on 1 random enemy each time and deals different damage based on the self form:
+Changes the Transition Skill to: When self has 12 layers of **Transition Power**, consumes 12 layers of them to attack 2 times, inflicting 3 layers of **Structural Breakdown** on 1 random enemy each time and dealing different damage based on the self form:
 
 - **Alpha - Suppressed Form**: Deals (2000% of Attack) damage to the target 2 times and additionally **Bleeds** the target, dealing (3000% of Attack) damage for 3 rounds.
 - **Alpha - Devastating Form**: Deals damage equal to 90% of current HP to the target (caps at 10000% of Cosmic Enforcer - Luna's Attack), with a 100% chance to **Stun** the target for 3 rounds.
-
-Destiny Buff: TODO — text cut off at bottom of screenshot. See Q47.
 
 ## How they work (analysis, unverified in play)
 - **Allies' attacks stack the debuff.** Each ally basic attack or active skill adds Structural Breakdown to the lowest-HP enemy, faster below 50% and 25% HP.

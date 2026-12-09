@@ -3,8 +3,8 @@ name: Lord of Death - Azrael
 faction: Transcendence
 class: Assassin
 role: Self-damage burst / finishing low-HP enemies / revival (based on skill text)
-patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08
-last_updated: 2026-12-08
+patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08; Core Liberation completed 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -96,9 +96,9 @@ When self dies, self transforms into the **Phantom Remnant** for 4 rounds and th
 ### Core of Origin
 Stats: Attack +12%, HP +18%
 
-**Core Liberation:** When any ally dies, deals (TODO% of Attack) [Q56] damage to 2 enemies, and grants **Distant Blessing** to all surviving allies: Holy Damage +12%, Crit Immunity +18%, Speed +TODO [Q57] for 2 rounds (stackable up to 6 times; triggers once per ally death per battle).
+**Core Liberation:** When any ally dies, deals (300% of Attack) damage to 2 random enemies based on the dead ally's Attack, and grants **Distant Blessing** to all surviving allies (this skill effect can only be triggered once for each ally per battle). **Distant Blessing:** Holy Damage +13%, Control Immunity +18%, and Speed +15 for 6 rounds, stackable up to 6 times.
 
-- **Distant Blessing:** Skill effect. Grants Holy Damage +12%, Crit Immunity +18%, and Speed +TODO [Q57] for 2 rounds to all surviving allies; stackable up to 6 times; triggered by Core Liberation when an ally dies.
+- **Distant Blessing:** Skill effect. Grants Holy Damage +13%, Control Immunity +18%, and Speed +15 for 6 rounds to all surviving allies; stackable up to 6 times; triggered by Core Liberation when an ally dies.
 
 ## Destiny Transition skills
 Transition Power threshold: **5**.
@@ -152,6 +152,7 @@ If self has ≥5 **Transition Power**, deals (1200% of Attack) damage to 2 enemi
 - **Self-damage is the weapon.** Soul Castigation copies the active skill's damage to Azrael onto 2 low-HP enemies as fixed damage.
 - **Dying isn't the end.** Phantom Remnant hits all enemies each round, and any kill by it brings Azrael back at full HP with 100 Energy.
 - **Every other hero's death adds a Curse of Doomsday layer**, which strengthens all of Azrael's skills.
+- **Core Liberation punishes ally deaths further**: 300% of the dead ally's own Attack hits 2 enemies, and all surviving allies gain Distant Blessing (+13% Holy Damage, +18% Control Immunity, +15 Speed for 6 rounds), stackable up to 6 times.
 
 ## Best game modes
 | Mode | Rating | Notes |

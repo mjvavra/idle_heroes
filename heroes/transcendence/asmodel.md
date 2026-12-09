@@ -132,7 +132,7 @@ Sublimation options (pick one):
 
 Stats: **+12.0% Attack**, **+18.0% HP**
 
-Core Liberation (Lv: 3): When an ally releases basic attacks or active skills, summons the heavenly chariot, pursues and attacks the target, dealing (400% of Attack) damage. Afterward, increases the ally's Holy [TODO — text cut off at screen bottom; see Q70].
+Core Liberation (Lv: 3): When an ally releases basic attacks or active skills, summons the heavenly chariot, pursues and attacks the target, dealing (400% of Attack) damage. Afterward, increases the ally's Holy Damage by 20% for 2 rounds. At the end of each round, every stack of **Revenge** reduces the All Damage by 4% for 1 round for enemies with **Revenge**, up to 4 stacks.
 
 ## Destiny Transition skills
 Captured 2026-12-09. Transition Power threshold: **12** (Transition Skill fires when ≥12 TP available). D6 Nirvana.
@@ -184,7 +184,7 @@ Single-tier. Changes the Transition Skill to: When self has 12 layers of **Trans
 - **Being attacked builds damage.** Attackers of Asmodel or the protected ally take up to 3 extra 640% hits (800% at VI, 960% at CL) from the next active skill; Deep sublimation on Dauntless Smash extends this to 4 hits.
 - **Glorious Support** gives the weakest ally 25% All-damage Reduction (35% VI, 40% CL) each round; Noble sublimation on Valorous Guardian can extend it to a second ally with a 30% chance.
 - **Ally deaths strengthen Asmodel** with healing (12%×2 base, 18%×2 at CL) and damage; Deep sublimation adds a 25% chance to pile on extra Revenge stacks when an ally dies.
-- **Core Liberation summons the chariot** on every ally attack or basic, dealing 400% and increasing the ally's Holy [stat unknown — text cut off].
+- **Core Liberation summons the chariot** on every ally attack or basic, dealing 400% and increasing the ally's Holy Damage by 20% for 2 rounds. At the end of each round, every Revenge stack reduces enemies' All Damage by 4% (up to 4 stacks) for 1 round.
 
 ## Best game modes
 | Mode | Rating | Notes |

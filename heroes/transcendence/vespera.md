@@ -3,8 +3,8 @@ name: Stygian Twilight - Vespera
 faction: Transcendence
 class: Priest
 role: Debuffer / ally buffer / damage reduction (based on skill text)
-patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
-last_updated: 2026-12-06
+patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Moon Abyss completed 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -195,7 +195,7 @@ Governs how **Transition Power** is generated. Pick one option.
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
 Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock). Moon Abyss adds a second, stronger trigger at higher **Transition Power** stacks.
 
-Changes the Transition Skill to: At the beginning of each round, if self has 6 or more layers of **Transition Power**, consumes 6 layers of them to attack targets with **Lethal Incense**, dealing (15% of their lost HP) damage, caps at 1500% of the attacker's Attack. Afterward, inflicts **Lethal Incense** on the enemy with the lowest HP for 2 rounds. If self has 12 or more layers of **Transition Power**, consumes 12 layers of them to attack targets with **Lethal Incense**, dealing (25% of their lost HP) damage (TODO: cap and remaining text cut off in screenshot). See Q41.
+Changes the Transition Skill to: At the beginning of each round, if self has 6 or more layers of **Transition Power**, consumes 6 layers of them to attack targets with **Lethal Incense**, dealing (15% of their lost HP) damage, caps at 1500% of the attacker's Attack. Afterward, inflicts **Lethal Incense** on the enemy with the lowest HP for 2 rounds. If self has 12 or more layers of **Transition Power**, consumes 12 layers of them to attack targets with **Lethal Incense**, dealing (25% of their lost HP) damage, caps at 1500% of the attacker's Attack. Afterward, inflicts **Lethal Incense** on the enemy with the lowest HP for 2 rounds. Meanwhile, reduces the enemy's Attack by 20%, Armor by 20%, Damage Reduction by 20%, Control Immunity by 20%, and Speed by 100 for 2 rounds; besides, increases all allies' All Damage Dealt by 10% for 2 rounds.
 
 ## How she works (analysis, unverified in play)
 - **She shuts down the enemy carry.** Her active skill puts Lethal Incense on the enemy with the highest Attack: −8% damage dealt, plus −10% Attack, Armor, Damage Reduction and Control Immunity, and −60 Speed. When the Incense ends, the target either loses 40 Energy (which delays their active skill) or takes damage based on their Max HP.
