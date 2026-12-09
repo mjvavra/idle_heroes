@@ -32,7 +32,7 @@ The systems unlock sequentially. Each step requires completing the previous one:
 | System | Upgrades skills? | Adds stats? | Other effects | Page |
 |---|---|---|---|---|
 | **Void Imprints** | Yes, enhances all 4 skills | Yes, including 3 choosable stat boosts | 4 ranks (V1–V4); requires 10★ copies + Stellar | [Void Imprints](void-imprints.md) |
-| **Tree of Origin** | Yes, 3 sublimation levels per skill (Pure/Deep/Noble) | Yes, raises level cap; stat boosts via Core of Origin | Requires V4; equip a **Core of Origin**; unlocks Destiny Transition at T120 | [Tree of Origin](tree-of-origin.md) |
+| **Tree of Origin** | Yes, 3 sublimation levels per skill (Pure/Deep/Noble) | Yes, raises level cap; stat boosts via Core of Origin | Requires V4; equip a **Core of Origin**; unlocks Destiny Transition at T120. Hero has a **ToO level (I–V)** shown as a badge — controls how many sublimations are unlockable (I=0, II=1 active, III=2, IV=3, V=all 4) | [Tree of Origin](tree-of-origin.md) |
 | **Destiny Transition** | Yes (TODO: which skills) | Yes (TODO) | 6 ranks (D1 Origin → D6 Nirvana); requires T120 Tree of Origin | [Destiny Transition](destiny-transition.md) |
 | **Star Souls** | TODO | Yes | Requires D6 Nirvana (unverified) | TODO |
 | **Transition Temple** | No | Yes (via Divine Power bonus) | Account-wide; 30 levels; limits D1–D6 capacity; ih-tool called it "Temple Blessing" at 22 levels (older version) | [Transition Temple](transition-temple.md) |

@@ -36,7 +36,18 @@ Confirmed by user 2026-12-09:
 
 **At DT stage:** Alikita, Natalia, Holmes Young, Aspen, Melissa, Betty, Halora, Sun Wukong, Aranea
 
-The overview badge icons (V, IV, I) seen on the 6 ToO heroes do **not** represent DT rank — their meaning is unknown (see Q76). DT rank for the 9 DT heroes is not yet confirmed from individual DT screens.
+The winged-star badge on each ToO hero shows their **ToO level (I–V)**, which controls how many sublimation skills are unlockable: I = none; II = active only; III = first + second; IV = first + third; V = all four (confirmed by user 2026-12-09). Known ToO levels:
+
+| Hero | ToO level | Sublimations unlockable | Confirmed? |
+|---|---|---|---|
+| Lethia | IV | 3 | Inferred from overview |
+| Eos | IV | 3 | Inferred from overview |
+| Mareia | I | 0 | Confirmed (screenshot) |
+| Geester | ? | ? | See Q77 |
+| Elena | ? | ? | See Q77 |
+| Mockman | ? | ? | See Q77 |
+
+DT rank for the 9 DT heroes is not yet confirmed from individual DT screens.
 
 ## Gaps vs. reference
 
