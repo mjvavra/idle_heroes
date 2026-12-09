@@ -3,7 +3,7 @@ name: Count of Nightmare - Finn
 faction: Transcendence
 class: Assassin
 role: Damage over time / self-heal / Fear and Chained Dreamland (based on skill text)
-patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Sun Halo opts 2–3 and Moon Abyss captured 2026-12-09
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Sun Halo opts 2–3 and Moon Abyss captured 2026-12-09; Core Liberation captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
@@ -136,7 +136,7 @@ Sublimation effects from the [Tree of Origin](../../systems/tree-of-origin.md), 
 ### Core of Origin
 Noble Core of Origin (Count of Nightmare - Finn): +12.0% Attack, +18.0% HP. Exclusive for: Count of Nightmare - Finn.
 
-Core Liberation (Lv: 3): TODO — not captured in screenshots.
+Core Liberation (Lv: 3): For **Nightmare Entanglement** detonated on every 1 enemy, increases all allies' Attack by 1.5%, All Damage Dealt by 1.5%, and Speed by 5 for 2 rounds.
 
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 

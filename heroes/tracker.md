@@ -35,7 +35,7 @@ Each hero can be documented at up to four levels:
 | 1 | 8 | [Ignacia](transcendence/ignacia.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 1 | [Vespera](transcendence/vespera.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 2 | [Sylvie](transcendence/sylvie.md) | Done | Done | Done | D6 Nirvana |
-| 2 | 3 | [Finn](transcendence/finn.md) | Done | Done | Partial (Core Liberation not captured) | D6 Nirvana |
+| 2 | 3 | [Finn](transcendence/finn.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 4 | [Sun Wukong](transcendence/sun-wukong.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 5 | [Norton Haig](transcendence/norton-haig.md) | Done | Done | Done | D6 Nirvana |
 | 2 | 6 | [Williams](transcendence/williams.md) | Done | Done | Done | D6 Nirvana |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | Done | Done | D6 Nirvana |
 
-**Summary (2026-12-09):** Base 38/38 · VI 38/38 · ToO 37/38 · DT 38/38 D6 Nirvana (1 ToO Partial: Finn — Core Liberation not captured)
+**Summary (2026-12-09):** Base 38/38 · VI 38/38 · ToO 38/38 · DT 38/38 D6 Nirvana (all complete)
 
 ## Other factions
 
