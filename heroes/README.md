@@ -47,3 +47,10 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Williams, Roseheart Fanatic](transcendence/williams.md) | Transcendence | Ranger: Silence, Energy denial, burst | 2026-11-29 |
 | [Xia, Sword Flash](transcendence/xia.md) | Transcendence | Assassin: Armor-ignoring damage, dodge, Impeccable Flow | 2026-11-29 |
 | [Yorhm Tum, Lord of Sparkles](transcendence/yorhm-tum.md) | Transcendence | Assassin: lowest-HP burst, chase-and-attacks, Dodge | 2026-11-29 |
+
+## Shadow
+
+| Hero | Faction | Role | Last updated |
+|---|---|---|---|
+| [Basilisk](shadow/basilisk.md) | Shadow | Ranger: guaranteed-Crit DPS, Topspeed Duel Speed debuff | 2026-12-09 |
+| [Lethia](shadow/lethia.md) | Shadow | Priest: Poison DoT, Bewitching Venom, damage reflection | 2026-12-09 |

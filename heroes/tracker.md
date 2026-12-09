@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-09
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09
 ---
 
 # Hero documentation tracker
@@ -68,4 +68,13 @@ Each hero can be documented at up to four levels:
 
 ## Other factions
 
-Shadow, Fortress, Abyss, Forest, Dark and Light: hero grids not captured yet.
+Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been captured yet. Heroes documented from individual screenshots are listed below.
+
+### Shadow
+
+| Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|
+| [Basilisk](shadow/basilisk.md) | Done | Done | — | — |
+| [Lethia](shadow/lethia.md) | Done | Done | — | — |
+
+**Summary (2026-12-09):** Shadow Base 2 · VI 2 · ToO 0 · DT 0
