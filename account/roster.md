@@ -8,7 +8,7 @@ Your own heroes: their actual level, tier, stats and gear, taken from your hero 
 
 All 15 heroes below are Transcendence heroes (confirmed by user 2026-12-09). Stats captured from individual hero info screens 2026-12-09.
 
-Note: three heroes (Lethia, Eos, Mareia) show LV 390/390 or 360/360 with "Lv. MAX" and a "Quick Ascend" button instead of the LV 100/100 shown for the other 12 heroes. See open question Q75.
+Six heroes are confirmed at the **Tree of Origin (ToO)** progression stage (confirmed by user 2026-12-09): Lethia, Eos, Mareia, Geester, Elena, and Mockman. The other 9 are at the **Destiny Transition (DT)** stage. Of the ToO heroes, Lethia and Eos show LV 390/390 Lv. MAX and Mareia shows LV 360/360 Lv. MAX (all three Quick Ascended to their level cap); Geester, Elena, and Mockman show LV 100/100 (ToO, not yet Quick Ascended). DT heroes also display LV 100/100 (their DT level, not base level). See Q75 for Quick Ascend mechanics.
 
 | Hero | Class | Level / Tier / Rank | Power | HP | Attack | Armor | Speed | Gear / artifact | Main use |
 |---|---|---|---|---|---|---|---|---|---|
@@ -28,16 +28,15 @@ Note: three heroes (Lethia, Eos, Mareia) show LV 390/390 or 360/360 with "Lv. MA
 | [Natalia](../heroes/transcendence/natalia.md) (Doppelganger) | Ranger | LV 100/100, Tier 6, rank A, DP 13 | 3,420M | 19,858,735,390 | 139,018,927 | 4,101 | 2,387 | TODO | TODO |
 | [Sun Wukong](../heroes/transcendence/sun-wukong.md) (Great Sage) | Warrior | LV 100/100, Tier 6, rank B | 2,798M | 16,796,930,582 | 108,400,742 | 12,141 | 2,298 | TODO | TODO |
 
-## DT rank (Destiny Transition)
+## DT rank (Destiny Transition) and ToO progress
 
-DT rank is not directly visible on the individual hero info screen. From the roster overview screenshot (2026-12-09), inferred DT ranks:
+Confirmed by user 2026-12-09:
 
-- **D6 Nirvana (crown):** likely Alikita, Natalia, Holmes Young, Aspen, Melissa, Betty, Mockman, Sun Wukong (the 8 crown-badge heroes in row 1 of the overview)
-- **D5 (V badge):** likely Halora, Geester, Elena, Aranea (the 4 remaining LV 100/100 heroes)
-- **D4 (IV badge):** Lethia and Eos (shown at LV 390 in the overview)
-- **D1 (I badge):** Mareia (shown at LV 360 in the overview)
+**At ToO stage (not DT):** Lethia, Eos, Mareia, Geester, Elena, Mockman
 
-These are inferred from the overview badge icons, not directly read from individual hero screens. Confirm by opening each hero's Destiny Transition screen.
+**At DT stage:** Alikita, Natalia, Holmes Young, Aspen, Melissa, Betty, Halora, Sun Wukong, Aranea
+
+The overview badge icons (V, IV, I) seen on the 6 ToO heroes do **not** represent DT rank — their meaning is unknown (see Q76). DT rank for the 9 DT heroes is not yet confirmed from individual DT screens.
 
 ## Gaps vs. reference
 
@@ -46,10 +45,10 @@ Stat gaps against Hero Document reference stats are not meaningful — the playe
 Useful gaps:
 
 - **Lethia, Eos — Tier unknown:** The tier gem count was unclear in the screenshots. If below Tier 6, the third passive skill is locked. Send popup-free info-screen shots to confirm.
-- **Mareia — Tier unknown, rank C, power 2,094M:** The lowest-invested hero in the roster. DT rank appears to be D1 (meaning Phantom Dawn is the only Spiritual Pivot unlocked). Many skills and options are likely not yet available.
-- **Lethia, Eos — LV 390/390:** At their current level cap; meaning and requirements of the "Quick Ascend" mechanic are unknown (see Q75).
-- **12 heroes at LV 100/100:** "Level up" button is visible (not "Lv. MAX"), so these heroes can still be leveled further — presumably via Quick Ascend once the requirements are met.
-- **DT rank for LV 100 heroes:** Inferred from overview only. The 4 heroes tentatively at D5 (Halora, Geester, Elena, Aranea) are missing the Moon Abyss Transition Skill upgrade (which requires D6 Nirvana).
+- **Mareia — Tier unknown, rank C, power 2,094M:** The lowest-invested hero in the roster. At ToO stage (not DT). Many skills and options may still be locked.
+- **Lethia, Eos — LV 390/390:** Quick Ascended to level cap. Quick Ascend mechanics and requirements still unknown (see Q75).
+- **Geester, Elena, Mockman at LV 100/100:** ToO heroes not yet Quick Ascended. "Level up" button visible; can still be leveled further via Quick Ascend.
+- **DT rank for DT heroes:** Not yet confirmed from individual DT screens. Geester, Elena, and Mockman are ToO (no DT at all).
 - **Gear / artifact:** TODO for all heroes — not visible from info panel screenshots.
 
 ## Saved fodder / copies

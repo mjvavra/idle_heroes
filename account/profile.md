@@ -17,6 +17,7 @@ last_updated: 2026-12-09
 - **Tower of Oblivion floor:**
 - **Arena rank:**
 - **Highest Guild Boss damage:**
+- **Transition Temple level:** 13 (+7 Divine Power to all heroes)
 - **Other milestones:**
 
 ## Goals
