@@ -3,13 +3,17 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-08 (Azrael + Mockman session)_
+_Last updated: 2026-12-08 (Freya VI/ToO/DT session)_
 
 ## Now
 - Nothing in progress.
 
+## Done (this session)
+- Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
+
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 29/38 · ToO 29/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 30/38 · ToO 30/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
+- **8 heroes remaining for VI/ToO:** Holmes Young, Eos, Aspen, Vesa, Jahra, Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
 - Luna: verify Star Power Overdrive VI Suppressed Form values (Speed +30 or +36?). Recapture Star Power Overdrive ToO popup (not captured in this session). Answer Q47 (Moon Abyss Destiny Buff text).
 - Patricia: verify Starlit Beacon II exact values (DR% and CI% at 1 and 2 layers) from VI popup. Capture Noble Core of Origin stat %. Recapture ToO in-tree popups for base upgrade comparison table. Verify Core Liberation text is not truncated.
 - Yorhm Tum: verify Blocking Kick Seal of Light duration at VI (not visible in screenshots). Answer Q48 (Core Liberation Speed value). Verify Majesty of Divine Sparkles ToO text is not cut off.
@@ -22,7 +26,7 @@ _Last updated: 2026-12-08 (Azrael + Mockman session)_
 - Send roster screenshots for comparison against reference stats.
 - Betty: capture group 4 Attack VI stat node (not in this batch). Verify Bloodletting Ritual VI Bleed value (340%?) — could be hard to read in overview screen.
 - Natalia: capture group 4 stat nodes + Speed node; recapture Dance of Shadowland ToO base popup; verify Core Liberation exact text.
-- 9 heroes (Freya through Xia): send VI/ToO screenshots + remaining DT pivots (Glowed Glory → Moon Abyss) + TP threshold. Phantom Dawn is already filled in.
+- Freya: answer Q62 (Raging Growth CL unusual values) and Q63 (Star Seeding CL HP%) by recapturing those popups.
 - Answer open questions Q2–Q9, Q12, Q13, Q18, Q21–Q23, Q28, Q30 in `reference/open-questions.md`.
 
 ## Blocked
