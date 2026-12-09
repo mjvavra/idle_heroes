@@ -3,8 +3,8 @@ name: Count of Nightmare - Finn
 faction: Transcendence
 class: Assassin
 role: Damage over time / self-heal / Fear and Chained Dreamland (based on skill text)
-patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
-last_updated: 2026-12-06
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Sun Halo opts 2–3 and Moon Abyss captured 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -180,11 +180,11 @@ Governs how **Transition Power** is generated. Pick one option.
 | Option | Effect |
 |---|---|
 | 1 | Additionally increases self All Damage Dealt by 10% for 2 rounds. |
-| 2 | TODO — not captured. |
-| 3 | TODO — not captured. |
+| 2 | Additionally restores self HP equal to 25% of damage dealt. |
+| 3 | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot · Moon Abyss (D6 Nirvana)
-TODO — not captured in screenshots.
+Single-tier. Changes the Transition Skill to: At the end of each round, if self owns 12 or more layers of **Transition Power**, consumes 12 layers of them to deal (2000% of Attack) damage to all enemies, with a 80% chance to respectively inflict 1 layer of **Nightmare Entanglement** on each of them for 3 rounds. Meanwhile, deals extra damage equal to 20% of the target's HP lost to the 2 enemies with the lowest HP (caps at 1500% of self Attack).
 
 ## How they work (analysis, unverified in play)
 - **Finn trades HP for stacks.** Tier 4 spends Finn's HP down to below 66% to spread Nightmare Entanglement, which heals Finn back.
