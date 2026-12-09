@@ -3,8 +3,8 @@ name: Star Swordsman - Mockman
 faction: Transcendence
 class: Warrior
 role: State switching / Taunt / chase-and-attacks (based on skill text)
-patch: in-game skill text, captured 2026-11-29
-last_updated: 2026-11-29
+patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08
+last_updated: 2026-12-08
 sources: in-game screenshots (personal)
 ---
 
@@ -53,8 +53,73 @@ When a battle starts or when self is in the battle as a substitute, inflicts **O
 ### Passive: Resolute Swordsmanship (Tier 6 unlock)
 When taking active skills or basic attacks in the state of **Star Ascending**, there is a 35% chance to gain 1 layer of **Awakening Energy** and restores self HP equal to 3% of Max. HP; When releasing active skills or basic attacks in the state of **Star Descending**, self gains 1 layer of **Awakening Energy**.
 
+## Void Imprint skills
+
+### Stat nodes
+| Group | HP | Attack | Speed |
+|---|---|---|---|
+| 1 | +450,000 | +2,025 | — |
+| 2 | +600,000 | +2,700 | — |
+| 3 | +750,000 | +3,375 | — |
+| 4 | +1,200,000 | +5,900 [Q60] | +100 |
+| **Total** | **+3,000,000** | **+14,000 [Q60]** | **+100** |
+
+Note: Group 4 Attack reads +5,900, which is a new value not seen on other captured heroes (standard is +5,400). See Q60.
+
+### Enhanced skills
+
+| Skill | Base (10 Star) | Void Imprint enhanced |
+|---|---|---|
+| Mindless Edge | (260%) single enemy; Star Ascending: 8% Max HP × 2 (cap 1500%); Star Descending: (260%) × 2 Crit | (400%) single enemy; Star Ascending: 10% Max HP × 2 (cap 1500%); Star Descending: (320%) × 2 Crit |
+| Light Slashing | HP restore = 260% Attack; Block +35% 1r (Star Ascending); All Damage +50%; Precision +35% 1r (Star Descending) | HP restore = 320% Attack; Block +45% 1r (Star Ascending); All Damage +50%; Precision +45% 1r (Star Descending) |
+| Resolute Swordsmanship | 35% chance for Awakening Energy (Star Ascending); HP = 3% Max HP | 50% chance for Awakening Energy; HP = 3% Max HP |
+| Star Transcendence | (800%) × 2 to back-line; 25% Taunt-Confrontation; (640%) per chase (5×); Attack -25% 1r (Star Ascending); Armor -60% 1r (Star Descending); +1 AE per chase | (1000%) × 2 to back-line; 50% Taunt-Confrontation; (500%) per chase (5×) [Q61]; Attack -25% 2r (Star Ascending); Armor -60% 2r (Star Descending); consumes Awakening Energy not Awakening [Q59]; hero-kill effect [Q59] |
+
+## Tree of Origin skills
+
+### Core Liberation (VI skill → Core Liberation upgrade)
+| Skill | Void Imprint | Core Liberation |
+|---|---|---|
+| Mindless Edge | (400%) single; 10% Max HP × 2; (320%) × 2 Crit | (400%) single; 12% Max HP × 2; (320%) × 2 Crit |
+| Light Slashing | HP = 320% Attack; Block +45%; Precision +45% 1r | HP = 600% Attack; Block +60%; Precision +65% 1r |
+| Resolute Swordsmanship | 50% chance for Awakening Energy | 60% chance for Awakening Energy |
+| Star Transcendence | (see [Q59]) | not captured |
+
+### Sublimations
+*(pick one option per skill)*
+
+**Mindless Edge**
+1. **Pure:** Crit +10%
+2. **Deep:** Additionally reduces the targets' Attack for 3 rounds in the state of **Star Ascending**; reduces the targets' Armor for 3 rounds in the state of **Star Descending** [% not visible in screenshot, see Q58]
+3. **Noble:** When launching a successful chase and attack to enemies with **Omen of Rift**, 1 extra chase and attack is guaranteed
+
+**Light Slashing**
+1. **Pure:** All Damage Dealt +12%
+2. **Deep:** After releasing **Mindless Edge**, additionally increases self Crit Damage by 50% for 2 rounds
+3. **Noble:** Restores self HP by 18% of the damage dealt
+
+**Resolute Swordsmanship**
+1. **Pure:** HP +8%, Attack +6%
+2. **Deep:** **Star Ascending**: Additionally increases all front-line allies' Armor by 50% for 2 rounds. **Star Descending**: Additionally increases all back-line allies' Crit Damage by 50% for 2 rounds.
+3. **Noble:** When a battle starts or when self is in the battle as a substitute, additionally inflicts **Omen of Rift** on 1 random enemy without **Omen of Rift** for 6 rounds.
+
+**Star Transcendence**
+1. **Pure:** HP +8%, Attack +6%
+2. **Deep:** When switching into the state of **Star Ascending**, restores self HP equal to 600% of Attack for 2 rounds.
+3. **Noble:** When releasing active skills or basic attacks in the state of **Star Descending**, there is a 75% chance to gain 1 extra layer of **Awakening Energy**.
+
+### Core of Origin
+Stats: Attack +12%, HP +18%
+
+**Core Liberation:** Whenever switching between states, the following effects take place based on the current state after switching:
+- **Star Ascending:** Increases all allies' Damage Reduction by 15%, the effect of which declines by 5% every round. When an ally (except self) takes active skills or basic attacks, the ally launches a counterattack to the target, dealing damage equal to 450% of the attacker's Attack. If the target is inflicted with **Omen of Rift**, deals the same amount of damage 1 more time.
+- **Star Descending:** Increases all allies' Crit by 6% every round (accumulates up to 18%), the effect of which declines by 6% every round. When an ally (except self) releases active skills or basic attacks, the ally chases and attacks the target, dealing damage equal to 450% of the attacker's Attack. If the target is inflicted with **Omen of Rift**, deals the same amount of damage 1 more time.
+
 ## Destiny Transition skills
-Transition Power threshold: **TODO** (not yet captured).
+Transition Power threshold: **6**.
+
+### Transition Skill
+When taking damage from active skills or basic attacks in the state of **Star Ascending**, consumes 6 layers of **Transition Power** to deal (3000% of Attack) damage to front-line enemies and inflicts damage (caps at 1500% of Star Swordsman – Mockman's Attack) equal to 10% of targets' Max. HP. If self is in the state of **Star Descending** instead, consumes 6 layers of **Transition Power** to deal (1200% of Attack) damage to back-line enemies. Cannot release this skill without enough layers of **Transition Power**.
 
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 *(pick one)*
@@ -63,7 +128,38 @@ Transition Power threshold: **TODO** (not yet captured).
 2. When active skill hits a target, obtains 6 layers of **Transition Power**.
 3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
 
-Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+### Spiritual Pivot · Glowed Glory (D2 Surge)
+*(pick one)*
+
+1. Increases Transition Skill damage dealt by 15%.
+2. Deals extra damage (caps at 1500% of Star Swordsman – Mockman's Attack) equal to 8% of the targets' Max. HP.
+3. There is an extra 50% chance to **Stun** the targets for 2 rounds.
+
+### Spiritual Pivot · Acheron Barque (D3 Chaos)
+*(pick one)*
+
+1. Additionally reduces the targets' Attack by 15% for 2 rounds.
+2. Additionally reduces the targets' Armor by 20% for 2 rounds.
+3. Additionally reduces the targets' Crit by 35% for 2 rounds.
+
+### Spiritual Pivot · Comet Hop (D4 Core)
+*(pick one)*
+
+1. No matter in what state, deals extra (1200% of Attack) damage to front-line enemies and inflicts damage (caps at 1500% of Star Swordsman – Mockman's Attack) equal to 8% of their Max. HP.
+2. Additionally deals (2000% of Attack) damage to all enemies 1 time.
+3. No matter in what state, deals extra (1600% of Attack) damage to back-line enemies, with a 50% chance to inflict (1200% of Attack) damage for 1 time.
+
+### Spiritual Pivot · Sun Halo (D5 Polystar)
+*(pick one)*
+
+1. Additionally increases self All Damage Dealt by 15% for 2 rounds.
+2. Additionally restores self HP by 25% of the damage dealt.
+3. Additionally increases self Speed by 100 for 2 rounds.
+
+### Spiritual Pivot · Moon Abyss (D6 Nirvana)
+*Dual-tier — replaces the Transition Skill.*
+
+When taking damage from active skills or basic attacks in the state of **Star Ascending**, consumes 6 layers of **Transition Power**, deals (2000% of Attack) damage to front-line enemies and increases self Attack by 10% till the battle ends; when in the state of **Star Descending** instead, consumes 6 layers of **Transition Power** to deal (1200% of Attack) damage to back-line enemies. Meanwhile, if self has 12 or more layers of **Transition Power**, consumes 12 layers of them to inflict extra damage (caps at 1500% of Star Swordsman – Mockman's Attack) equal to 50% of their Max. HP and increases self Attack by 10% till the battle ends; when in the state of **Star Descending**, deals (1200% of Attack) damage to back-line enemies, with a 50% chance to inflict (1200% of Attack) damage for 1 time.
 
 ---
 

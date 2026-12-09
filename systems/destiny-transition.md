@@ -149,10 +149,11 @@ The **Transition Power threshold** to trigger the Transition Skill is hero-speci
 | Vulcan | 3 |
 | Aranea | 3 |
 | Azrael | 5 |
+| Mockman | 6 |
 
 Hero-specific skills go on each hero's page. D1–D5 Spiritual Pivot options for each rank are not yet fully captured for all heroes.
 
-Note: **Azrael** has single-tier Moon Abyss (death-based additional trigger, not dual-tier). **Vespera**, **Patricia**, **Natalia**, **Geester**, **Aylamak**, **Elena**, **Vulcan**, and **Aranea** all have dual-tier Moon Abyss — Vespera at ≥6 TP / ≥12 TP, Patricia at ≥4 TP / ≥12 TP, Natalia at ≥3 TP (free) / ≥12 TP (consumes 12), Geester at ≥3 TP (free) / ≥12 TP (consumes 12), Aylamak at ≥3 TP (free) / ≥15 TP (consumes 15), Elena at ≥8 TP (free) / ≥18 TP (consumes 18; new highest tier-2 threshold), Vulcan at ≥3 TP (free) / ≥18 TP (consumes 18; ties Elena for highest tier-2), Aranea at ≥3 TP (free) / ≥15 TP (consumes 15; ties Aylamak). All other captured heroes have single-tier Moon Abyss only.
+Note: **Azrael** has single-tier Moon Abyss (death-based additional trigger, not dual-tier). **Vespera**, **Patricia**, **Natalia**, **Geester**, **Aylamak**, **Elena**, **Vulcan**, **Aranea**, and **Mockman** all have dual-tier Moon Abyss — Vespera at ≥6 TP (consumes 6) / ≥12 TP (consumes 12), Patricia at ≥4 TP / ≥12 TP, Natalia at ≥3 TP (free) / ≥12 TP (consumes 12), Geester at ≥3 TP (free) / ≥12 TP (consumes 12), Aylamak at ≥3 TP (free) / ≥15 TP (consumes 15), Elena at ≥8 TP (free) / ≥18 TP (consumes 18; new highest tier-2 threshold), Vulcan at ≥3 TP (free) / ≥18 TP (consumes 18; ties Elena for highest tier-2), Aranea at ≥3 TP (free) / ≥15 TP (consumes 15; ties Aylamak), Mockman at ≥6 TP (consumes 6) / ≥12 TP (consumes 12; ties Vespera's pattern). All other captured heroes have single-tier Moon Abyss only.
 
 The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss) are universal across heroes — confirmed identical across Lethia, Erskor, Umbrion, Mareia, Oscar, Madeleine, Basilisk, Ignacia, and Vespera. The options within each pivot are hero-specific.
 
@@ -186,6 +187,7 @@ The 6 Spiritual Pivot names (Phantom Dawn, Glowed Glory, Acheron Barque, Comet H
 | [Vulcan](../heroes/transcendence/vulcan.md) | D6 Nirvana | Destiny Transition skills section |
 | [Aranea](../heroes/transcendence/aranea.md) | D6 Nirvana | Destiny Transition skills section |
 | [Azrael](../heroes/transcendence/azrael.md) | D6 Nirvana | Destiny Transition skills section |
+| [Mockman](../heroes/transcendence/mockman.md) | D6 Nirvana | Destiny Transition skills section |
 
 ## Relationship with Star Souls
 Reaching D6 Nirvana appears to unlock the Star Souls system (see [hero progression overview](hero-progression.md)), but this is unverified.

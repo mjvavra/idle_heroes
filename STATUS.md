@@ -3,13 +3,13 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-08 (Azrael session)_
+_Last updated: 2026-12-08 (Azrael + Mockman session)_
 
 ## Now
 - Nothing in progress.
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 28/38 · ToO 28/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 29/38 · ToO 29/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
 - Luna: verify Star Power Overdrive VI Suppressed Form values (Speed +30 or +36?). Recapture Star Power Overdrive ToO popup (not captured in this session). Answer Q47 (Moon Abyss Destiny Buff text).
 - Patricia: verify Starlit Beacon II exact values (DR% and CI% at 1 and 2 layers) from VI popup. Capture Noble Core of Origin stat %. Recapture ToO in-tree popups for base upgrade comparison table. Verify Core Liberation text is not truncated.
 - Yorhm Tum: verify Blocking Kick Seal of Light duration at VI (not visible in screenshots). Answer Q48 (Core Liberation Speed value). Verify Majesty of Divine Sparkles ToO text is not cut off.
@@ -22,7 +22,7 @@ _Last updated: 2026-12-08 (Azrael session)_
 - Send roster screenshots for comparison against reference stats.
 - Betty: capture group 4 Attack VI stat node (not in this batch). Verify Bloodletting Ritual VI Bleed value (340%?) — could be hard to read in overview screen.
 - Natalia: capture group 4 stat nodes + Speed node; recapture Dance of Shadowland ToO base popup; verify Core Liberation exact text.
-- 10 heroes (Mockman through Xia): send VI/ToO screenshots + remaining DT pivots (Glowed Glory → Moon Abyss) + TP threshold. Phantom Dawn is already filled in.
+- 9 heroes (Freya through Xia): send VI/ToO screenshots + remaining DT pivots (Glowed Glory → Moon Abyss) + TP threshold. Phantom Dawn is already filled in.
 - Answer open questions Q2–Q9, Q12, Q13, Q18, Q21–Q23, Q28, Q30 in `reference/open-questions.md`.
 
 ## Blocked
@@ -69,4 +69,5 @@ _Last updated: 2026-12-08 (Azrael session)_
 - 2026-12-08: Vulcan VI / ToO / DT D6 Nirvana sections added. TP threshold = 3. Discovery: **Secondary Charged Energy** mechanic in Core Liberation — ally-side echoes of Vulcan's three CE types (SCR/SME/SFP) granted to allies for extra attacks and counterattacks. Moon Abyss is dual-tier (7th hero) — ≥3 TP free / ≥18 TP consumes 18 (ties Elena for highest tier-2 threshold). Node HP/Attack match standard large-HP group. Scroll gap in Core Liberation (SME grant details TODO). Tracker: VI 26/38 · ToO 26/38.
 - 2026-12-08: Aranea VI / ToO / DT D6 Nirvana sections added. TP threshold = 3. Discovery: **Black Kindling - Ash (BKA)** mechanic in Core Liberation — 1-round BK variant that spreads on expiry or carrier death, cannot overwrite existing BK. TS trigger: ally active skill hit. Moon Abyss is dual-tier (8th hero) — ≥3 TP free / ≥15 TP consumes 15 (ties Aylamak). Node HP/Attack match Alikita/Elena group. Open Q54: Bloodtide Wrath Burn damage at Core Liberation (small text, ~1000%). Tracker: VI 27/38 · ToO 27/38.
 - 2026-12-08: Azrael VI / ToO / DT D6 Nirvana sections added. TP threshold = 5 (ties Lethia). Moon Abyss is single-tier (death-based bonus trigger: for every 5 TP on death, 2000% × 4 + 100% heal reduction). Node HP matches Alikita/Elena/Aranea/Geester group; Attack matches Geester (+39,000). Speed node in group 3 (same as Alikita). Core Liberation introduces **Distant Blessing** (Holy +12%, CI +18%, Speed +TODO 2r stackable 6×, once per ally death). Open Q55 (VI Advent of Doom main self-damage may be misread as 1000% vs base 1500%), Q56 (CL ally-death damage % cut off), Q57 (Distant Blessing Speed value cut off). Tracker: VI 28/38 · ToO 28/38.
+- 2026-12-08: Mockman VI / ToO / DT D6 Nirvana sections added. TP threshold = 6 (matches Mareia/Vespera/Sylvie/Williams). Moon Abyss is dual-tier (9th hero) — ≥6 TP (consumes 6): Star Ascending 2000% front-line + Attack +10% tbte; Star Descending 1200% back-line; ≥12 TP (consumes 12): adds 50% Max HP dmg (cap 1500%) + Attack +10% tbte; Star Descending adds 50% chance 1200%. Matches Vespera's ≥6/≥12 pattern exactly. Node HP matches standard large-HP group; group 4 Attack reads +5,900 (unusual — Q60). Core Liberation: state-switch triggers DR-15% + ally counterattack (Star Ascending) or Crit+6%/r + ally chase (Star Descending), both 450% for Omen of Rift targets. Open Q58 (Mindless Edge Deep % missing), Q59 (Star Transcendence VI consumption change + kill-countdown text cut off), Q60 (group 4 Attack +5,900 verify), Q61 (Star Transcendence VI chase damage reads 500% vs base 640% — possible nerf). Tracker: VI 29/38 · ToO 29/38.
 - 2026-12-07: Natalia VI / ToO / DT D6 Nirvana sections added. TP threshold = 3 (new lowest — previous was Patricia at 4). Discovery: Transition Skill fires passively at end of each round (unique mechanism among captured heroes). Discovery: Moon Abyss is dual-tier (3rd hero after Vespera and Patricia) — ≥3 TP trigger is FREE (no consumption); ≥12 TP consumes 12 for stronger 3-debuff effect. VI nodes match Williams exactly (groups 1–3). Dance of Shadowland ToO base popup not captured; group 4 stat nodes not captured. TODOs: group 4 nodes, Dance of Shadowland ToO base, verify Core Liberation exact text. Tracker: VI 22/38 · ToO 22/38 · DT 38/38.

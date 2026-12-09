@@ -1,7 +1,7 @@
 ---
 name: Void Imprints
 type: system
-patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig/Williams/Melissa stat nodes 2026-12-06; Gaggie/Betty/Natalia/Geester/Aylamak stat nodes 2026-12-07; Elena/Vulcan/Aranea stat nodes 2026-12-08; Azrael stat nodes 2026-12-08
+patch: in-game text, captured 2026-11-29; costs from web research 2026-11-30; Lethia stat nodes 2026-11-30; Mareia and Umbrion stat nodes 2026-11-30; Oscar and Madeleine stat nodes 2026-12-04; Basilisk stat nodes 2026-12-04; Sylvie/Finn/Sun Wukong/Norton Haig/Williams/Melissa stat nodes 2026-12-06; Gaggie/Betty/Natalia/Geester/Aylamak stat nodes 2026-12-07; Elena/Vulcan/Aranea stat nodes 2026-12-08; Azrael/Mockman stat nodes 2026-12-08
 last_updated: 2026-12-08
 sources: in-game screenshots (personal), player's description, hekym.github.io/ih-tool (web, unverified)
 ---
@@ -301,7 +301,20 @@ Group 3 Speed node: +100 (confirmed).
 
 Note: Azrael's HP nodes match Alikita/Elena/Aranea/Geester (+247,275/+329,700/+412,125/+659,400). Attack nodes match Geester exactly (+5,850/+7,800/+9,750/+15,600 = +39,000), the highest Attack total across all captured heroes. Speed node is in group 3 (not group 4 as in most heroes) — only the second hero observed with Speed in group 3 (the first being Alikita).
 
-Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, Melissa, and **Vulcan** all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Aylamak's captured nodes match this group (group 4 Attack pending). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). **Alikita, Elena, and Aranea** share the smaller HP scale (+247,275/+329,700/+412,125/+659,400) with Alikita Attack (+4,050/+5,400/+6,750/+10,800 = +27,000 total). **Geester and Azrael** share both Alikita's HP scale and a higher Attack scale (+5,850/+7,800/+9,750/+15,600 = +39,000 total). Lethia differs. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). The pattern across heroes is currently unknown.
+### Mockman (captured 2026-12-08)
+Group 4 Speed node: +100 (confirmed). Group 4 Attack reads +5,900 — a new value not matching any other captured hero (see Q60).
+
+| Group | Lifeforce (30/30) HP | Strength (30/30) Attack | Node 3 (10/10) | Skill node |
+|---|---|---|---|---|
+| 1 | +450,000 | +2,025 | choosable | Mindless Edge (Tier 2 skill) |
+| 2 | +600,000 | +2,700 | choosable | Light Slashing (Tier 4 skill) |
+| 3 | +750,000 | +3,375 | choosable | Resolute Swordsmanship (Tier 6 skill) |
+| 4 | +1,200,000 | +5,900 [Q60] | Imprint of Speed: Speed +100 | Star Transcendence (active skill) |
+| **Total** | **+3,000,000** | **+14,000 [Q60]** | | |
+
+Note: Mockman's HP nodes match the standard large-HP group (+450K/+600K/+750K/+1,200K). Group 4 Attack (+5,900) is between the standard +5,400 and Gaggie's +6,400 — a previously unseen value. Needs verification (Q60).
+
+Note: Mareia, Umbrion, Erskor, Oscar, Madeleine, Basilisk, Ignacia, Vespera, Sylvie, Finn, Sun Wukong, Norton Haig, Melissa, and **Vulcan** all have identical blue HP/Attack node values (+450K/+600K/+750K/+1200K HP; +2025/+2700/+3375/+5400 Attack). Aylamak's captured nodes match this group (group 4 Attack pending). Williams and Natalia share the same smaller values (+315K/+420K/+525K/+840K HP; +2250/+3000/+3750/+6000 Attack). **Alikita, Elena, and Aranea** share the smaller HP scale (+247,275/+329,700/+412,125/+659,400) with Alikita Attack (+4,050/+5,400/+6,750/+10,800 = +27,000 total). **Geester and Azrael** share both Alikita's HP scale and a higher Attack scale (+5,850/+7,800/+9,750/+15,600 = +39,000 total). **Mockman** has the standard large-HP scale but group 4 Attack +5,900 (new, unconfirmed). Lethia differs. Gaggie's Attack group 4 differs (+6,400 not +5,400). Betty's HP nodes are much smaller (+202.5K/+270K/+337.5K/+540K, ×67,500 base). The pattern across heroes is currently unknown.
 
 ## Choosable imprints (Switch Imprint)
 Listed in the order the menu shows them. The values are the ones shown in the Switch Imprint menu.
@@ -351,6 +364,7 @@ The enhanced text goes on each hero's page, apart from the base skills.
 | [Vulcan](../heroes/transcendence/vulcan.md) | All 4 |
 | [Aranea](../heroes/transcendence/aranea.md) | All 4 |
 | [Azrael](../heroes/transcendence/azrael.md) | All 4 |
+| [Mockman](../heroes/transcendence/mockman.md) | All 4 |
 
 ## Costs
 Data from hekym.github.io/ih-tool (web research, 2026-11-30) — **unverified against in-game text**.
