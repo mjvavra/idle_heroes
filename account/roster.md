@@ -43,9 +43,9 @@ The winged-star badge on each ToO hero shows their **ToO level (I–V)**, which 
 | Lethia | IV | 3 | Inferred from overview |
 | Eos | IV | 3 | Inferred from overview |
 | Mareia | I | 0 | Confirmed (screenshot) |
-| Geester | ? | ? | See Q77 |
-| Elena | ? | ? | See Q77 |
-| Mockman | ? | ? | See Q77 |
+| Geester | V | 4 (all) | Confirmed by user |
+| Elena | V | 4 (all) | Confirmed by user |
+| Mockman | V | 4 (all) | Confirmed by user |
 
 DT rank for the 9 DT heroes is not yet confirmed from individual DT screens.
 
