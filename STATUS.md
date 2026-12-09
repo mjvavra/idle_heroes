@@ -3,12 +3,13 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-09 (Aspen + Vesa VI/ToO/DT session)_
+_Last updated: 2026-12-09 (Jahra VI/ToO/DT session)_
 
 ## Now
 - Nothing in progress.
 
 ## Done (this session)
+- Jahra: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured; all sublimations; Core of Origin (Core Liberation: ally active → 25%/30% chance to restore 30/60 Energy + 15% Petrify–Rock Lock random enemy; ally basic → 300% HP restore + 15% Freeze–Cold Chill random enemy); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (TP=12 → 1500% all enemies + CI -20% 1r + 30% PRK ≥50% HP / 30% FCC ≤50% HP for 3r). No new open questions. VI 35/38 · ToO 35/38 · DT 35 full.
 - Vesa: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured; all sublimations; Core of Origin (Core Liberation fires once per ally per life, resets on revive; 5× trigger → Silence-Gag Order all enemies); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (TP=12 → remove 1 debuff from all allies + 800% HP + Shield 100% healing + all allies Attack +30%/Armor +50% 3r). New Q69 (Healing Oracle CL hit count: VI has "2 times" but CL popup omits it). VI 34/38 · ToO 34/38 · DT 34 full.
 - Aspen: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured except Soul Shiver DKM values (CL popup cut off at Demon King's Might); all sublimations; Core of Origin (new term: **Devil Armor**); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (1500% ×2 to all enemies, 100% Fear-AG, Attack -50% 3r). TP threshold = 12. New Q68 (Core Liberation trigger condition text gap). VI 33/38 · ToO 33/38 · DT 33 full.
 - Eos: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; 3 of 4 ToO CL popups captured (Eternal Sun CL popup missing — TODO); all sublimations; Core of Origin; all 6 pivots including Moon Abyss. Single-tier Moon Abyss (≥2 TP per trigger, up to 3×). New terms: Outburst of Magic (Q66), Attribute Random Action (Q65). New Q67 (VI Eternal Sun condition reads ES III vs expected ES II). VI 32/38 · ToO 32/38 · DT 32 full.
@@ -16,8 +17,8 @@ _Last updated: 2026-12-09 (Aspen + Vesa VI/ToO/DT session)_
 - Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
 
 ## Next
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 32/38 · ToO 32/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
-- **4 heroes remaining for VI/ToO:** Jahra, Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
+- **3 heroes remaining for VI/ToO:** Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
 - **Aspen ToO gap:** Soul Shiver CL Demon King's Might values not captured (CL popup cut off); recapture the Soul Shiver in-tree popup to get DKM extra % and steal % at CL. Also resolve Q68 (Core Liberation trigger condition).
 - **Eos Eternal Sun ToO CL popup not captured** — send a screenshot of the in-tree Eternal Sun popup to fill the CL column.
 - Luna: verify Star Power Overdrive VI Suppressed Form values (Speed +30 or +36?). Recapture Star Power Overdrive ToO popup (not captured in this session). Answer Q47 (Moon Abyss Destiny Buff text).
