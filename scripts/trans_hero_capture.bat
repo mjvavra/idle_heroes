@@ -40,7 +40,7 @@ set BACK=60 55
 
 REM ---- Hero main page - left-side navigation tabs
 REM  Four circular icons stacked at x~120.
-REM  Assumed top-to-bottom order: Info | VI | ToO | DT  [VERIFY] ----
+REM  Top-to-bottom order: Info | VI | ToO | DT ----
 set NAV_VI=90 220
 set NAV_TOO=90 350
 set NAV_DT=120 475
@@ -54,13 +54,13 @@ set SKILL_4=1580 925
 
 REM ---- VI ring - skill node positions (outer ring, clockwise from top-right)
 REM  Ring centre ~ (490, 530), outer radius ~ 380 px.
-REM  These target the SKILL popup nodes only, not the HP/Attack stat nodes.  [VERIFY] ----
+REM  These target the SKILL popup nodes only, not the HP/Attack stat nodes. ----
 set VI_SKILL_1=860 610
 set VI_SKILL_2=330 830
 set VI_SKILL_3=470 380
 set VI_SKILL_4=540 700
 
-REM ---- DT overview - pivot tile centres (left-side chain, top to bottom)  [VERIFY] ----
+REM ---- DT overview - pivot tile centres (left-side chain, top to bottom) ----
 set DT_PHANTOM_DAWN=255 405
 set DT_GLOWED_GLORY=1170 550
 set DT_ACHERON_BARQUE=620 620
@@ -68,16 +68,12 @@ set DT_COMET_HOP=1280 680
 set DT_SUN_HALO=750 760
 set DT_MOON_ABYSS=1170 820
 
-REM ---- DT pivot popup - 3 option diamond icons in a horizontal row  [VERIFY] ----
+REM ---- DT pivot popup - 3 option diamond icons in a horizontal row ----
 set DT_OPT1=770 390
 set DT_OPT2=960 390
 set DT_OPT3=1150 390
 
-REM ---- ToO tree - 4 skill node positions + Core  [VERIFY] ----
-REM  Estimated from two overview screenshots (2026-12-09), 1810x831 Snipping Tool
-REM  scaled to ADB 1920x1080.  Test each with:
-REM    %ADB% -s %DEV% shell input tap X Y
-REM  then screencap to verify the highlighted node.
+REM ---- ToO tree - 4 skill node positions + Core ----
 set TOO_SKILL_1=690 610
 set TOO_SKILL_2=850 485
 set TOO_SKILL_3=1080 480

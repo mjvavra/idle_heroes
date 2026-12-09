@@ -38,7 +38,7 @@ REM =====================================================================
 REM ---- On-screen back arrow (top-left of all sub-pages) ----
 set BACK=60 55
 
-REM ---- Hero main page - left-side navigation tab for Void Imprints  [VERIFY] ----
+REM ---- Hero main page - left-side navigation tab for Void Imprints ----
 set NAV_VI=90 220
 
 REM ---- Info page - 4 skill icons at the bottom of the Info panel ----
@@ -50,7 +50,7 @@ set SKILL_4=1580 925
 
 REM ---- VI ring - skill node positions (outer ring, clockwise from top-right)
 REM  Ring centre ~ (490, 530), outer radius ~ 380 px.
-REM  These target the SKILL popup nodes only, not the HP/Attack stat nodes.  [VERIFY] ----
+REM  These target the SKILL popup nodes only, not the HP/Attack stat nodes. ----
 set VI_SKILL_1=860 610
 set VI_SKILL_2=330 830
 set VI_SKILL_3=470 380
