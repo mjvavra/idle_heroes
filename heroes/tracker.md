@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-09
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra VI/ToO/DT captured 2026-12-09
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel VI/ToO/DT captured 2026-12-09
 ---
 
 # Hero documentation tracker
@@ -60,11 +60,11 @@ Each hero can be documented at up to four levels:
 | 5 | 1 | [Aspen](transcendence/aspen.md) | Done | Done | Partial (Soul Shiver CL DKM values not captured; Core Liberation trigger text gap Q68) | D6 Nirvana |
 | 5 | 2 | [Vesa](transcendence/vesa.md) | Done | Done | Partial (Healing Oracle CL hit count unclear Q69) | D6 Nirvana |
 | 5 | 3 | [Jahra](transcendence/jahra.md) | Done | Done | Done | D6 Nirvana |
-| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | Done | Partial (Core Liberation text cut off Q70) | D6 Nirvana |
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | Partial (Phantom Dawn only) |
 
-**Summary (2026-12-09):** Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38 (35 full · 3 Phantom Dawn only)
+**Summary (2026-12-09):** Base 38/38 · VI 36/38 · ToO 36/38 · DT 38/38 (36 full · 2 Phantom Dawn only)
 
 ## Other factions
 
