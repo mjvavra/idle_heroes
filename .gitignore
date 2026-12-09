@@ -4,5 +4,8 @@ screenshots/inbox/*
 # Built wiki site
 _site_src/
 site/
+
+# Local pip install used for build checks
+.pip_tmp/
 screenshots/archive/*
 !screenshots/archive/.gitkeep
