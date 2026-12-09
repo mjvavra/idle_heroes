@@ -56,15 +56,15 @@ Each hero can be documented at up to four levels:
 | 4 | 5 | [Mockman](transcendence/mockman.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 6 | [Freya](transcendence/freya.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | Done | Done | D6 Nirvana |
-| 4 | 8 | [Eos](transcendence/eos.md) | Done | Done | Partial (Eternal Sun CL popup not captured) | D6 Nirvana |
-| 5 | 1 | [Aspen](transcendence/aspen.md) | Done | Done | Partial (Soul Shiver CL DKM values not captured) | D6 Nirvana |
-| 5 | 2 | [Vesa](transcendence/vesa.md) | Done | Done | Partial (Healing Oracle CL hit count unclear Q69) | D6 Nirvana |
+| 4 | 8 | [Eos](transcendence/eos.md) | Done | Done | Done | D6 Nirvana |
+| 5 | 1 | [Aspen](transcendence/aspen.md) | Done | Done | Done | D6 Nirvana |
+| 5 | 2 | [Vesa](transcendence/vesa.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 3 | [Jahra](transcendence/jahra.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | Done | Done | D6 Nirvana |
 
-**Summary (2026-12-09):** Base 38/38 · VI 38/38 · ToO 38/38 · DT 38/38 (38 full · 0 Phantom Dawn only)
+**Summary (2026-12-09):** Base 38/38 · VI 38/38 · ToO 38/38 · DT 37/38 D6 Nirvana (1 Partial: Finn — Sun Halo opts 2–3 and Moon Abyss not captured)
 
 ## Other factions
 

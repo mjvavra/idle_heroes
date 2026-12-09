@@ -72,7 +72,7 @@ Captured 2026-12-09.
 | Melody of Nature — Attack boost | +15% 6r | +20% 6r |
 | Melody of Nature — Silence-Gag Order chance | 50% | 60% |
 
-Note on Healing Oracle: at VI the basic-attack heal becomes 2 hits of 600% (up from 1 hit of 480% at base). See Q69 for the CL hit count.
+Note on Healing Oracle: at VI the basic-attack heal becomes 2 hits of 600% (up from 1 hit of 480% at base). At CL it reverts to 1 hit of 720% (confirmed from screenshot 152410).
 
 ## Tree of Origin skills
 Captured 2026-12-09. CL column = ToO base values (the in-tree popup before sublimation; see Q32).
@@ -97,7 +97,7 @@ Sublimation options (pick one):
 |---|---|---|---|
 | Main | 1280% | 1600% | 1800% |
 | AllDmg reduction | -24% | -30% | -35% |
-| Heal 3 lowest HP | 480% × 1 | 600% × 2 | 720% (× ? — see Q69) |
+| Heal 3 lowest HP | 480% × 1 | 600% × 2 | 720% × 1 |
 | Shield | 80% of healing | 100% of healing | 100% (unchanged) |
 
 Sublimation options (pick one):

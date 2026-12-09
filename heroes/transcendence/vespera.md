@@ -145,7 +145,7 @@ Sublimation effects are matched to skills by content; the screenshots do not cle
 ### Core of Origin
 Noble Core of Origin (Stygian Twilight - Vespera): +12.0% Attack, +18.0% HP. Exclusive for: Stygian Twilight - Vespera.
 
-Core Liberation (Lv: 3): At the beginning of each round, there is a 55% chance to inflict **Veil of Mist** and **Taunt** on 1 random enemy without **Veil of Mist**, lasting for 1 round; TODO: text between this and next clause was not captured. When an enemy's **Lethal Incense** is removed, self restores (200% of Attack) HP for all allies and increases their Energy by 8. When an ally with **Stygian Mark** releases basic attacks or active skills, self reduces the Effect of Being Healed for targets with **Lethal Incense** by 6% for 2 rounds and there is a 25% chance to reduce their Energy by 10.
+Core Liberation (Lv: 3): At the beginning of each round, there is a 55% chance to inflict **Veil of Mist** and **Taunt** on 1 random enemy without **Veil of Mist**, lasting for 1 round; each time this takes effect, there is a 25% chance to reduce their Energy by 10. When an enemy's **Lethal Incense** is removed, self restores (200% of Attack) HP for all allies and increases their Energy by 8. When an ally with **Stygian Mark** releases basic attacks or active skills, self reduces the Effect of Being Healed for targets with **Lethal Incense** by 6% for 2 rounds and there is a 25% chance to reduce their Energy by 10.
 
 Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 

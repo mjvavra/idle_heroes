@@ -3,8 +3,8 @@ name: The Sun Devourer - Eos
 faction: Transcendence
 class: Mage
 role: AoE Burn / Dazzle / Energy punishment on death (based on skill text)
-patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08
-last_updated: 2026-12-08
+patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08; Core Liberation captured 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -147,7 +147,7 @@ Sublimation options (pick one):
 
 Stats: **+12.0% Attack**, **+18.0% HP**
 
-Core Liberation (Lv: 3): When **Everlasting Sun** is triggered, additionally increases all allies' All Damage Reduction by 5% for 1 round and a random **Attribute Random Action** effect. (See Q65) When **Engulfing Sun** is triggered, additionally increases all allies' All Damage Dealt by 5% for 1 round, with a 20% chance to obtain 30 Energy. Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
+Core Liberation (Lv: 3): When **Everlasting Sun** is triggered, additionally increases all allies' All-damage Reduction by 5% for 1 round and clears 1 random Attribute Reduction effect. When **Engulfing Sun** is triggered, additionally increases all allies' All Damage Dealt by 5% for 1 round, with a 20% chance to obtain 30 Energy. Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
 Transition Power threshold: **2** (Transition Skill fires for every 2 TP consumed, up to 3 times per round).

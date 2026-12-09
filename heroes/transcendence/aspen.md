@@ -87,8 +87,8 @@ Captured 2026-12-09. CL column = ToO base values (the in-tree popup before subli
 | HP restore (HP <40% trigger) | 100% dmg | 120% dmg | 120% dmg (unchanged) |
 | Kill bonus (×2 to all) | 800% | 1000% | 1200% |
 | Same-position follow-up | 800% | 1000% | 1200% |
-| Demon King's Might extra | 100% | 120% | TODO (CL popup cut off) |
-| Demon King's Might Attack steal | 25% | 30% | TODO (CL popup cut off) |
+| Demon King's Might extra | 100% | 120% | 120% (unchanged) |
+| Demon King's Might Attack steal | 25% | 30% | 25% (possible misread — screenshot 152258 showed 25% but VI is 30%; may be a screenshot artifact) |
 
 Sublimation options (pick one):
 - **Pure:** Increases its Crit by 10%.
