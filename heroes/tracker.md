@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-08
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya VI/ToO/DT captured 2026-12-08
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young VI/ToO/DT captured 2026-12-08
 ---
 
 # Hero documentation tracker
@@ -55,7 +55,7 @@ Each hero can be documented at up to four levels:
 | 4 | 4 | [Azrael](transcendence/azrael.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 5 | [Mockman](transcendence/mockman.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 6 | [Freya](transcendence/freya.md) | Done | Done | Done | D6 Nirvana |
-| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | — | — | Partial (Phantom Dawn only) |
+| 4 | 7 | [Holmes Young](transcendence/holmes-young.md) | Done | Done | Done | D6 Nirvana |
 | 4 | 8 | [Eos](transcendence/eos.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 5 | 1 | [Aspen](transcendence/aspen.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 5 | 2 | [Vesa](transcendence/vesa.md) | Done | — | — | Partial (Phantom Dawn only) |
@@ -64,7 +64,7 @@ Each hero can be documented at up to four levels:
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | — | — | Partial (Phantom Dawn only) |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | — | — | Partial (Phantom Dawn only) |
 
-**Summary (2026-12-08):** Base 38/38 · VI 30/38 · ToO 30/38 · DT 38/38 (30 full · 8 Phantom Dawn only)
+**Summary (2026-12-08):** Base 38/38 · VI 31/38 · ToO 31/38 · DT 38/38 (31 full · 7 Phantom Dawn only)
 
 ## Other factions
 

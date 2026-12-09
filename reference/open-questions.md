@@ -53,6 +53,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q61 | 2026-12-08 | Hero | **Mockman Star Transcendence VI chase damage reads (500% of Attack)**, lower than the base (640%). This may be a VI nerf (like Betty's Bloodletting Ritual) or a misread. Verify by recapturing the Star Transcendence VI popup scroll showing Star Descending chase text. | Mockman Star Transcendence VI popup, 2026-12-08 |
 | Q62 | 2026-12-08 | Hero | **Freya Raging Growth CL shows unusual values**: main damage decreases vs VI (1900% → 1600%) while Poison increases (1000% → 1200%). Also the phrasing changes from "grants self 1 layer of Evolutionary Factor" (VI) to "inflicts 1 layer of Evolutionary Factor" (CL) — clarify whether the EF target changed. Verify by recapturing the Raging Growth CL card in the ToO interface. | Freya Raging Growth CL screenshot 183154–183156, 2026-12-08 |
 | Q63 | 2026-12-08 | Hero | **Freya Star Seeding CL HP restore**: screenshot 183205 OCR showed both "20%" and "24%". Is the CL value 20% (unchanged from VI) or 24% (CL improvement)? | Freya Star Seeding CL popup 183205, 2026-12-08 |
+| Q64 | 2026-12-08 | Hero | **Holmes Young Touch of Memory CL potion chance reads 10%** — but base is 25% and VI is 35%, so 10% would be a regression. Likely a misread of 40%. Verify by recapturing the Touch of Memory in-tree popup. | Touch of Memory sublimation card screenshot 190601, 2026-12-08 |
 
 ## Answered
 
