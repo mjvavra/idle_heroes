@@ -40,8 +40,8 @@ The winged-star badge on each ToO hero shows their **ToO level (I–V)**, which 
 
 | Hero | ToO level | Sublimations unlockable | Confirmed? |
 |---|---|---|---|
-| Lethia | IV | 3 | Inferred from overview |
-| Eos | IV | 3 | Inferred from overview |
+| Lethia | IV | 3 | Confirmed by user |
+| Eos | IV | 3 | Confirmed by user |
 | Mareia | I | 0 | Confirmed (screenshot) |
 | Geester | V | 4 (all) | Confirmed by user |
 | Elena | V | 4 (all) | Confirmed by user |
