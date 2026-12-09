@@ -3,8 +3,8 @@ name: Fairy Queen - Vesa
 faction: Transcendence
 class: Priest
 role: Team healing / shields / crit protection (based on skill text)
-patch: in-game skill text, captured 2026-11-29
-last_updated: 2026-11-29
+patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -44,8 +44,105 @@ During the battle, when [Fairy Queen - Vesa]'s HP is lower than 50% for the firs
 
 - **Silence - Gag Order:** Control effect of Silence. Heroes with Gag Order are unable to release their active skill and Crit.
 
+## Void Imprint skills
+Captured 2026-12-09.
+
+| Group | Lifeforce HP | Strength Attack | Node 3 | Skill node |
+|---|---|---|---|---|
+| 1 | +247,275 | +4,050 | — | Healing Oracle |
+| 2 | +329,700 | +5,400 | — | Holy Incarnation |
+| 3 | +412,125 | +6,750 | — | Melody of Nature |
+| 4 | +659,400 | +10,800 | Imprint of Speed: Speed +100 | Life in Bloom |
+| **Total** | **HP +1,648,500** | **Attack +27,000** | | |
+
+### VI Enhanced skills
+
+| Skill | Base | VI |
+|---|---|---|
+| Life in Bloom — main | 1280% | 1600% |
+| Life in Bloom — heal all allies | 480% × 2 | 600% × 2 |
+| Life in Bloom — Shield | 80% of healing | 100% of healing |
+| Life in Bloom — Newborn Radiance healing bonus | +12% per layer | +15% per layer |
+| Healing Oracle — main | 1280% | 1600% |
+| Healing Oracle — AllDmg reduction | -24% | -30% |
+| Healing Oracle — heal 3 lowest HP | 480% × 1 | 600% × 2 |
+| Healing Oracle — Shield | 80% of healing | 100% of healing |
+| Holy Incarnation — Blessing of Purity Crit reduction | -80% | -100% |
+| Melody of Nature — Precision boost | +30% 6r | +40% 6r |
+| Melody of Nature — Attack boost | +15% 6r | +20% 6r |
+| Melody of Nature — Silence-Gag Order chance | 50% | 60% |
+
+Note on Healing Oracle: at VI the basic-attack heal becomes 2 hits of 600% (up from 1 hit of 480% at base). See Q69 for the CL hit count.
+
+## Tree of Origin skills
+Captured 2026-12-09. CL column = ToO base values (the in-tree popup before sublimation; see Q32).
+
+### Life in Bloom
+
+| | Base | VI | CL |
+|---|---|---|---|
+| Main | 1280% | 1600% | 1800% |
+| Heal all allies | 480% × 2 | 600% × 2 | 720% × 2 |
+| Shield | 80% of healing | 100% of healing | 100% (unchanged) |
+| Newborn Radiance bonus | +12% per layer | +15% per layer | not shown in CL popup |
+
+Sublimation options (pick one):
+- **Pure:** Increases its Skill Damage by 270%.
+- **Deep:** Increases the healing received by all allies by 15% with less than 50% HP.
+- **Noble:** When an ally is being healed, increases their Armor by 33% for 3 rounds.
+
+### Healing Oracle
+
+| | Base | VI | CL |
+|---|---|---|---|
+| Main | 1280% | 1600% | 1800% |
+| AllDmg reduction | -24% | -30% | -35% |
+| Heal 3 lowest HP | 480% × 1 | 600% × 2 | 720% (× ? — see Q69) |
+| Shield | 80% of healing | 100% of healing | 100% (unchanged) |
+
+Sublimation options (pick one):
+- **Pure:** Increases its Precision by 40%.
+- **Deep:** Increases the Shield strength by 15% for allies with more than 50% HP.
+- **Noble:** Additionally reduces the Crit Damage by 20% for 2 rounds for the target under attack.
+
+### Holy Incarnation
+
+| | Base | VI | CL |
+|---|---|---|---|
+| Blessing of Purity Crit reduction | -80% | -100% | -100% (unchanged) |
+| HP restore on grant | — | — | 500% Attack per grant |
+
+Sublimation options (pick one):
+- **Pure:** HP +8%, Attack +6%.
+- **Deep:** There is a 25% chance to additionally grant **Blessing of Purity** for 1 ally.
+- **Noble:** Additionally increases the target's DoT Reduction by 30% for 1 round when granting **Blessing of Purity**.
+
+### Melody of Nature
+
+| | Base | VI | CL |
+|---|---|---|---|
+| Precision boost | +30% 6r | +40% 6r | +50% 6r |
+| Attack boost | +15% 6r | +20% 6r | +24% 6r |
+| Silence-Gag Order chance | 50% | 60% | 70% |
+
+Sublimation options (pick one):
+- **Pure:** HP +8%, Attack +6%.
+- **Deep:** When it is triggered, self additionally gains a **Shield** equal to 20% of the restoration amount.
+- **Noble:** Increases the duration of **Silence - Gag Order** to 2 rounds.
+
+### Core of Origin
+
+**Noble Core of Origin (Fairy Queen – Vesa)**
+
+Stats: **+12.0% Attack**, **+18.0% HP**
+
+Core Liberation (Lv: 3): During the battle, restores HP equal to 600% of Fairy Queen – Vesa's Attack to allies (except self) with less than 50% HP, and grants them a **Shield** equal to 50% of the healing amount, with a 40% chance to clear all debuffs from them. These effects can only be triggered once for each ally in each battle, which will reset after them being revived. After triggering the Core Liberation of Fairy Queen – Vesa for 5 times during a battle, there is a 50% chance to inflict **Silence – Gag Order** on all enemies for 2 rounds. Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
+
 ## Destiny Transition skills
-Transition Power threshold: **TODO** (not yet captured).
+Transition Power threshold: **12** (Transition Skill fires when ≥12 TP available).
+
+### Transition Skill
+When self has 12 layers of **Transition Power**, consumes 12 layers of them to restore all allies' (800% of Attack) HP.
 
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 *(pick one)*
@@ -54,14 +151,44 @@ Transition Power threshold: **TODO** (not yet captured).
 2. When active skill hits a target, obtains 6 layers of **Transition Power**.
 3. When taking damage from active skills or basic attacks, there is an 80% chance to obtain 1 layer of **Transition Power**.
 
-Remaining pivots (Glowed Glory, Acheron Barque, Comet Hop, Sun Halo, Moon Abyss), Transition Skill, and Moon Abyss are not yet captured.
+### Spiritual Pivot · Glowed Glory (D2 Surge)
+*(pick one)*
+
+1. Additionally increases all allies' Damage Reduction by 12% for 2 rounds.
+2. Additionally increases all allies' effect of being healed by 50% for 2 rounds.
+3. Additionally increases all allies' Energy by 20.
+
+### Spiritual Pivot · Acheron Barque (D3 Chaos)
+*(pick one)*
+
+1. Additionally reduces the Attack of 2 enemies with the highest Attack by 30% for 2 rounds.
+2. Additionally reduces the Armor of all enemies by 20% for 2 rounds.
+3. Additionally reduces the Speed of 1 enemy with the highest Speed by 30 for 2 rounds.
+
+### Spiritual Pivot · Comet Hop (D4 Core)
+*(pick one)*
+
+1. Additionally reduces the effect of being healed of 1 enemy with the lowest HP by 80% for 3 rounds.
+2. There is an extra 100% chance to inflict **Silence - Gag Order** on the enemy with 90 Energy or above for 3 rounds.
+3. Additionally restores the HP equal to 1600% of Attack for 1 ally with the lowest HP.
+
+### Spiritual Pivot · Sun Halo (D5 Polystar)
+*(pick one)*
+
+1. Additionally increases self All Damage Dealt by 15% for 2 rounds.
+2. Additionally increases all allies' Crit Damage by 30% for 2 rounds.
+3. Additionally increases self Speed by 100 for 2 rounds.
+
+### Spiritual Pivot · Moon Abyss (D6 Nirvana)
+Single-tier. Changes the Transition Skill to: When self has 12 layers of **Transition Power**, consumes 12 layers of them to remove 1 random debuff from all allies, restore their (800% of Attack) HP, and grant them a **Shield** equal to 100% of the healing amount. Afterward, increases all allies' Attack by 30% and Armor by 50% for 3 rounds.
 
 ---
 
 ## How they work (analysis, unverified in play)
-- **Vesa ramps up.** Each active skill adds a Newborn Radiance layer for 8 rounds, with 12% more healing and 1 more attack.
-- **One full heal per battle** when Vesa first drops below 50% HP, which also buffs the team.
-- **Both heals add shields** equal to 80% of the healing.
+- **Vesa ramps up.** Each active skill adds a Newborn Radiance layer for 8 rounds, with more healing and 1 more attack per layer.
+- **One full self-heal per battle** when Vesa first drops below 50% HP, which also buffs the whole team's Precision and Attack.
+- **Both heals add shields** (80% base → 100% at VI) equal to that percentage of the healing amount.
+- **Core Liberation fires once per ally per life** (resets on revive), making revive-heavy compositions especially strong with Vesa.
 
 ## Best game modes
 | Mode | Rating | Notes |
