@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 ---
 
 # Open Questions
@@ -57,6 +57,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q65 | 2026-12-08 | Combat | What is **Attribute Random Action** effect? Eos's Core Liberation says "a random Attribute Random Action effect" is granted to all allies when Everlasting Sun triggers. Is it a named buff type, a random stat boost, or something else? | Eos Noble Core of Origin screenshots 204917/204920, 2026-12-08 |
 | Q66 | 2026-12-08 | Combat | What is **Outburst of Magic**? Eos's Undying Gloomy Sun ToO Deep sublimation says "there is a 33% chance to strengthen Energy Oscillation and transfer it into Outburst of Magic" on self-death. Is Outburst of Magic a stronger tier of Energy Oscillation, or a distinct named effect? | Eos Undying Gloomy Sun ToO Deep sublimation screenshot 204858, 2026-12-08 |
 | Q67 | 2026-12-08 | Hero | **Eos VI Eternal Sun condition reads "Everlasting Sun III"** — the VI popup says the second active use inflicts DR II "If Everlasting Sun III has been summoned," but the VI skill summons ES II. Is the condition actually ES II (design-consistent) and the roman numeral was misread, or does the condition genuinely reference ES III (which only appears at ToO)? | Eos Eternal Sun VI popup screenshots 204742, 2026-12-08 |
+| Q68 | 2026-12-09 | Hero | **Aspen Core Liberation trigger condition text gap**: the Core Liberation popup reads "When an ally releases basic attacks or active skills [???], Lord of Fear – Aspen additionally launches an attack, dealing (400% of Attack) damage to them." The word(s) between "active skills" and "Lord of Fear" were obscured by the scroll position across screenshots 101924/101928. The orange-highlighted text likely reads "to Feared enemies" (grammatically fits and matches Aspen's Fear theme), but cannot be confirmed from the screenshots. | Aspen Core of Origin screenshots 101924/101928, 2026-12-09 |
 
 ## Answered
 

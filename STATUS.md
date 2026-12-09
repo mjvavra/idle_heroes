@@ -3,19 +3,21 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-08 (Eos VI/ToO/DT session)_
+_Last updated: 2026-12-09 (Aspen VI/ToO/DT session)_
 
 ## Now
 - Nothing in progress.
 
 ## Done (this session)
+- Aspen: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured except Soul Shiver DKM values (CL popup cut off at Demon King's Might); all sublimations; Core of Origin (new term: **Devil Armor**); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (1500% ×2 to all enemies, 100% Fear-AG, Attack -50% 3r). TP threshold = 12. New Q68 (Core Liberation trigger condition text gap). VI 33/38 · ToO 33/38 · DT 33 full.
 - Eos: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; 3 of 4 ToO CL popups captured (Eternal Sun CL popup missing — TODO); all sublimations; Core of Origin; all 6 pivots including Moon Abyss. Single-tier Moon Abyss (≥2 TP per trigger, up to 3×). New terms: Outburst of Magic (Q66), Attribute Random Action (Q65). New Q67 (VI Eternal Sun condition reads ES III vs expected ES II). VI 32/38 · ToO 32/38 · DT 32 full.
 - Holmes Young: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced and sublimations, Core of Origin (Immaculate Potion resource), all 6 pivots including Moon Abyss. Dual-tier Moon Abyss (≥3/≥12 TP — lowest tier-2 threshold seen so far). New Q64 (Touch of Memory CL potion chance reads 10%, likely misread of 40%). VI 31/38 · ToO 31/38.
 - Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
 
 ## Next
 - **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 32/38 · ToO 32/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
-- **6 heroes remaining for VI/ToO:** Aspen, Vesa, Jahra, Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
+- **5 heroes remaining for VI/ToO:** Vesa, Jahra, Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
+- **Aspen ToO gap:** Soul Shiver CL Demon King's Might values not captured (CL popup cut off); recapture the Soul Shiver in-tree popup to get DKM extra % and steal % at CL. Also resolve Q68 (Core Liberation trigger condition).
 - **Eos Eternal Sun ToO CL popup not captured** — send a screenshot of the in-tree Eternal Sun popup to fill the CL column.
 - Luna: verify Star Power Overdrive VI Suppressed Form values (Speed +30 or +36?). Recapture Star Power Overdrive ToO popup (not captured in this session). Answer Q47 (Moon Abyss Destiny Buff text).
 - Patricia: verify Starlit Beacon II exact values (DR% and CI% at 1 and 2 layers) from VI popup. Capture Noble Core of Origin stat %. Recapture ToO in-tree popups for base upgrade comparison table. Verify Core Liberation text is not truncated.
