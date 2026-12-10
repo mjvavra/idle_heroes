@@ -3,8 +3,8 @@ name: Infinite Era - Alikita
 faction: Transcendence
 class: Mage
 role: AoE damage / Attribute Reduction / buff conversion (based on skill text)
-patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-29; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-12-06
-last_updated: 2026-12-06
+patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-29; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-12-06; Core Liberation captured 2026-12-09
+last_updated: 2026-12-09
 sources: in-game screenshots (personal)
 ---
 
@@ -155,7 +155,11 @@ Captured from in-tree skill popups, 2026-11-30.
 | Noble | Additionally increases all allies' Energy by 30. |
 
 ### Core of Origin
-Noble Core of Origin (Infinite Era - Alikita): +12.0% Attack, +18.0% HP. See [Tree of Origin](../../systems/tree-of-origin.md) for the full Core Liberation (Lv: 3) effect.
+Noble Core of Origin (Infinite Era - Alikita): +12.0% Attack, +18.0% HP. Exclusive for: Infinite Era - Alikita.
+
+Core Liberation (Lv: 3): When an ally releases active skills or basic attacks, self has a 35% chance of inflicting **Authority Manipulation** on 1 enemy 1 time randomly. When an enemy releases active skills or basic attacks, self has a 35% chance of granting 1 ally **Structure Inversion** 1 time randomly, increasing their All Damage Dealt to enemies with **Attribute Reduction** by 10% for 2 rounds.
+
+Skill effects come into force after Core of Origin is activated on the Hero Deployment or Hero Formation screen.
 
 ## Destiny Transition skills
 Transition Power threshold: **12**. Skill text from Destiny Transition D6 Nirvana, copied from the game (captured 2026-12-06).
