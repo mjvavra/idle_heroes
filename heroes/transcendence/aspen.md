@@ -3,6 +3,7 @@ name: Lord of Fear - Aspen
 faction: Transcendence
 class: Warrior
 role: Fear control / single-target damage / boss damage (based on skill text)
+type: DPS / Control
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

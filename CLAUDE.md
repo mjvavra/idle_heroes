@@ -5,7 +5,7 @@ This repo stores information about the mobile game **Idle Heroes**: the player's
 ## How to use this repo when answering questions
 
 1. **Start with the account.** Read `account/profile.md` (level, VIP, goals, play style) and `account/roster.md` (heroes owned, stars, gear) before recommending anything. Advice must use heroes the player actually has, or clearly say "you'd need to acquire X".
-2. **Look up the heroes and modes involved** in `heroes/` and `game-modes/`.
+2. **Look up the heroes and modes involved** in `heroes/` and `game-modes/`. For team or strategy questions, **start with `reference/roster-summary.md`** (all 15 Transcendence heroes with role type, key mechanic, Core Liberation and Transition Skill in brief). Only open individual hero pages for exact skill text or specific numbers.
 3. **Check `strategies/`** for existing team comps and plans before inventing new ones.
 4. **Check `logs/decisions.md`** for past decisions and their reasons so advice stays consistent (e.g. resources already committed to a hero).
 

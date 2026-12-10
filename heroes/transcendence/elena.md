@@ -3,6 +3,7 @@ name: Phantom Defier - Elena
 faction: Transcendence
 class: Priest
 role: Team dodge / healing / control removal / Tricks (based on skill text)
+type: Debuffer / Control
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-08
 last_updated: 2026-12-08
 sources: in-game screenshots (personal)

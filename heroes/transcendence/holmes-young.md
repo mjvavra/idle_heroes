@@ -3,6 +3,7 @@ name: Star Alchemist - Holmes Young
 faction: Transcendence
 class: Mage
 role: Poison / potions / Perceptual Disorder (based on skill text)
+type: DPS / Debuffer
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-08
 last_updated: 2026-12-08
 sources: in-game screenshots (personal)

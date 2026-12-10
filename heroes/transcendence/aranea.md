@@ -3,6 +3,7 @@ name: Bloodtide Queen - Aranea
 faction: Transcendence
 class: Priest
 role: Team healing / Holy Damage buff / Burn and Petrify (based on skill text)
+type: Support
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-08
 last_updated: 2026-12-08
 sources: in-game screenshots (personal)

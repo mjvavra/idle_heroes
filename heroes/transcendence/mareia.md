@@ -3,6 +3,7 @@ name: Purifying Tide - Mareia
 faction: Transcendence
 class: Mage
 role: AoE damage / Freeze control (based on skill text)
+type: Control / DPS
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal)

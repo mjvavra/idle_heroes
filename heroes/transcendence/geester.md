@@ -3,6 +3,7 @@ name: Mutated Fungus - Geester
 faction: Transcendence
 class: Assassin
 role: Burn and Poison damage / detonation / self-sustain (based on skill text)
+type: DPS
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-07
 last_updated: 2026-12-07
 sources: in-game screenshots (personal)

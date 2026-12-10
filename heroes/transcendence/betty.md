@@ -3,6 +3,7 @@ name: Therapist of Blood - Betty
 faction: Transcendence
 class: Mage
 role: Twine control / Bleed / Max HP damage (based on skill text)
+type: Control / DPS
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-07
 last_updated: 2026-12-07
 sources: in-game screenshots (personal)

@@ -3,6 +3,7 @@ name: Infinite Era - Alikita
 faction: Transcendence
 class: Mage
 role: AoE damage / Attribute Reduction / buff conversion (based on skill text)
+type: DPS
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-29; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-12-06; Core Liberation captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

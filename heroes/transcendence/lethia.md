@@ -3,6 +3,7 @@ name: Priestess of the Beyond - Lethia
 faction: Transcendence
 class: Priest
 role: Debuffer / poison DoT damage / ally buffer (based on skill text)
+type: Debuffer / Buffer
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills recaptured 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal)

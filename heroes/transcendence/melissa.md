@@ -3,6 +3,7 @@ name: Lady of Blossom Realm - Melissa
 faction: Transcendence
 class: Priest
 role: Ally buffs / control removal / shields / self-revive (based on skill text)
+type: Buffer
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
 last_updated: 2026-12-06
 sources: in-game screenshots (personal)
