@@ -12,7 +12,7 @@ sources: in-game screenshots (personal)
 # Infinite Era - Alikita
 
 ## Summary
-A Transcendence Mage that turns enemy Attribute Buffs into Attribute Reductions with **Authority Manipulation**, and turns Attribute Reductions on Alikita or allies into buffs with **Structure Inversion**. The active skill deals more damage for each debuff on the target.
+A Transcendence Mage that turns enemy Attribute Buffs into Attribute Reductions with **Authority Manipulation**, and turns Attribute Reductions on Alikita or allies into buffs with **Structure Inversion**. The active skill deals more damage for each **unique debuff type** on the target — each named effect counts once regardless of stack count (e.g. Burn ×2 = 1 debuff). Confirmed: MKXJump YouTube, 2026-12-10.
 
 > Game rule: you can't put more than one Transcendence hero with the same name in a lineup.
 
