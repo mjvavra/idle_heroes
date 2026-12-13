@@ -3,6 +3,7 @@ name: Star-devouring Bloom - Madeleine
 faction: Transcendence
 class: Priest
 role: Shield support / self-sustain / Stun (based on skill text)
+type: Support
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-04; Tree of Origin skills 2026-12-04; Destiny Transition D6 Nirvana 2026-12-04; Transition Skill Shield % resolved 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

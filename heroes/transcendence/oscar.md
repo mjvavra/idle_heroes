@@ -3,6 +3,7 @@ name: Equipoise Arbiter - Oscar
 faction: Transcendence
 class: Mage
 role: AoE damage / Dazzle control / reacts to active skills (based on skill text)
+type: DPS / Control
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-04; Tree of Origin skills 2026-12-04; Destiny Transition D6 Nirvana 2026-12-04
 last_updated: 2026-12-04
 sources: in-game screenshots (personal)

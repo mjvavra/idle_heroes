@@ -3,6 +3,7 @@ name: Sword Flash - Xia
 faction: Transcendence
 class: Assassin
 role: Armor-ignoring single-target damage / dodge (based on skill text)
+type: DPS
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

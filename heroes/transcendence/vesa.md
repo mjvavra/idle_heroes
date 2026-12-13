@@ -3,6 +3,7 @@ name: Fairy Queen - Vesa
 faction: Transcendence
 class: Priest
 role: Team healing / shields / crit protection (based on skill text)
+type: Support
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

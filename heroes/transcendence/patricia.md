@@ -3,6 +3,7 @@ name: Interstellar Huntress - Patricia
 faction: Transcendence
 class: Ranger
 role: Chase-and-attacks / Stun / self-heal (based on skill text)
+type: Debuffer / DPS
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-07; Tree of Origin skills 2026-12-07; Destiny Transition D6 Nirvana 2026-12-07
 last_updated: 2026-12-07
 sources: in-game screenshots (personal)

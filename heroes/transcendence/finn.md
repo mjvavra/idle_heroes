@@ -3,6 +3,7 @@ name: Count of Nightmare - Finn
 faction: Transcendence
 class: Assassin
 role: Damage over time / self-heal / Fear and Chained Dreamland (based on skill text)
+type: DPS / Debuffer
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Sun Halo opts 2–3 and Moon Abyss captured 2026-12-09; Core Liberation captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

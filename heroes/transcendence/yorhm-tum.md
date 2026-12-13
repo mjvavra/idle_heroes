@@ -3,6 +3,7 @@ name: Lord of Sparkles - Yorhm Tum
 faction: Transcendence
 class: Assassin
 role: Lowest-HP burst / chase-and-attacks / Dodge (based on skill text)
+type: DPS / Buffer
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-07; Tree of Origin skills 2026-12-07; Destiny Transition D6 Nirvana 2026-12-07; Core Liberation completed 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

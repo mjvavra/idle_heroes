@@ -3,6 +3,7 @@ name: Weaver of Life - Ignacia
 faction: Transcendence
 class: Mage
 role: Multi-hit damage / stacking burst (based on skill text)
+type: DPS / Debuffer
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-05; Tree of Origin skills 2026-12-05; Destiny Transition D6 Nirvana 2026-12-05
 last_updated: 2026-12-05
 sources: in-game screenshots (personal)

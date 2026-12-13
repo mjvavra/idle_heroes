@@ -3,6 +3,7 @@ name: King of Abysmal Sea - Norton Haig
 faction: Transcendence
 class: Warrior
 role: Anti-heal / Stun / team healing and shields (based on skill text)
+type: DPS / Debuffer
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
 last_updated: 2026-12-06
 sources: in-game screenshots (personal)

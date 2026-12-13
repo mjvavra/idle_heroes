@@ -3,6 +3,7 @@ name: Star Wing - Jahra
 faction: Transcendence
 class: Mage
 role: Petrify and Freeze control / Energy stacking (based on skill text)
+type: Control / DPS
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT D6 Nirvana captured 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)

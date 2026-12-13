@@ -3,6 +3,7 @@ name: The Darkstar Aberrant - Erskor
 faction: Transcendence
 class: Warrior
 role: AoE damage / marks / chase-and-attacks and counterattacks (based on skill text)
+type: DPS / Debuffer
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
 last_updated: 2026-11-30
 sources: in-game screenshots (personal)

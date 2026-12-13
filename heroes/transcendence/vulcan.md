@@ -3,6 +3,7 @@ name: Doom Terminator - Vulcan
 faction: Transcendence
 class: Warrior
 role: Charged Energy burst / Freeze / self-shield (based on skill text)
+type: DPS / Buffer
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-08
 last_updated: 2026-12-08
 sources: in-game screenshots (personal)

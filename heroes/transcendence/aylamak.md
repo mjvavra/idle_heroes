@@ -3,6 +3,7 @@ name: Hyperspace Hunter - Aylamak
 faction: Transcendence
 class: Warrior
 role: Block / counterattacks / Stun / ally shields (based on skill text)
+type: Tank
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-07
 last_updated: 2026-12-07
 sources: in-game screenshots (personal)

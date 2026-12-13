@@ -3,6 +3,7 @@ name: Roseheart Fanatic - Williams
 faction: Transcendence
 class: Ranger
 role: Burst damage / Silence / Energy denial (based on skill text)
+type: DPS / Control
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06
 last_updated: 2026-12-06
 sources: in-game screenshots (personal)

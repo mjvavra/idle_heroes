@@ -3,6 +3,7 @@ name: Stygian Twilight - Vespera
 faction: Transcendence
 class: Priest
 role: Debuffer / ally buffer / damage reduction (based on skill text)
+type: Debuffer / Support
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Moon Abyss completed 2026-12-09
 last_updated: 2026-12-09
 sources: in-game screenshots (personal)
