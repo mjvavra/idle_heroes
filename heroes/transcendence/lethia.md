@@ -5,7 +5,7 @@ class: Priest
 role: Debuffer / poison DoT damage / ally buffer (based on skill text)
 type: Debuffer / Buffer
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills recaptured 2026-11-30; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-14
 sources: in-game screenshots (personal)
 ---
 
@@ -202,20 +202,21 @@ Changes the Transition Skill to: When an ally with **Crimson Soul Pact** takes d
 
 ## Best game modes
 | Mode | Rating | Notes |
-|---|---|
-| PvP (Arena etc.) | TODO | Anti-heal and Soul Bewitchment look strong here |
-| Guild Boss / boss fights | TODO | Soul Bewitchment doesn't work on bosses, and the poison is capped at 1500% of her Attack |
-| PvE waves | TODO | |
+|---|---|---|
+| PvP | A | **Unverified, from skill text.** Wailing Soul Mark cuts Damage Reduction by 20% and healing received by 30%. Soul Bewitchment can make an enemy's active skill hit their own lowest-HP ally. |
+| Boss fights | B | **Unverified, from skill text.** Soul Bewitchment does nothing against bosses and poison is capped at 1500% of her Attack. |
+| PvE waves | B | **Unverified, from skill text.** Procs bounce between marked enemies, but marks go on only a few enemies. |
+
+Web tier (**unverified**): S+, the highest tier on the page, no mode given. Source: PocketGamer tier list (https://www.pocketgamer.com/idle-heroes/tier-list, v1.39.3, page dated 2026-12-02, fetched 2026-12-14).
 
 ## Build
-- **Artifact:** TODO
-- **Gear / stones:** TODO
+- **Artifact / gear / stones:** TODO, needs screenshots of your artifact and gear screens (not available in agent runs)
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** heroes that apply DoT (to set off Wailing Soul Mark procs) and durable front-liners (to make the most of Crimson Soul Pact). TODO: name specific heroes once the roster is filled in.
-- **Countered by:** TODO, possibly cleanse/dispel or very fast burst damage
-- **Counters:** heal-reliant teams (the mark cuts healing received by 30%)
+- **Pairs well with** (**unverified**, from skill text): DoT heroes that set off the mark procs: [Holmes Young](holmes-young.md), [Geester](geester.md) and [Finn](finn.md); durable front-liners to hold Crimson Soul Pact: [Sun Wukong](sun-wukong.md), [Halora](halora.md) and [Mockman](mockman.md).
+- **Countered by** (**unverified**, inferred): cleanse/dispel, and very fast burst damage.
+- **Counters** (**unverified**, from skill text): heal-reliant teams (mark cuts healing received by 30%) and teams reliant on Damage Reduction.
 
 ## Investment priority
-TODO
+**Unverified recommendation.** Web tier is the highest of the five (S+), but your copy's tier is unknown (roster: TODO) and her Tier 6 skill may be locked. Confirm her tier first, then continue ToO investment (she is ToO IV).

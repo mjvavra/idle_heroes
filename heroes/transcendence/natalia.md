@@ -5,7 +5,7 @@ class: Ranger
 role: Attribute Reduction damage / ally link / counterattacks (based on skill text)
 type: Debuffer / Buffer
 patch: in-game skill text, captured 2026-11-29; VI/ToO/DT captured 2026-12-07
-last_updated: 2026-12-07
+last_updated: 2026-12-14
 sources: in-game screenshots (personal)
 ---
 
@@ -208,19 +208,20 @@ Note: At Moon Abyss, the base ≥3 TP trigger does **not** consume TP — only t
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | |
-| Boss fights | TODO | |
-| PvE waves | TODO | |
+| PvP | A | **Unverified, from skill text.** Applies and spreads Attribute Reductions on all enemies every round without needing an action, which fits PvP disruption. The kit depends on Tier 4 (Undying Shadow and Bright Blessing at battle start). |
+| Boss fights | A | **Unverified, from skill text.** 380% of Attack extra per Attribute Reduction on the target for active and basic attacks, so she scales on one target with many reductions. |
+| PvE waves | B | **Unverified, from skill text.** Damage is concentrated on the marked highest-Attack enemy. The roster summary lists her as a debuffer/buffer, not an AoE clearer. |
+
+Web tier (**unverified**): S (listed as "Doppelganger - Natalia"; that page lists her as an Assassin, while the game screenshots here show Ranger). Source: PocketGamer tier list (https://www.pocketgamer.com/idle-heroes/tier-list, v1.39.3, page dated 2026-12-02, fetched 2026-12-14).
 
 ## Build
-- **Artifact:** TODO
-- **Gear / stones:** TODO
+- **Artifact / gear / stones:** TODO, needs screenshots of your artifact and gear screens (not available in agent runs)
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** TODO
-- **Countered by:** TODO
-- **Counters:** TODO
+- **Pairs well with** (**unverified**, from skill text): a high-Attack ally to hold Bright Blessing, such as [Alikita](alikita.md), plus other Attribute Reduction appliers: [Vespera](vespera.md), [Luna](luna.md), [Patricia](patricia.md) and [Umbrion](umbrion.md).
+- **Countered by** (**unverified**, inferred): cleanse or Attribute Reduction immunity, and teams that kill the Bright Blessing ally early.
+- **Counters** (**unverified**, inferred): teams that rely on one high-Attack carry, since Undying Shadow marks the highest-Attack enemy.
 
 ## Investment priority
-TODO
+**Unverified recommendation.** She is at DT stage with DP 13 and rank A, so she is already well invested. Keep her on your main PvP/boss team, and confirm Tier 4+ is unlocked since the kit depends on it.

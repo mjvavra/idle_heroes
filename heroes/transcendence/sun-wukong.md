@@ -5,7 +5,7 @@ class: Warrior
 role: Two-mode fighter: team shields (Immortal Soul) or fixed damage (Universe Imitation) (based on skill text)
 type: Tank
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Moon Abyss completed 2026-12-09
-last_updated: 2026-12-09
+last_updated: 2026-12-14
 sources: in-game screenshots (personal)
 ---
 
@@ -237,19 +237,20 @@ Changes the Transition Skill to: At the end of each round, if self has 6 or more
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | |
-| Boss fights | TODO | Divine Retribution ignores damage reduction |
-| PvE waves | TODO | |
+| PvP | A | **Unverified, from skill text.** Immortal Soul gives team shields and counterattacks; Universe Imitation switches to Stun and Divine Retribution, which is fixed damage that can't be reduced. |
+| Boss fights | A | **Unverified, from skill text.** Divine Retribution ignores damage reduction. Fragile adds 10% of target Max HP (capped at 3000% of his Attack). |
+| PvE waves | B | **Unverified, from skill text.** Mostly shield and counter damage in Immortal Soul. |
+
+Web tier (**unverified**): S, no mode given. Source: PocketGamer tier list (https://www.pocketgamer.com/idle-heroes/tier-list, v1.39.3, page dated 2026-12-02, fetched 2026-12-14).
 
 ## Build
-- **Artifact:** TODO
-- **Gear / stones:** TODO
+- **Artifact / gear / stones:** TODO, needs screenshots of your artifact and gear screens (not available in agent runs)
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** TODO, likely healers (to trigger Immortal Soul), heroes who act often (for Universe Imitation follow-ups), and Sylvie (Holy Damage and Divine Retribution)
-- **Countered by:** TODO
-- **Counters:** TODO, likely tanky teams that rely on damage reduction (Divine Retribution damage is fixed)
+- **Pairs well with** (**unverified**, from skill text): [Sylvie](sylvie.md) (also applies Divine Retribution and raises Holy Damage), [Ignacia](ignacia.md) (follow-up attacks add Divine Retribution), healers like [Melissa](melissa.md) and [Vesa](vesa.md) to trigger Immortal Soul, and [Lethia](lethia.md) for Crimson Soul Pact.
+- **Countered by** (**unverified**, inferred): heavy burst that kills him during the HP-based mode switch, and Silence/Stun control.
+- **Counters** (**unverified**, from skill text): damage-reduction-heavy tanky teams (fixed damage can't be reduced).
 
 ## Investment priority
-TODO
+**Unverified recommendation.** Good front line and boss damage dealer, and already at DT stage. Medium priority after your main DPS and support slots are settled.

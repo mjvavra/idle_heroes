@@ -17,6 +17,7 @@ _Last updated: 2026-12-09 (Jahra VI/ToO/DT session)_
 - Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
 
 ## Next
+- **Hero TODO sections (issue #6):** Best game modes, Synergies & counters and Investment priority filled for Alikita, Natalia, Vespera, Lethia, Sun Wukong (unverified, from skill text plus PocketGamer tiers). **Build still TODO**: needs artifact/gear screenshots. Ratings need in-game validation.
 - **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Current progress: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Priority: heroes you actively use or plan to invest in.
 - **3 heroes remaining for VI/ToO:** Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
 - **Aspen ToO gap:** Soul Shiver CL Demon King's Might values not captured (CL popup cut off); recapture the Soul Shiver in-tree popup to get DKM extra % and steal % at CL. Also resolve Q68 (Core Liberation trigger condition).
