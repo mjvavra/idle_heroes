@@ -7,6 +7,7 @@ _Last updated: 2026-12-09 (Jahra VI/ToO/DT session)_
 
 ## Now
 - Nothing in progress.
+- 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
 
 ## Done (this session)
 - Jahra: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured; all sublimations; Core of Origin (Core Liberation: ally active → 25%/30% chance to restore 30/60 Energy + 15% Petrify–Rock Lock random enemy; ally basic → 300% HP restore + 15% Freeze–Cold Chill random enemy); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (TP=12 → 1500% all enemies + CI -20% 1r + 30% PRK ≥50% HP / 30% FCC ≤50% HP for 3r). No new open questions. VI 35/38 · ToO 35/38 · DT 35 full.
