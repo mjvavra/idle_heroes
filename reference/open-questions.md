@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-09
+last_updated: 2026-12-15
 ---
 
 # Open Questions
@@ -17,7 +17,6 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q6 | 2026-11-24 | Hero screen | What are the **icons on the left side** of the hero screen (3 in the Hero Document, 4 on the player's hero, including a crescent/star one)? | Alikita: both screens |
 | Q7 | 2026-11-24 | Hero screen | What are the **three orange tabs** on the right of the player's hero info panel (helmet, beast, star)? | Player's own Alikita screen |
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
-| Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie, Sun Wukong, Natalia, Aranea and Azrael all raise it.) | Sylvie, Sun Wukong, Natalia, Aranea and Azrael skill text |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (scrolled screenshots confirm there is no hidden text) |
 | Q18 | 2026-11-29 | Combat | Does Luna gain **Star Core Charge** in any way other than entering Alpha - Devastating Form (which stacks it to 3)? | Luna: not defined in any of the four popups |
 | Q21 | 2026-11-29 | Combat | Does **"current Max. HP"** mean current HP or Max HP? | Luna: Devastating Ivory Beam; Aylamak: Bullet Dance |
@@ -92,3 +91,4 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q65 | 2026-12-09 | Eos Core Liberation "Attribute Random Action" | The earlier text was a misread. The correct phrase is "clears 1 random **Attribute Reduction** effect" (not a buff type called "Attribute Random Action"). Full CL: when Everlasting Sun triggers → All-damage Reduction +5% 1r + clear 1 Attribute Reduction; when Engulfing Sun triggers → All Damage Dealt +5% 1r + 20% chance for 30 Energy. | Eos Core Liberation scrolled screenshots 152217/152220, 2026-12-09 | `eos.md` |
 | Q69 | 2026-12-09 | Vesa Healing Oracle CL heal hit count | **1 hit at 720%** (confirmed from screenshot 152410). The CL popup genuinely omits "2 times"; the heal does revert from VI's 2 × 600% = 1200% to CL's 1 × 720%. | Vesa Healing Oracle CL screenshot 152410, 2026-12-09 | `vesa.md` |
 | Q13 | 2026-12-10 | What counts as a debuff for Alikita's active scaling | Each **unique debuff type** counts as 1, regardless of how many stacks. Burn ×2 = 1 debuff. Applies to all debuff categories (Attribute Reductions, DoTs, control effects, marks). Source: MKXJump YouTube video, confirmed by user 2026-12-10. | `heroes/transcendence/alikita.md`, `reference/roster-summary.md` |
+| Q9 | 2026-12-15 | What is **Holy Damage**, and what affects it? | Extra damage based on the attacker's attack that **ignores enemy armor** (unlike Armor Break, which only reduces armor before damage). **1% Holy Damage ≈ 0.7% extra attack-based damage**, unaffected by the enemy's armor. Closed by the player on 2026-12-15 using the Idle Heroes wiki stat table and r/IdleHeroes thread `vcwclu` (relayed second-hand); not checked against the in-game tooltip, so details (damage types, Crit/Skill Damage interaction, enemy Damage Reduction) are still TODO in the glossary. | `reference/glossary.md`, `reference/sources.md` |
