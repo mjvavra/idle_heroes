@@ -228,7 +228,7 @@ Note: The Moon Abyss **Data Destruction** differs from both the base 10★ versi
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** TODO, possibly heroes that apply many debuffs
+- **Pairs well with:** TODO, possibly heroes that apply many debuffs. See [debuff types by hero](../../reference/debuff-types.md) to compare which types overlap.
 - **Countered by:** TODO
 - **Counters:** TODO, possibly teams that rely on Attribute Buffs
 
