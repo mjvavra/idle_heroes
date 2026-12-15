@@ -192,6 +192,7 @@ Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock).
 Changes the Transition Skill to: After releasing active skills, if self owns 12 or above layers of **Transition Power**, consumes 12 layers of them, dealing (3000% of Attack) damage to all enemies and **Dazzling** 2 random non-dazzled enemies for 2 rounds. Afterward, inflicts (1000% of Attack) **Divine Retribution** on all dazzled targets.
 
 ## How they work (analysis, unverified in play)
+- **Divine Retribution (Q39, unverified, Gemini 2026-12-15):** reportedly ignores Damage Reduction, Armor and Shields, can't Crit, but can still be dodged and is reduced by the Divine Power difference between Oscar and the target.
 - **Enemy active skills power up Oscar.** Each has a 60% chance to grant Arbiter's Insight, and dazzled enemies can grant an extra layer. The active skill gets stronger at 2, 3 and 4 layers.
 - **Ordinance is shared between two uses.** Holding it gives Dazzle chances, but enemy active skills can consume it for damage and Burn.
 - **Starting Energy matters.** The Tier 6 opening bonus needs 100 or more Energy at battle start or when entering as a substitute.

@@ -212,6 +212,7 @@ Replaces the Transition Skill with an enhanced version (D6 Nirvana unlock).
 Changes the Transition Skill to: When self has 6 layers of **Transition Power**, consumes 6 layers of them to deal (2000% of Attack) damage to all enemies, with a 60% chance to respectively **Freeze** each target for 2 rounds. Afterward, inflicts **Stain** on targets with control effects for 4 rounds. For heroes without Control effects, reduces their Speed by 30 and Attack by 15% for 2 rounds; for Bosses that cannot be controlled, additionally deals (2500% of Attack) damage to them.
 
 ## How she works (analysis, unverified in play)
+- **Level cap (Q75):** LV 360 on the player's copy (ToO I). Level cap appears to be 350 + 10 per ToO level, max 400 at ToO V; Quick Ascend needs the target's full resources in the bag (Q75, unverified, Gemini 2026-12-15).
 - **Stain is her engine.** Her basic attack hits 3 times, so enemies hit twice get Stained. That cuts their damage by 10%, gives a 60% chance to Freeze them, and powers her Tier 4 and Tier 6 skills.
 - **Her active skill extends control.** Once per target per round, a Chromatic Overflow that hits a Stained enemy adds 1 round to every control effect on the enemy team. That works well with other heroes who stun, freeze or otherwise lock enemies down.
 - **She scales during long fights.** Each expiring Stain triggers a 600% hit on all enemies and a chance to stack Divine Inspiration Canvases. That's up to +3 Chromatic Overflow casts at 6 layers.

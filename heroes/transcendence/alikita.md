@@ -201,6 +201,8 @@ When self has 12 layers of **Transition Power**, consumes all of them to deal (1
 |---|---|
 | 1 | Additionally increases self All Damage Dealt by 15% for 2 rounds. |
 | 2 | Additionally grants self 15% **Control Immunity Offset** for 2 rounds. |
+
+*Analysis (unverified, Gemini 2026-12-15, Q46):* CI Offset subtracts from the enemy's Control Immunity and only affects control effects (e.g. Freeze), not attribute debuffs or marks like Data Destruction. It is not Control Precision.
 | 3 | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot: Moon Abyss (D6 Nirvana)

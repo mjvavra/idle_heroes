@@ -232,6 +232,7 @@ Changes the Transition Skill to: At the end of each round, if self has 6 or more
 - **Immortal Soul is a support mode:** team shields (1200% Attack from his active skill, 800% from Invulnerable Body, 600% whenever an enemy's Fragile triggers), stacking Damage Reduction, and 800%-Attack counterattacks that ignore Armor.
 - **Universe Imitation is a damage mode:** a lot of Divine Retribution, which is fixed damage that ignores the target's damage reduction. That includes follow-up attacks every time an ally acts (like Ignacia's Red Vine Connection), plus Holy Damage buffs for the whole team.
 - **Fragile works in both modes.** It adds damage equal to 10% of the target's Max HP (capped at 3000% of his Attack) and has a 60% chance to give him 10 Energy.
+- **Divine Retribution is not fully unmitigatable (Q39, unverified, Gemini 2026-12-15):** it can reportedly still be dodged and is reduced by the Divine Power difference between attacker and target.
 - **He shares Divine Retribution with Sylvie.** Sylvie's Potent Drive also applies it, and both raise Holy Damage.
 
 ## Best game modes

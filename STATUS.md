@@ -26,7 +26,7 @@ _Last updated: 2026-12-09 (Jahra VI/ToO/DT session)_
 - Yorhm Tum: verify Blocking Kick Seal of Light duration at VI (not visible in screenshots). Answer Q48 (Core Liberation Speed value). Verify Majesty of Divine Sparkles ToO text is not cut off.
 - Gaggie: capture Chaotic Touch ToO base popup (not in this batch). Verify Moon Abyss text is complete (screenshot 132938 ends at "them." — may be cut off).
 - Madeleine Transition Skill base shield % not visible in screenshot — re-capture needed (Q40).
-- Confirm what **Divine Retribution** means in-game (Q39).
+- Verify Divine Retribution (Q39), CI Offset (Q46) and Quick Ascend requirements (Q75) in-game; currently answered from an unverified Gemini summary.
 - Verify Transition Temple capacity table `?` values from in-game (Q35).
 - Clarify what Divine Power stars actually do in gameplay (Q33).
 - Clarify Resonance Imprint: default purple node or a choosable option? (Q36)

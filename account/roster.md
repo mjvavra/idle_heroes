@@ -8,7 +8,7 @@ Your own heroes: their actual level, tier, stats and gear, taken from your hero 
 
 All 15 heroes below are Transcendence heroes (confirmed by user 2026-12-09). Stats captured from individual hero info screens 2026-12-09.
 
-Six heroes are confirmed at the **Tree of Origin (ToO)** progression stage (confirmed by user 2026-12-09): Lethia, Eos, Mareia, Geester, Elena, and Mockman. The other 9 are at the **Destiny Transition (DT)** stage. Of the ToO heroes, Lethia and Eos show LV 390/390 Lv. MAX and Mareia shows LV 360/360 Lv. MAX (all three Quick Ascended to their level cap); Geester, Elena, and Mockman show LV 100/100 (ToO, not yet Quick Ascended). DT heroes also display LV 100/100 (their DT level, not base level). See Q75 for Quick Ascend mechanics.
+Six heroes are confirmed at the **Tree of Origin (ToO)** progression stage (confirmed by user 2026-12-09): Lethia, Eos, Mareia, Geester, Elena, and Mockman. The other 9 are at the **Destiny Transition (DT)** stage. Of the ToO heroes, Lethia and Eos show LV 390/390 Lv. MAX and Mareia shows LV 360/360 Lv. MAX (all three Quick Ascended to their level cap); Geester, Elena, and Mockman show LV 100/100 (ToO, not yet Quick Ascended). DT heroes also display LV 100/100 (their DT level, not base level). See Q75 (answered, unverified) for Quick Ascend and level caps.
 
 | Hero | Class | Level / Tier / Rank | Power | HP | Attack | Armor | Speed | Gear / artifact | Main use |
 |---|---|---|---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Useful gaps:
 
 - **Lethia, Eos — Tier unknown:** The tier gem count was unclear in the screenshots. If below Tier 6, the third passive skill is locked. Send popup-free info-screen shots to confirm.
 - **Mareia — Tier unknown, rank C, power 2,094M:** The lowest-invested hero in the roster. At ToO stage (not DT). Many skills and options may still be locked.
-- **Lethia, Eos — LV 390/390:** Quick Ascended to level cap. Quick Ascend mechanics and requirements still unknown (see Q75).
+- **Lethia, Eos — LV 390/390:** Quick Ascended to level cap. Cap appears to be 350 + 10 per ToO level; both are ToO IV (see Q75, unverified).
 - **Geester, Elena, Mockman at LV 100/100:** ToO heroes not yet Quick Ascended. "Level up" button visible; can still be leveled further via Quick Ascend.
 - **DT rank for DT heroes:** Not yet confirmed from individual DT screens. Geester, Elena, and Mockman are ToO (no DT at all).
 - **Gear / artifact:** TODO for all heroes — not visible from info panel screenshots.
