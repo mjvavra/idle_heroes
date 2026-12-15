@@ -17,7 +17,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q6 | 2026-11-24 | Hero screen | What are the **icons on the left side** of the hero screen (3 in the Hero Document, 4 on the player's hero, including a crescent/star one)? | Alikita: both screens |
 | Q7 | 2026-11-24 | Hero screen | What are the **three orange tabs** on the right of the player's hero info panel (helmet, beast, star)? | Player's own Alikita screen |
 | Q8 | 2026-11-24 | Resources | Is the **green resource** next to gold (11,430.00M) spirit? | Top bar on every hero screen |
-| Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie, Sun Wukong, Natalia, Aranea and Azrael all raise it.) | Sylvie, Sun Wukong, Natalia, Aranea and Azrael skill text |
+| Q9 | 2026-11-24 | Combat | What is **Holy Damage**, and what affects it? (Sylvie, Sun Wukong, Natalia, Aranea and Azrael all raise it.) | Sylvie, Sun Wukong, Natalia, Aranea and Azrael skill text. Web research (unverified) is in the [glossary entry](glossary.md#holy-damage-unverified). Awaiting the player's confirmation. |
 | Q12 | 2026-11-29 | Combat | Does **Star-Devouring Mark** have an effect of its own, or is it only a marker for Erskor's skills? | Erskor skill text: used but not defined in any of the four popups (scrolled screenshots confirm there is no hidden text) |
 | Q18 | 2026-11-29 | Combat | Does Luna gain **Star Core Charge** in any way other than entering Alpha - Devastating Form (which stacks it to 3)? | Luna: not defined in any of the four popups |
 | Q21 | 2026-11-29 | Combat | Does **"current Max. HP"** mean current HP or Max HP? | Luna: Devastating Ivory Beam; Aylamak: Bullet Dance |
