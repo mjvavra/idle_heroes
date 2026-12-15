@@ -53,4 +53,11 @@ Attacking with faction advantage gives bonus damage and accuracy. TODO: record e
 - Where else it comes from (gear, imprints, Tree of Origin).
 - The Reddit quotes were relayed through a summary, so the wording is not checked against the threads.
 
+## Divine Retribution and Control Immunity Offset
+
+**Web-sourced via Gemini, relayed 2026-12-15, not checked in-game** (see [Q39](open-questions.md), [Q46](open-questions.md)).
+
+- **Divine Retribution:** in-game text (Sun Wukong, Eos) says it can't Crit and its damage is fixed, not reduced or increased by attributes or skill effects. Gemini adds that it ignores Damage Reduction, Armor, Shields, reflection and Unbending Will, but can be dodged and is reduced by the Divine Power difference. **Unverified.**
+- **Control Immunity Offset:** subtracts from the enemy's Control Immunity. Separate from Control Precision, which multiplies the base control chance. Only affects control effects (Stun, Freeze, Petrify, Silence, Twine, Fear), not attribute debuffs or marks. **Unverified.**
+
 Sources: see [sources.md](sources.md).
