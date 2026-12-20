@@ -80,12 +80,26 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 
 | Hero | Faction | Role | Last updated |
 |---|---|---|---|
+| [Aylamak](fortress/aylamak.md) | Fortress | Warrior: Bleed tank, Stun specialist, Block-reactive counterattacker | 2026-12-19 |
 | [Bleecker](fortress/bleecker.md) | Fortress | Mage: AoE Stun spammer, death-trigger Stun, high Attack bruiser | 2026-12-19 |
 | [Emily](fortress/emily.md) | Fortress | Priest: AoE debuffer, ally Speed+Attack buffer, low-HP last-stand | 2026-12-19 |
+| [Fiona](fortress/fiona.md) | Fortress | Priest: Sanction Mark chain-attacker, Shield + Redemption team healer | 2026-12-19 |
+| [Finn](fortress/finn.md) | Fortress | Assassin: Shapeshifting controller, lowest-HP burst, Mask of Deceit | 2026-12-19 |
 | [Flame Strike](fortress/flame-strike.md) | Fortress | Mage: AoE Burn DPS, Burn synergy stacker, CC-resistant | 2026-12-19 |
+| [Holmes Young](fortress/holmes-young.md) | Fortress | Mage: Poison + Shapeshifting via potions, ally-triggered Poison | 2026-12-19 |
 | [Honor Guard](fortress/honor-guard.md) | Fortress | Warrior: Stun tank, Crit counterattacker, low-HP Armor rally | 2026-12-19 |
 | [Iceblink](fortress/iceblink.md) | Fortress | Ranger: AoE Freeze CC, Freeze damage amplifier, Attack swapper | 2026-12-19 |
+| [Inosuke](fortress/inosuke.md) | Fortress | Ranger: Swordwind Shield sustain, guaranteed-Crit HP-% burst | 2026-12-19 |
+| [Luna](fortress/luna.md) | Fortress | Assassin: Pale Moon Impress burst, Bleed, on-kill Haunting Shadow | 2026-12-19 |
+| [Madeleine](fortress/madeleine.md) | Fortress | Priest: AoE debuffer, Taste Bud Stimulation buffer, chase healer | 2026-12-19 |
 | [Miki](fortress/miki.md) | Fortress | Ranger: AoE DPS, high-Block sustain, Precision debuffer | 2026-12-19 |
 | [Mirage](fortress/mirage.md) | Fortress | Assassin: Bleed DPS, Attack thief, lowest-HP target-hunter | 2026-12-19 |
 | [OD-01](fortress/od-01.md) | Fortress | Mage: AoE DPS, Priest counter, Attack debuffer, Crit debuffer | 2026-12-19 |
 | [Ormus](fortress/ormus.md) | Fortress | Priest: Healer, Rescue Mark protector, heal amplifier | 2026-12-19 |
+| [Penny](fortress/penny.md) | Fortress | Ranger: Burn DPS, Crit-chain Dynamite + Reflection Armor stacker | 2026-12-19 |
+| [Saja](fortress/saja.md) | Fortress | Assassin: Mesmerization damage-redirector, Poison DPS, Stun | 2026-12-19 |
+| [Sherlock](fortress/sherlock.md) | Fortress | Mage: Shapeshifting CC, Well-Calculated counter, HP-swap | 2026-12-19 |
+| [Sigmund](fortress/sigmund.md) | Fortress | Warrior: Burn + Armor-strip, Searing Flame detonator, counterattacker | 2026-12-19 |
+| [UniMax-3000](fortress/unimax-3000.md) | Fortress | Warrior: Taunt tank, back-line attacker, round-4 Rampage | 2026-12-19 |
+| [Valentino](fortress/valentino.md) | Fortress | Mage: multi-target Stun, ally-triggered Stun, Stun-immune | 2026-12-19 |
+| [Xia](fortress/xia.md) | Fortress | Assassin: Bleed + Aggression stacker, on-kill full heal, Block-reactive burst | 2026-12-19 |

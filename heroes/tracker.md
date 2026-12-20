@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-19
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19
 ---
 
 # Hero documentation tracker
@@ -104,14 +104,28 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 
 | Hero | Base | VI | ToO | DT |
 |---|---|---|---|---|
+| [Aylamak](fortress/aylamak.md) | Done | Done | — | — |
 | [Bleecker](fortress/bleecker.md) | Done | — | — | — |
 | [Emily](fortress/emily.md) | Done | — | — | — |
+| [Fiona](fortress/fiona.md) | Done | Done | — | — |
+| [Finn](fortress/finn.md) | Done | Done | — | — |
 | [Flame Strike](fortress/flame-strike.md) | Done | Done | — | — |
+| [Holmes Young](fortress/holmes-young.md) | Done | Done | — | — |
 | [Honor Guard](fortress/honor-guard.md) | Done | — | — | — |
 | [Iceblink](fortress/iceblink.md) | Done | — | — | — |
+| [Inosuke](fortress/inosuke.md) | Done | Done | — | — |
+| [Luna](fortress/luna.md) | Done | Done | — | — |
+| [Madeleine](fortress/madeleine.md) | Done | Done | — | — |
 | [Miki](fortress/miki.md) | Done | — | — | — |
 | [Mirage](fortress/mirage.md) | Done | — | — | — |
 | [OD-01](fortress/od-01.md) | Done | — | — | — |
 | [Ormus](fortress/ormus.md) | Done | — | — | — |
+| [Penny](fortress/penny.md) | Done | Done | — | — |
+| [Saja](fortress/saja.md) | Done | Done | — | — |
+| [Sherlock](fortress/sherlock.md) | Done | Done | — | — |
+| [Sigmund](fortress/sigmund.md) | Done | Done | — | — |
+| [UniMax-3000](fortress/unimax-3000.md) | Done | Done | — | — |
+| [Valentino](fortress/valentino.md) | Done | Done | — | — |
+| [Xia](fortress/xia.md) | Done | Done | — | — |
 
-**Summary (2026-12-19):** Fortress Base 9/9 · VI 1/9 (Flame Strike) · ToO 0 · DT 0
+**Summary (2026-12-19):** Fortress Base 23/23 · VI 15/23 (Aylamak, Fiona, Finn, Flame Strike, Holmes Young, Inosuke, Luna, Madeleine, Penny, Saja, Sherlock, Sigmund, UniMax-3000, Valentino, Xia) · ToO 0 · DT 0
