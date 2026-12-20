@@ -19,8 +19,8 @@ _Last updated: 2026-12-19 (Shadow hero documentation session)_
 - Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
 
 ## Next
-- **Q79: Recapture Shadow VI for heroes 16–23** (Blood Blade, Walter, Field, Kharma, Aidan, Baade, Lutz, Dominator) — all show the info panel instead of the VI popup. Re-run the herocaps script on these heroes.
-- **Q78: Shadow ToO/DT** — confirm whether Shadow heroes have ToO/DT layers and capture if so.
+- **Q80: Recapture Shadow VI for heroes 16–23** (Blood Blade, Walter, Field, Kharma, Aidan, Baade, Lutz, Dominator) — all show the info panel instead of the VI popup. Re-run the herocaps script on these heroes.
+- **Q79: Shadow ToO/DT** — confirm whether Shadow heroes have ToO/DT layers and capture if so.
 - **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Transcendence: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Shadow: Base 23/23 · VI 15/23.
 - **3 Transcendence heroes remaining for VI/ToO:** Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
 - **Aspen ToO gap:** Soul Shiver CL Demon King's Might values not captured (CL popup cut off); recapture the Soul Shiver in-tree popup to get DKM extra % and steal % at CL. Also resolve Q68 (Core Liberation trigger condition).
