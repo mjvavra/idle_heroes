@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
-last_updated: 2026-12-09
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09
+last_updated: 2026-12-19
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19
 ---
 
 # Hero documentation tracker
@@ -74,7 +74,28 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 
 | Hero | Base | VI | ToO | DT |
 |---|---|---|---|---|
+| [Aidan](shadow/aidan.md) | Done | — | — | — |
+| [Annabelle](shadow/annabelle.md) | Done | Done | — | — |
+| [Azrael](shadow/azrael.md) | Done | Done | — | — |
+| [Baade](shadow/baade.md) | Done | — | — | — |
 | [Basilisk](shadow/basilisk.md) | Done | Done | — | — |
+| [Betty](shadow/betty.md) | Done | Done | — | — |
+| [Blood Blade](shadow/blood-blade.md) | Done | — | — | — |
+| [Corpsedemon](shadow/corpsedemon.md) | Done | Done | — | — |
+| [Dominator](shadow/dominator.md) | Done | — | — | — |
+| [Eloise](shadow/eloise.md) | Done | Done | — | — |
+| [Field](shadow/field.md) | Done | — | — | — |
+| [Gustin](shadow/gustin.md) | Done | Done | — | — |
+| [Horus](shadow/horus.md) | Done | Done | — | — |
+| [Ithaqua](shadow/ithaqua.md) | Done | Done | — | — |
+| [Jahra](shadow/jahra.md) | Done | Done | — | — |
+| [Kamath](shadow/kamath.md) | Done | Done | — | — |
+| [Kharma](shadow/kharma.md) | Done | — | — | — |
 | [Lethia](shadow/lethia.md) | Done | Done | — | — |
+| [Lutz](shadow/lutz.md) | Done | — | — | — |
+| [Norton Haig](shadow/norton-haig.md) | Done | Done | — | — |
+| [Onkirimaru](shadow/onkirimaru.md) | Done | Done | — | — |
+| [Tix](shadow/tix.md) | Done | Done | — | — |
+| [Walter](shadow/walter.md) | Done | — | — | — |
 
-**Summary (2026-12-09):** Shadow Base 2 · VI 2 · ToO 0 · DT 0
+**Summary (2026-12-19):** Shadow Base 23/23 · VI 15/23 (heroes 1–15 Done; heroes 16–23 not yet captured) · ToO 0 · DT 0
