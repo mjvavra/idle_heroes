@@ -58,20 +58,29 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Baade](shadow/baade.md) | Shadow | Warrior: lowest-HP finisher, lifesteal, kill-triggered Damage Reduction | 2026-12-19 |
 | [Basilisk](shadow/basilisk.md) | Shadow | Ranger: guaranteed-Crit DPS, Topspeed Duel Speed debuff | 2026-12-09 |
 | [Betty](shadow/betty.md) | Shadow | Mage: Twine controller, back-line executioner, HP% burst | 2026-12-19 |
+| [Bleecker](shadow/bleecker.md) | Shadow | Mage: AoE Stun spammer, death-trigger Stun, high Attack bruiser | 2026-12-19 |
 | [Blood Blade](shadow/blood-blade.md) | Shadow | Assassin: Bleed DPS, back-line attacker, on-kill sustain | 2026-12-19 |
 | [Corpsedemon](shadow/corpsedemon.md) | Shadow | Warrior: front-line tank, Freeze specialist, HP sustain | 2026-12-19 |
 | [Dominator](shadow/dominator.md) | Shadow | Warrior: Freeze tank, back-line attacker, HP sustain | 2026-12-19 |
 | [Eloise](shadow/eloise.md) | Shadow | Ranger: Scarred Soul DoT lifesteal, Block counter, Phantom Shadow | 2026-12-19 |
+| [Emily](shadow/emily.md) | Shadow | Priest: AoE debuffer, ally Speed+Attack buffer, low-HP last-stand | 2026-12-19 |
 | [Field](shadow/field.md) | Shadow | Ranger: Stun DPS, Armor Break, bonus damage vs. Stunned targets | 2026-12-19 |
+| [Flame Strike](shadow/flame-strike.md) | Shadow | Mage: AoE Burn DPS, Burn synergy stacker, CC-resistant | 2026-12-19 |
 | [Gustin](shadow/gustin.md) | Shadow | Priest: support, debuff cleaner, damage sharer | 2026-12-19 |
+| [Honor Guard](shadow/honor-guard.md) | Shadow | Warrior: Stun tank, Crit counterattacker, low-HP Armor rally | 2026-12-19 |
 | [Horus](shadow/horus.md) | Shadow | Warrior: front-line DPS, Block counter, Bleed dealer | 2026-12-19 |
+| [Iceblink](shadow/iceblink.md) | Shadow | Ranger: AoE Freeze CC, Freeze damage amplifier, Attack swapper | 2026-12-19 |
 | [Ithaqua](shadow/ithaqua.md) | Shadow | Assassin: Ghost Possessed chain DPS, single-target burst | 2026-12-19 |
 | [Jahra](shadow/jahra.md) | Shadow | Mage: AoE Poison + Freeze + Petrify, Attack stealer | 2026-12-19 |
 | [Kamath](shadow/kamath.md) | Shadow | Ranger: back-line disruptor, Petrify specialist, damage reduction tank | 2026-12-19 |
 | [Kharma](shadow/kharma.md) | Shadow | Priest: Petrify control, Precision buffer, healer-on-Petrify | 2026-12-19 |
 | [Lethia](shadow/lethia.md) | Shadow | Priest: Poison DoT, Bewitching Venom, damage reflection | 2026-12-09 |
 | [Lutz](shadow/lutz.md) | Shadow | Assassin: Mage-specialist, AoE Stun, Armor Break, HP-trigger burst | 2026-12-19 |
+| [Miki](shadow/miki.md) | Shadow | Ranger: AoE DPS, high-Block sustain, Precision debuffer | 2026-12-19 |
+| [Mirage](shadow/mirage.md) | Shadow | Assassin: Bleed DPS, Attack thief, lowest-HP target-hunter | 2026-12-19 |
 | [Norton Haig](shadow/norton-haig.md) | Shadow | Warrior: Breath of Abysmal Sea stacker, Stun, AoE detonation | 2026-12-19 |
+| [OD-01](shadow/od-01.md) | Shadow | Mage: AoE DPS, Priest counter, Attack debuffer, Crit debuffer | 2026-12-19 |
 | [Onkirimaru](shadow/onkirimaru.md) | Shadow | Warrior: Bleed DPS, Ghost Sword possession, position-based ally buffs | 2026-12-19 |
+| [Ormus](shadow/ormus.md) | Shadow | Priest: Healer, Rescue Mark protector, heal amplifier | 2026-12-19 |
 | [Tix](shadow/tix.md) | Shadow | Mage: Attack stealer, Silence/Horrify CC, Revenging Wraith death curse | 2026-12-19 |
 | [Walter](shadow/walter.md) | Shadow | Assassin: Poison DPS, back-line attacker, Stun lock | 2026-12-19 |

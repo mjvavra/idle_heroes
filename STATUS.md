@@ -3,14 +3,15 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-19 (Shadow hero documentation session)_
+_Last updated: 2026-12-19 (Shadow hero expanded — herocaps batch 2)_
 
 ## Now
 - Nothing in progress.
 - 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
 
 ## Done (this session)
-- Shadow heroes: Added 21 new hero pages (Aidan, Annabelle, Azrael, Baade, Betty, Blood Blade, Corpsedemon, Dominator, Eloise, Field, Gustin, Horus, Ithaqua, Jahra, Kamath, Kharma, Lutz, Norton Haig, Onkirimaru, Tix, Walter). With previously-added Lethia and Basilisk, all 23 Shadow heroes from the herocaps batch are now documented. Base + VI complete for heroes 1–15; Base only for heroes 16–23 (VI capture failed — Q79). heroes/README.md and heroes/tracker.md updated. Build passed.
+- Shadow heroes (herocaps batch 2 — 2026-12-19): Discovered that the Shadow hero grid has expanded. The new herocaps run revealed 9 new heroes at positions 16–24: **Flame Strike** (Mage), **Emily** (Priest), **Ormus** (Priest), **OD-01** (Mage), **Miki** (Ranger), **Honor Guard** (Warrior), **Iceblink** (Ranger), **Bleecker** (Mage), **Mirage** (Assassin). Created hero pages for all 9. Flame Strike VI also fully captured (all 4 skills). Shadow tracker updated: Base 32/32 · VI 16/32. Added Q81 (Shadow grid expanded past 24 heroes; old heroes Blood Blade/Aidan/etc. now at positions 25+). Q80 updated (heroes 17–24 VI failed).
+- Shadow heroes (herocaps batch 1 — 2026-12-19): Added 21 new hero pages (Aidan, Annabelle, Azrael, Baade, Betty, Blood Blade, Corpsedemon, Dominator, Eloise, Field, Gustin, Horus, Ithaqua, Jahra, Kamath, Kharma, Lutz, Norton Haig, Onkirimaru, Tix, Walter). With previously-added Lethia and Basilisk, 23 Shadow heroes documented. Base + VI complete for heroes 1–15. Added Q79 (DT/ToO screenshots wrong hero) and Q80 (VI failed for heroes 16-23, since updated).
 - Transcendence tracker: Jahra VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured; all sublimations; Core of Origin (Core Liberation: ally active → 25%/30% chance to restore 30/60 Energy + 15% Petrify–Rock Lock random enemy; ally basic → 300% HP restore + 15% Freeze–Cold Chill random enemy); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (TP=12 → 1500% all enemies + CI -20% 1r + 30% PRK ≥50% HP / 30% FCC ≤50% HP for 3r). No new open questions. VI 35/38 · ToO 35/38 · DT 35 full.
 - Vesa: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured; all sublimations; Core of Origin (Core Liberation fires once per ally per life, resets on revive; 5× trigger → Silence-Gag Order all enemies); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (TP=12 → remove 1 debuff from all allies + 800% HP + Shield 100% healing + all allies Attack +30%/Armor +50% 3r). New Q69 (Healing Oracle CL hit count: VI has "2 times" but CL popup omits it). VI 34/38 · ToO 34/38 · DT 34 full.
 - Aspen: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured except Soul Shiver DKM values (CL popup cut off at Demon King's Might); all sublimations; Core of Origin (new term: **Devil Armor**); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (1500% ×2 to all enemies, 100% Fear-AG, Attack -50% 3r). TP threshold = 12. New Q68 (Core Liberation trigger condition text gap). VI 33/38 · ToO 33/38 · DT 33 full.
@@ -19,9 +20,10 @@ _Last updated: 2026-12-19 (Shadow hero documentation session)_
 - Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
 
 ## Next
-- **Q80: Recapture Shadow VI for heroes 16–23** (Blood Blade, Walter, Field, Kharma, Aidan, Baade, Lutz, Dominator) — all show the info panel instead of the VI popup. Re-run the herocaps script on these heroes.
+- **Q80: Recapture Shadow VI for heroes 17–24** (Emily, Ormus, OD-01, Miki, Honor Guard, Iceblink, Bleecker, Mirage) — VI popup not opening for those 8 heroes.
+- **Q81: Expand herocaps range past 24** to reach old heroes (Blood Blade, Aidan, Baade, Lutz, Dominator, Walter, Field, Kharma) now at positions 25+, and document any additional new Shadow heroes. Find out total Shadow hero count.
 - **Q79: Shadow ToO/DT** — confirm whether Shadow heroes have ToO/DT layers and capture if so.
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Transcendence: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Shadow: Base 23/23 · VI 15/23.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Transcendence: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Shadow: Base 32/32 · VI 16/32.
 - **3 Transcendence heroes remaining for VI/ToO:** Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
 - **Aspen ToO gap:** Soul Shiver CL Demon King's Might values not captured (CL popup cut off); recapture the Soul Shiver in-tree popup to get DKM extra % and steal % at CL. Also resolve Q68 (Core Liberation trigger condition).
 - **Eos Eternal Sun ToO CL popup not captured** — send a screenshot of the in-tree Eternal Sun popup to fill the CL column.
