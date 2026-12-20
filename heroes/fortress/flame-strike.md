@@ -1,6 +1,6 @@
 ---
 name: Flame Strike
-faction: Shadow
+faction: Fortress
 class: Mage
 role: AoE Burn DPS / Burn synergy stacker / CC-resistant
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Flame Strike
 
 ## Summary
-A Shadow Mage who Burns all enemies each round end via Ring of Roaring Flame, stacks her own Attack and Skill Damage whenever anyone on the field is Burned, and delivers AoE Burn damage on her active while building strong Control Immunity. All skills synergize around Burn uptime.
+A Fortress Mage who Burns all enemies each round end via Ring of Roaring Flame, stacks her own Attack and Skill Damage whenever anyone on the field is Burned, and delivers AoE Burn damage on her active while building strong Control Immunity. All skills synergize around Burn uptime.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

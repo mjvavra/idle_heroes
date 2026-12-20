@@ -1,6 +1,6 @@
 ---
 name: Emily
-faction: Shadow
+faction: Fortress
 class: Priest
 role: AoE debuffer / ally Speed+Attack buffer / low-HP last-stand
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Emily
 
 ## Summary
-A Shadow Priest whose active debuffs all enemies' Precision and buffs all allies' Speed and Attack, while her multi-target basic attack chips away at Crit, and her low-HP passive bursts allies' Attack and strips enemies' Armor on the verge of death.
+A Fortress Priest whose active debuffs all enemies' Precision and buffs all allies' Speed and Attack, while her multi-target basic attack chips away at Crit, and her low-HP passive bursts allies' Attack and strips enemies' Armor on the verge of death.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

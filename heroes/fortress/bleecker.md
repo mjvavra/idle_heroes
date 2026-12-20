@@ -1,6 +1,6 @@
 ---
 name: Bleecker
-faction: Shadow
+faction: Fortress
 class: Mage
 role: AoE Stun spammer / death-trigger Stun / high Attack bruiser
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Bleecker
 
 ## Summary
-A Shadow Mage with the highest base Attack of the new Shadow batch who stacks Stun across every skill: his active has a 25% chance to Stun all enemies, his Tier 4 passive Stuns back-liners when he dies, and his Tier 6 passive has a 65% chance to Stun any target on each basic attack.
+A Fortress Mage with the highest base Attack of the new Fortress batch who stacks Stun across every skill: his active has a 25% chance to Stun all enemies, his Tier 4 passive Stuns back-liners when he dies, and his Tier 6 passive has a 65% chance to Stun any target on each basic attack.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

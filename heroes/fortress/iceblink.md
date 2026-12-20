@@ -1,6 +1,6 @@
 ---
 name: Iceblink
-faction: Shadow
+faction: Fortress
 class: Ranger
 role: AoE Freeze CC / Freeze damage amplifier / Attack swap on hit
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Iceblink
 
 ## Summary
-A Shadow Ranger who Freezes all enemies on his active, deals greatly amplified damage against Frozen targets via Freeze Control III, and punishes enemies who hit him by draining their Attack and boosting his own. Armor Break on his passive makes him effective against high-Armor tanks.
+A Fortress Ranger who Freezes all enemies on his active, deals greatly amplified damage against Frozen targets via Freeze Control III, and punishes enemies who hit him by draining their Attack and boosting his own. Armor Break on his passive makes him effective against high-Armor tanks.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

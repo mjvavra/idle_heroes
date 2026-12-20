@@ -1,6 +1,6 @@
 ---
 name: Mirage
-faction: Shadow
+faction: Fortress
 class: Assassin
 role: Back-line Bleed DPS / Attack thief / lowest-HP target-hunter
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Mirage
 
 ## Summary
-A Shadow Assassin who applies persistent Bleed on every basic attack, opens with a back-line Bleed burst on his active, and hunts the lowest-HP enemy on each basic attack while stealing their Attack for 3 rounds. High Block and Attack from Shadow Dance III give him durability alongside damage.
+A Fortress Assassin who applies persistent Bleed on every basic attack, opens with a back-line Bleed burst on his active, and hunts the lowest-HP enemy on each basic attack while stealing their Attack for 3 rounds. High Block and Attack from Shadow Dance III give him durability alongside damage.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

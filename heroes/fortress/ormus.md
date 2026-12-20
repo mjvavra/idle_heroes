@@ -1,6 +1,6 @@
 ---
 name: Ormus
-faction: Shadow
+faction: Fortress
 class: Priest
 role: Healer / Rescue Mark protector / heal amplifier
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Ormus
 
 ## Summary
-A Shadow Priest who places a **Rescue Mark** on the lowest-HP ally when his active fires and again on all allies when he drops below 50% HP, triggering a large burst heal when any tagged ally falls below 30%. His passives amplify healing output by 50% and add HP restoration to every basic attack.
+A Fortress Priest who places a **Rescue Mark** on the lowest-HP ally when his active fires and again on all allies when he drops below 50% HP, triggering a large burst heal when any tagged ally falls below 30%. His passives amplify healing output by 50% and add HP restoration to every basic attack.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

@@ -1,6 +1,6 @@
 ---
 name: Honor Guard
-faction: Shadow
+faction: Fortress
 class: Warrior
 role: Tank / Stun (back-line) / Crit-counterattacker / low-HP Armor rally
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Honor Guard
 
 ## Summary
-A Shadow Warrior tank with extremely high HP and Armor who disrupts back-line enemies with his active Stun, punishes enemies who Crit him by guaranteed counterattacking, and boosts the whole team's Armor by 100% when he falls below 50% HP.
+A Fortress Warrior tank with extremely high HP and Armor who disrupts back-line enemies with his active Stun, punishes enemies who Crit him by guaranteed counterattacking, and boosts the whole team's Armor by 100% when he falls below 50% HP.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

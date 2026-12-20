@@ -1,6 +1,6 @@
 ---
 name: Miki
-faction: Shadow
+faction: Fortress
 class: Ranger
 role: AoE DPS / high-Block sustain tank / Precision debuffer
 patch: in-game skill text, captured 2026-12-19
@@ -11,7 +11,7 @@ sources: in-game screenshots (personal)
 # Miki
 
 ## Summary
-A Shadow Ranger who hits 4 random enemies with her active while stacking her own Attack, blocks frequently thanks to high Block from Ninjutsu III, heals herself on every block, and redirects her basic attack to front-line enemies while reducing their Precision.
+A Fortress Ranger who hits 4 random enemies with her active while stacking her own Attack, blocks frequently thanks to high Block from Ninjutsu III, heals herself on every block, and redirects her basic attack to front-line enemies while reducing their Precision.
 
 ## Reference stats (Hero Document)
 Stats shown in the in-game Hero Document at **10 Star**, max level and tier, before other [upgrades](../../systems/hero-progression.md), captured 2026-12-19. Compare against your own copy in the [roster](../../account/roster.md).

@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-19
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 new Shadow heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19
 ---
 
 # Hero documentation tracker
@@ -80,31 +80,38 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 | [Baade](shadow/baade.md) | Done | — | — | — |
 | [Basilisk](shadow/basilisk.md) | Done | Done | — | — |
 | [Betty](shadow/betty.md) | Done | Done | — | — |
-| [Bleecker](shadow/bleecker.md) | Done | — | — | — |
 | [Blood Blade](shadow/blood-blade.md) | Done | — | — | — |
 | [Corpsedemon](shadow/corpsedemon.md) | Done | Done | — | — |
 | [Dominator](shadow/dominator.md) | Done | — | — | — |
 | [Eloise](shadow/eloise.md) | Done | Done | — | — |
-| [Emily](shadow/emily.md) | Done | — | — | — |
 | [Field](shadow/field.md) | Done | — | — | — |
-| [Flame Strike](shadow/flame-strike.md) | Done | Done | — | — |
 | [Gustin](shadow/gustin.md) | Done | Done | — | — |
-| [Honor Guard](shadow/honor-guard.md) | Done | — | — | — |
 | [Horus](shadow/horus.md) | Done | Done | — | — |
-| [Iceblink](shadow/iceblink.md) | Done | — | — | — |
 | [Ithaqua](shadow/ithaqua.md) | Done | Done | — | — |
 | [Jahra](shadow/jahra.md) | Done | Done | — | — |
 | [Kamath](shadow/kamath.md) | Done | Done | — | — |
 | [Kharma](shadow/kharma.md) | Done | — | — | — |
 | [Lethia](shadow/lethia.md) | Done | Done | — | — |
 | [Lutz](shadow/lutz.md) | Done | — | — | — |
-| [Miki](shadow/miki.md) | Done | — | — | — |
-| [Mirage](shadow/mirage.md) | Done | — | — | — |
 | [Norton Haig](shadow/norton-haig.md) | Done | Done | — | — |
-| [OD-01](shadow/od-01.md) | Done | — | — | — |
 | [Onkirimaru](shadow/onkirimaru.md) | Done | Done | — | — |
-| [Ormus](shadow/ormus.md) | Done | — | — | — |
 | [Tix](shadow/tix.md) | Done | Done | — | — |
 | [Walter](shadow/walter.md) | Done | — | — | — |
 
-**Summary (2026-12-19):** Shadow Base 32/32 · VI 16/32 (Annabelle, Azrael, Basilisk, Betty, Corpsedemon, Eloise, Flame Strike, Gustin, Horus, Ithaqua, Jahra, Kamath, Lethia, Norton Haig, Onkirimaru, Tix) · ToO 0 · DT 0
+**Summary (2026-12-19):** Shadow Base 23/23 · VI 15/23 (Annabelle, Azrael, Basilisk, Betty, Corpsedemon, Eloise, Gustin, Horus, Ithaqua, Jahra, Kamath, Lethia, Norton Haig, Onkirimaru, Tix) · ToO 0 · DT 0
+
+### Fortress
+
+| Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|
+| [Bleecker](fortress/bleecker.md) | Done | — | — | — |
+| [Emily](fortress/emily.md) | Done | — | — | — |
+| [Flame Strike](fortress/flame-strike.md) | Done | Done | — | — |
+| [Honor Guard](fortress/honor-guard.md) | Done | — | — | — |
+| [Iceblink](fortress/iceblink.md) | Done | — | — | — |
+| [Miki](fortress/miki.md) | Done | — | — | — |
+| [Mirage](fortress/mirage.md) | Done | — | — | — |
+| [OD-01](fortress/od-01.md) | Done | — | — | — |
+| [Ormus](fortress/ormus.md) | Done | — | — | — |
+
+**Summary (2026-12-19):** Fortress Base 9/9 · VI 1/9 (Flame Strike) · ToO 0 · DT 0
