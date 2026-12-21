@@ -5,4 +5,6 @@ One file per mode, copied from [_TEMPLATE.md](_TEMPLATE.md). Examples: Campaign,
 ## Index
 | Mode | File | Last updated |
 |---|---|---|
-| | | |
+| Boss fights | [boss.md](boss.md) | 2026-12-21 |
+| PvE waves | [pve-waves.md](pve-waves.md) | 2026-12-21 |
+| PvP | [pvp.md](pvp.md) | 2026-12-21 |

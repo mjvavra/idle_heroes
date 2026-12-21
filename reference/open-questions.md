@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 ---
 
 # Open Questions
@@ -52,6 +52,10 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q81 | 2026-12-19 | Herocaps / data | **Herocaps script accidentally switched to Fortress faction at hero16.** Positions 16–24 in the latest herocaps batch are Fortress heroes (Flame Strike, Emily, Ormus, OD-01, Miki, Honor Guard, Iceblink, Bleecker, Mirage), confirmed by user 2026-12-19. Shadow heroes at grid positions 16–23 (Blood Blade, Aidan, Baade, Lutz, Dominator, Walter, Field, Kharma) were not captured in this batch. **Investigate why the herocaps script switched factions, and re-run with Shadow locked to capture the missing heroes' VI.** | herocaps batch 2026-12-19; user confirmed Fortress faction icon |
 | Q82 | 2026-12-19 | Fortress Sigmund skill text | **Searing Flame damage multiplier is inconsistent within Sigmund's own skill text.** The Active skill (Flame Bombardment) defines Searing Flame as "each layer increasing self (300% of Attack) damage", but Passive 3 (Burning Counterattack) and its VI version both define it as "(200% of Attack) damage". The VI Active version also shows 300%. **Is this intentional (different tiers of Searing Flame triggered by different skills) or a game text error?** | `heroes/fortress/sigmund.md` |
 | Q83 | 2026-12-19 | Fortress Xia VI skill text | **Aggression damage multiplier is inconsistent between Xia's two VI passive popups.** VI Reverse Damage (VI skill2) defines Aggression as "(800% of Attack) damage per layer", while VI Shadow Pursuit (VI skill3) defines it as "(600% of Attack) damage per layer". The Bleed extra damage (440%) matches in both. Base versions both show 238%. **Which value is correct for VI-enhanced Aggression, or do the two skills trigger different variants?** | `heroes/fortress/xia.md` |
+| Q84 | 2026-12-21 | PvP mechanics | **Turn order and Energy rules in PvP.** Highest Speed acts first — but how are ties broken? How fast does Energy regenerate each round? Does any passive or CL effect change the base Energy gain rate globally? These are needed to know when the first active skill fires. | `game-modes/pvp.md` |
+| Q85 | 2026-12-21 | Boss immunities | **Which effects do bosses resist?** Confirmed: some bosses cannot be Feared **(repo: Aspen)**; Soul Bewitchment (Lethia) also doesn't work on bosses. Unknown: Stun, Freeze, Petrify, Silence, Dazzle, Twine, Attribute Reductions, DoTs, anti-heal, Energy reduction. The boss immunity list in `game-modes/boss.md` has TODO cells for all of these. | `game-modes/boss.md` |
+| Q86 | 2026-12-21 | PvP and boss mode list | **Which PvP and boss modes exist and what are their rules?** Snippets mention Inter-Dimensional Arena, Trial of the Champion, Team-Up Arena, and Guild Boss, but the round count, scoring, reset schedule, and mode-specific rules have not been captured. | `game-modes/pvp.md`, `game-modes/boss.md` |
+| Q87 | 2026-12-21 | PvE wave mechanics | **Wave structure and Energy carry-over in Campaign and Tower of Oblivion.** Do heroes carry their HP and Energy between waves within a stage, or does Energy reset at each new wave? The answer determines whether Energy regen heroes (Yorhm Tum, Vulcan) or pure burst heroes are better in wave modes. | `game-modes/pve-waves.md` |
 
 ## Answered
 
