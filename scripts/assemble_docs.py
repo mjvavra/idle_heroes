@@ -38,4 +38,8 @@ for page in OUT.rglob("*.md"):
     text = text.replace("(_TEMPLATE.md)", f"({REPO}/blob/main/{folder}/_TEMPLATE.md)")
     page.write_text(text, encoding="utf-8")
 
+# Copy Google Search Console verification file to site root so Google can verify ownership.
+for html in ROOT.glob("google*.html"):
+    shutil.copy(html, OUT / html.name)
+
 print(f"Assembled site source in {OUT}")

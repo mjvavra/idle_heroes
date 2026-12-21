@@ -201,6 +201,8 @@ When self has 12 layers of **Transition Power**, consumes all of them to deal (1
 |---|---|
 | 1 | Additionally increases self All Damage Dealt by 15% for 2 rounds. |
 | 2 | Additionally grants self 15% **Control Immunity Offset** for 2 rounds. |
+
+*Analysis (unverified, Gemini 2026-12-15, Q46):* CI Offset subtracts from the enemy's Control Immunity and only affects control effects (e.g. Freeze), not attribute debuffs or marks like Data Destruction. It is not Control Precision.
 | 3 | Additionally increases self Speed by 100 for 2 rounds. |
 
 ### Spiritual Pivot: Moon Abyss (D6 Nirvana)
@@ -229,7 +231,7 @@ Web tier (**unverified**): S, no mode given. Source: PocketGamer tier list (http
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with** (**unverified**, from skill text): debuffers that add different debuff types so her bonus scales: [Holmes Young](holmes-young.md), [Gaggie](gaggie.md), [Luna](luna.md), [Umbrion](umbrion.md), [Basilisk](basilisk.md) and [Norton Haig](norton-haig.md). [Vespera](vespera.md) adds a 5-stat debuff package on the strongest enemy. The roster summary says to skip other DPS next to her.
+- **Pairs well with** (**unverified**, from skill text): debuffers that add different debuff types so her bonus scales: [Holmes Young](holmes-young.md), [Gaggie](gaggie.md), [Luna](luna.md), [Umbrion](umbrion.md), [Basilisk](basilisk.md) and [Norton Haig](norton-haig.md). [Vespera](vespera.md) adds a 5-stat debuff package on the strongest enemy. The roster summary says to skip other DPS next to her. See [debuff types by hero](../../reference/debuff-types.md) to compare which types overlap.
 - **Countered by** (**unverified**, inferred): teams with few buffs and few debuff types (nothing for Authority Manipulation to convert, low unique-type count), and teams that kill her quickly. Her death passive Wipe Out still debuffs enemies.
 - **Counters** (**unverified**, inferred): buff-reliant teams, since Authority Manipulation converts a random buff into a reduction and Curse of Decay offsets buff layers.
 

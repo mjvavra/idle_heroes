@@ -55,7 +55,7 @@ last_updated: 2026-12-10
 ## DPS
 
 ### Infinite Era - Alikita — DT D6 — [page](../heroes/transcendence/alikita.md)
-**Active:** AoE ×2 to all enemies; then extra damage per **unique debuff type** on each target (600% per type at ToO base — stacks of the same debuff type count as only 1). Confirmed: MKXJump YouTube, 2026-12-10.
+**Active:** AoE ×2 to all enemies; then extra damage per **unique debuff type** on each target (600% per type at ToO base — stacks of the same debuff type count as only 1). Confirmed: MKXJump YouTube, 2026-12-10. See [debuff-types.md](debuff-types.md) for which heroes apply which debuff types.
 **Passives:** Basic attack applies random Attribute Reductions (Data Destruction); each round steals Attribute Reductions from 2–3 allies and converts them to buffs (Structure Inversion); on death inflicts Authority Manipulation + Curse of Decay on all enemies.
 **CL:** 35% per ally action → Authority Manipulation (convert 1 Buff to Reduction) on 1 random enemy; 35% per enemy action → Structure Inversion on 1 random ally (+10% AllDmg to Attribute Reduction enemies 2r).
 **TS:** 12 TP → Data Destruction ×3 on all enemies + 1500% per debuff; on death triggers again for free.

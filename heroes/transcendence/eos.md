@@ -197,6 +197,7 @@ Single-tier (≥2 TP per trigger, up to 3×). Changes the Transition Skill to: A
 ---
 
 ## How they work (analysis, unverified in play)
+- **Level cap (Q75):** LV 390 on the player's copy (ToO IV). Level cap appears to be 350 + 10 per ToO level, max 400 at ToO V; Quick Ascend needs the target's full resources in the bag (Q75, unverified, Gemini 2026-12-15).
 - **The first active skill sets up Everlasting Sun**, and later ones add fixed damage to all enemies.
 - **Everlasting Sun is lost when Eos dies**, but Engulfing Sun replaces it with Energy-based damage each round.
 - **Deaths on either side help Eos**, with damage and Energy from enemy deaths and defenses from ally deaths.

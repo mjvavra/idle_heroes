@@ -2,7 +2,7 @@
 name: Destiny Transition
 type: system
 patch: community data 2026-11-30 (AkuDemon v1.2 via Reddit); no in-game screenshots yet
-last_updated: 2026-12-08
+last_updated: 2026-12-15
 sources: hekym.github.io/ih-tool (web); reddit.com/r/IdleHeroes/comments/15yw4fm (AkuDemon v1.2, shared by player as screenshot 2026-11-30)
 ---
 
@@ -51,6 +51,8 @@ Each rank has two costs:
 | D6 | **Nirvana** | unlock | 15 | 1,250,000 | — | — |
 | D6 | **Nirvana** | 1→100 | — | — | 619,300 | 2,578,950 |
 | **Σ D6 max (total)** | | | **60** | **5,030,000** | **2,400,536** | **10,000,490** |
+
+Re-checked 2026-12-15 against an image of the AkuDemon v1.2 spreadsheet that the player attached to issue #9. Every unlock cost, leveling cost, Σ row, the Aurora Gem Shard rate and the farming drops match the table above. It is a community spreadsheet, not an in-game screen, so the costs are still **unverified** against the game.
 
 ## Farming resources
 
