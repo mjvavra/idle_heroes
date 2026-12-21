@@ -56,6 +56,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q85 | 2026-12-21 | Boss immunities | **Which effects do bosses resist?** Confirmed: some bosses cannot be Feared **(repo: Aspen)**; Soul Bewitchment (Lethia) also doesn't work on bosses. Unknown: Stun, Freeze, Petrify, Silence, Dazzle, Twine, Attribute Reductions, DoTs, anti-heal, Energy reduction. The boss immunity list in `game-modes/boss.md` has TODO cells for all of these. | `game-modes/boss.md` |
 | Q86 | 2026-12-21 | PvP and boss mode list | **Which PvP and boss modes exist and what are their rules?** Snippets mention Inter-Dimensional Arena, Trial of the Champion, Team-Up Arena, and Guild Boss, but the round count, scoring, reset schedule, and mode-specific rules have not been captured. | `game-modes/pvp.md`, `game-modes/boss.md` |
 | Q87 | 2026-12-21 | PvE wave mechanics | **Wave structure and Energy carry-over in Campaign and Tower of Oblivion.** Do heroes carry their HP and Energy between waves within a stage, or does Energy reset at each new wave? The answer determines whether Energy regen heroes (Yorhm Tum, Vulcan) or pure burst heroes are better in wave modes. | `game-modes/pve-waves.md` |
+| Q88 | 2026-12-21 | Account / artifacts | Which **artifacts** does the player own and which are equipped on Alikita and the rest of the team? The repo has no artifact pages or roster data, so `strategies/alikita-primary.md` can't recommend an artifact yet. | Issue #8, Alikita primary team draft |
 
 ## Answered
 
