@@ -208,8 +208,8 @@ Changes the Transition Skill to: At the beginning of each round, if self has 6 o
 | Mode | Rating | Notes |
 |---|---|---|
 | PvP | TODO | Draining Energy and weakening the carry looks strong |
-| Boss fights | TODO | |
-| PvE waves | TODO | |
+| Boss fights | TODO | Rating needs real results. Mode notes: [boss](../../game-modes/boss.md) |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

@@ -238,9 +238,9 @@ Changes the Transition Skill to: At the end of each round, if self has 6 or more
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | |
+| PvP | TODO | Rating needs real results. Mode notes: [pvp](../../game-modes/pvp.md) |
 | Boss fights | TODO | Divine Retribution ignores damage reduction |
-| PvE waves | TODO | |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

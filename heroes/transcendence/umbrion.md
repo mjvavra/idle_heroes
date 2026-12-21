@@ -255,8 +255,8 @@ Changes the Transition Skill to: When self has 12 layers of **Transition Power**
 | Mode | Rating | Notes |
 |---|---|
 | PvP | TODO | Depends on enemy Mages and Priests |
-| Boss fights | TODO | |
-| PvE waves | TODO | |
+| Boss fights | TODO | Rating needs real results. Mode notes: [boss](../../game-modes/boss.md) |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

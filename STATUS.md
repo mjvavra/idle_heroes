@@ -7,6 +7,7 @@ _Last updated: 2026-12-19 (Fortress hero expanded — herocaps batch 2 fully pro
 
 ## Now
 - Nothing in progress.
+- 2026-12-21 (issue #7): added `game-modes/pvp.md`, `boss.md`, `pve-waves.md` (mostly unverified; web search found little). Boss immunity table: only Fear (some Bosses) confirmed. Hero `Best game modes` rows now link to the mode pages; ratings still TODO. New Q84–Q87.
 - 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
 
 ## Done (this session)

@@ -220,7 +220,9 @@ Note: The Moon Abyss **Data Destruction** differs from both the base 10★ versi
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| | | |
+| PvP | TODO | Rating needs real results. Mode notes: [pvp](../../game-modes/pvp.md) |
+| Boss fights | TODO | Her scaling counts unique debuff types, so a boss that resists some types lowers it. See the [boss immunity table](../../game-modes/boss.md) (unverified) |
+| PvE waves | TODO | AoE active suits waves. Mode notes: [pve-waves](../../game-modes/pve-waves.md). Unverified |
 
 ## Build
 - **Artifact:** TODO

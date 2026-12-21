@@ -195,9 +195,9 @@ Single-tier. Changes the Transition Skill to: At the end of each round, if self 
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | |
+| PvP | TODO | Rating needs real results. Mode notes: [pvp](../../game-modes/pvp.md) |
 | Boss fights | TODO | Chained Dreamland is invalid on Bosses |
-| PvE waves | TODO | |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

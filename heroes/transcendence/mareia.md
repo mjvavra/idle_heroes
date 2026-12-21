@@ -221,9 +221,9 @@ Changes the Transition Skill to: When self has 6 layers of **Transition Power**,
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|
-| PvP | TODO | |
+| PvP | TODO | Rating needs real results. Mode notes: [pvp](../../game-modes/pvp.md) |
 | Boss fights | TODO | Stain · Flash still works on bosses that can't be controlled |
-| PvE waves | TODO | |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

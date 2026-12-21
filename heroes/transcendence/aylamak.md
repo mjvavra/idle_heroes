@@ -228,9 +228,9 @@ Changes the Transition Skill to: At the end of each round, for every 3 layers of
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | |
-| Boss fights | TODO | |
-| PvE waves | TODO | |
+| PvP | TODO | Rating needs real results. Mode notes: [pvp](../../game-modes/pvp.md) |
+| Boss fights | TODO | Rating needs real results. Mode notes: [boss](../../game-modes/boss.md) |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

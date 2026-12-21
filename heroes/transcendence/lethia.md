@@ -204,9 +204,9 @@ Changes the Transition Skill to: When an ally with **Crimson Soul Pact** takes d
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|
-| PvP (Arena etc.) | TODO | Anti-heal and Soul Bewitchment look strong here |
-| Guild Boss / boss fights | TODO | Soul Bewitchment doesn't work on bosses, and the poison is capped at 1500% of her Attack |
-| PvE waves | TODO | |
+| PvP (Arena etc.) | TODO | See [pvp](../../game-modes/pvp.md). Anti-heal and Soul Bewitchment look strong here |
+| Guild Boss / boss fights | TODO | See [boss](../../game-modes/boss.md). Soul Bewitchment doesn't work on bosses, and the poison is capped at 1500% of her Attack |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO

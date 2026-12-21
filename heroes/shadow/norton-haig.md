@@ -75,9 +75,9 @@ Active Skill: Deals (600% of Attack) damage to all enemies. For every 1 layer of
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | |
-| Boss fights | TODO | |
-| PvE waves | TODO | |
+| PvP | TODO | Rating needs real results. Mode notes: [pvp](../../game-modes/pvp.md) |
+| Boss fights | TODO | Rating needs real results. Mode notes: [boss](../../game-modes/boss.md) |
+| PvE waves | TODO | Rating needs real results. Mode notes: [pve-waves](../../game-modes/pve-waves.md) |
 
 ## Build
 - **Artifact:** TODO
