@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 ---
 
 # Open Questions
@@ -52,6 +52,7 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q81 | 2026-12-19 | Herocaps / data | **Herocaps script accidentally switched to Fortress faction at hero16.** Positions 16–24 in the latest herocaps batch are Fortress heroes (Flame Strike, Emily, Ormus, OD-01, Miki, Honor Guard, Iceblink, Bleecker, Mirage), confirmed by user 2026-12-19. Shadow heroes at grid positions 16–23 (Blood Blade, Aidan, Baade, Lutz, Dominator, Walter, Field, Kharma) were not captured in this batch. **Investigate why the herocaps script switched factions, and re-run with Shadow locked to capture the missing heroes' VI.** | herocaps batch 2026-12-19; user confirmed Fortress faction icon |
 | Q82 | 2026-12-19 | Fortress Sigmund skill text | **Searing Flame damage multiplier is inconsistent within Sigmund's own skill text.** The Active skill (Flame Bombardment) defines Searing Flame as "each layer increasing self (300% of Attack) damage", but Passive 3 (Burning Counterattack) and its VI version both define it as "(200% of Attack) damage". The VI Active version also shows 300%. **Is this intentional (different tiers of Searing Flame triggered by different skills) or a game text error?** | `heroes/fortress/sigmund.md` |
 | Q83 | 2026-12-19 | Fortress Xia VI skill text | **Aggression damage multiplier is inconsistent between Xia's two VI passive popups.** VI Reverse Damage (VI skill2) defines Aggression as "(800% of Attack) damage per layer", while VI Shadow Pursuit (VI skill3) defines it as "(600% of Attack) damage per layer". The Bleed extra damage (440%) matches in both. Base versions both show 238%. **Which value is correct for VI-enhanced Aggression, or do the two skills trigger different variants?** | `heroes/fortress/xia.md` |
+| Q84 | 2026-12-21 | Account / artifacts | Which **artifacts** does the player own and which are equipped on Alikita and the rest of the team? The repo has no artifact pages or roster data, so `strategies/alikita-primary.md` can't recommend an artifact yet. | Issue #8, Alikita primary team draft |
 
 ## Answered
 

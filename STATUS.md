@@ -6,7 +6,8 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-12-19 (Fortress hero expanded — herocaps batch 2 fully processed)_
 
 ## Now
-- Nothing in progress.
+- 2026-12-21 (issue #8): drafted `strategies/alikita-primary.md` (unverified proposal from the roster; player still to decide heroes, Core Liberation, pivots, artifact). Added Q84 (owned artifacts). `pvp-offense.md` / `pvp-defense.md` and decisions-log entries wait for the player's choices.
+- Nothing else in progress.
 - 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
 
 ## Done (this session)
