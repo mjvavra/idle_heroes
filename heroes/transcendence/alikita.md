@@ -5,7 +5,7 @@ class: Mage
 role: AoE damage / Attribute Reduction / buff conversion (based on skill text)
 type: DPS
 patch: in-game skill text, captured 2026-11-29; Void Imprint skills 2026-11-29; Tree of Origin skills 2026-11-30; Destiny Transition D6 Nirvana 2026-12-06; Core Liberation captured 2026-12-09
-last_updated: 2026-12-09
+last_updated: 2026-12-14
 sources: in-game screenshots (personal)
 ---
 
@@ -220,17 +220,20 @@ Note: The Moon Abyss **Data Destruction** differs from both the base 10★ versi
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| | | |
+| PvP | A | **Unverified, from skill text.** AoE twice on all enemies, then extra damage per unique debuff type; Authority Manipulation turns enemy buffs into reductions. Open question Q13 is answered (unique types only), so debuff-poor enemy teams cap her damage. |
+| Boss fights | A | **Unverified, from skill text.** Single-target scaling is limited because the bonus counts unique debuff types, not stacks. Needs teammates that put many different debuffs on the boss. |
+| PvE waves | S | **Unverified, from skill text.** Hits all enemies every active and basic attack (Collapse Befalling), and applies random Attribute Reductions with Data Destruction. Strong for clearing groups. |
+
+Web tier (**unverified**): S, no mode given. Source: PocketGamer tier list (https://www.pocketgamer.com/idle-heroes/tier-list, v1.39.3, page dated 2026-12-02, fetched 2026-12-14).
 
 ## Build
-- **Artifact:** TODO
-- **Gear / stones:** TODO
+- **Artifact / gear / stones:** TODO, needs screenshots of your artifact and gear screens (not available in agent runs)
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** TODO, possibly heroes that apply many debuffs. See [debuff types by hero](../../reference/debuff-types.md) to compare which types overlap.
-- **Countered by:** TODO
-- **Counters:** TODO, possibly teams that rely on Attribute Buffs
+- **Pairs well with** (**unverified**, from skill text): debuffers that add different debuff types so her bonus scales: [Holmes Young](holmes-young.md), [Gaggie](gaggie.md), [Luna](luna.md), [Umbrion](umbrion.md), [Basilisk](basilisk.md) and [Norton Haig](norton-haig.md). [Vespera](vespera.md) adds a 5-stat debuff package on the strongest enemy. The roster summary says to skip other DPS next to her. See [debuff types by hero](../../reference/debuff-types.md) to compare which types overlap.
+- **Countered by** (**unverified**, inferred): teams with few buffs and few debuff types (nothing for Authority Manipulation to convert, low unique-type count), and teams that kill her quickly. Her death passive Wipe Out still debuffs enemies.
+- **Counters** (**unverified**, inferred): buff-reliant teams, since Authority Manipulation converts a random buff into a reduction and Curse of Decay offsets buff layers.
 
 ## Investment priority
-TODO
+**Unverified recommendation.** She is your highest-power hero (4,669M, rank A, DT stage) and the roster summary names her as the primary DPS to build around, so keep investing. Her value depends on teammates adding different debuff types, so build those support slots before pushing her further.

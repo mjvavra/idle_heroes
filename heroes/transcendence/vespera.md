@@ -5,7 +5,7 @@ class: Priest
 role: Debuffer / ally buffer / damage reduction (based on skill text)
 type: Debuffer / Support
 patch: in-game skill text, captured 2026-11-24; Void Imprint skills 2026-12-06; Tree of Origin skills 2026-12-06; Destiny Transition D6 Nirvana 2026-12-06; Moon Abyss completed 2026-12-09
-last_updated: 2026-12-09
+last_updated: 2026-12-14
 sources: in-game screenshots (personal)
 ---
 
@@ -207,19 +207,20 @@ Changes the Transition Skill to: At the beginning of each round, if self has 6 o
 ## Best game modes
 | Mode | Rating | Notes |
 |---|---|---|
-| PvP | TODO | Draining Energy and weakening the carry looks strong |
-| Boss fights | TODO | |
-| PvE waves | TODO | |
+| PvP | A | **Unverified, from skill text.** Lethal Incense cuts the strongest enemy's damage, Attack, Armor, Damage Reduction, Control Immunity and Speed, and drains 40 Energy or deals Max HP damage when it ends. Fits the PvP focus on disrupting active skills. |
+| Boss fights | B | **Unverified, from skill text.** The Energy drain likely does little against bosses; the Stygian Mark ally buffs and 6% Max HP hits on Incensed targets still help. |
+| PvE waves | B | **Unverified, from skill text.** Team buffs are wide, but the debuffs concentrate on one enemy. |
+
+Web tier (**unverified**): the source lists her in both S and B with no explanation; that page also lists her as a Mage, while the game screenshots here show Priest. Source: PocketGamer tier list (https://www.pocketgamer.com/idle-heroes/tier-list, v1.39.3, page dated 2026-12-02, fetched 2026-12-14).
 
 ## Build
-- **Artifact:** TODO
-- **Gear / stones:** TODO
+- **Artifact / gear / stones:** TODO, needs screenshots of your artifact and gear screens (not available in agent runs)
 - **Your copy's level, tier and stats:** see the [roster](../../account/roster.md) (compare with the reference stats above)
 
 ## Synergies & counters
-- **Pairs well with:** TODO, likely a single high-Attack carry who keeps the Stygian Mark
-- **Countered by:** TODO
-- **Counters:** TODO, likely teams that depend on one damage dealer's active skill
+- **Pairs well with** (**unverified**, from skill text): one high-Attack carry that keeps the Stygian Mark, such as [Alikita](alikita.md) or [Natalia](natalia.md); [Sun Wukong](sun-wukong.md) or [Melissa](melissa.md) for a sturdier front line.
+- **Countered by** (**unverified**, inferred): cleanse or dispel (removes Lethal Incense), and teams with several equal carries so removing one's damage matters less.
+- **Counters** (**unverified**, inferred): teams that depend on one damage dealer's active skill.
 
 ## Investment priority
-TODO
+**Unverified recommendation.** Mid priority: she is at DT stage and mostly supports a carry. Invest after your main DPS, and note the sources disagree on her tier (S vs B).
