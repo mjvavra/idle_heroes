@@ -3,13 +3,14 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-19 (Shadow hero expanded — herocaps batch 2)_
+_Last updated: 2026-12-19 (Fortress hero expanded — herocaps batch 2 fully processed)_
 
 ## Now
 - Nothing in progress.
 - 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
 
 ## Done (this session)
+- Fortress herocaps batch 2 (2026-12-19): Added 14 new Fortress hero pages — **Aylamak** (Warrior), **Fiona** (Priest), **Finn** (Assassin), **Holmes Young** (Mage), **Inosuke** (Ranger), **Luna** (Assassin), **Madeleine** (Priest), **Penny** (Ranger), **Saja** (Assassin), **Sherlock** (Mage), **Sigmund** (Warrior), **UniMax-3000** (Warrior), **Valentino** (Mage), **Xia** (Assassin) — from herocaps heroes 2–15. Each page includes full base skill text and all 4 Void Imprint enhanced skills. Tracker updated: Fortress Base 23/23 · VI 15/23. Added Q82 (Sigmund Searing Flame 300% vs 200% inconsistency) and Q83 (Xia VI Aggression 800% vs 600% inconsistency).
 - Fortress heroes (herocaps batch — 2026-12-19): Herocaps script accidentally navigated to Fortress faction at position 16, capturing 9 Fortress heroes: **Flame Strike** (Mage), **Emily** (Priest), **Ormus** (Priest), **OD-01** (Mage), **Miki** (Ranger), **Honor Guard** (Warrior), **Iceblink** (Ranger), **Bleecker** (Mage), **Mirage** (Assassin). Faction confirmed by user (Fortress icon). Created pages in `heroes/fortress/`. Flame Strike VI fully captured. Fortress tracker: Base 9/9 · VI 1/9. Q80 updated (Shadow VI still missing for heroes 16–23). Q81 added (script switched faction — investigate why).
 - Shadow heroes (herocaps batch 1 — 2026-12-19): Added 21 new hero pages (Aidan, Annabelle, Azrael, Baade, Betty, Blood Blade, Corpsedemon, Dominator, Eloise, Field, Gustin, Horus, Ithaqua, Jahra, Kamath, Kharma, Lutz, Norton Haig, Onkirimaru, Tix, Walter). With previously-added Lethia and Basilisk, 23 Shadow heroes documented. Base + VI complete for heroes 1–15. Added Q79 (DT/ToO screenshots wrong hero) and Q80 (VI failed for heroes 16-23, since updated).
 - Transcendence tracker: Jahra VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced; all ToO CL popups captured; all sublimations; Core of Origin (Core Liberation: ally active → 25%/30% chance to restore 30/60 Energy + 15% Petrify–Rock Lock random enemy; ally basic → 300% HP restore + 15% Freeze–Cold Chill random enemy); all 6 pivots including Moon Abyss. Single-tier Moon Abyss (TP=12 → 1500% all enemies + CI -20% 1r + 30% PRK ≥50% HP / 30% FCC ≤50% HP for 3r). No new open questions. VI 35/38 · ToO 35/38 · DT 35 full.
@@ -22,8 +23,9 @@ _Last updated: 2026-12-19 (Shadow hero expanded — herocaps batch 2)_
 ## Next
 - **Q80/Q81: Recapture Shadow VI for heroes 16–23** (Blood Blade, Aidan, Baade, Lutz, Dominator, Walter, Field, Kharma) — herocaps switched to Fortress at position 16; re-run with Shadow faction locked.
 - **Q79: Shadow ToO/DT** — confirm whether Shadow heroes have ToO/DT layers and capture if so.
-- **Fortress VI remaining** — 8 of 9 Fortress heroes have VI uncaptured; recapture when possible.
-- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Transcendence: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Shadow: Base 23/23 · VI 15/23. Fortress: Base 9/9 · VI 1/9.
+- **Fortress VI remaining** — 8 of 23 Fortress heroes have VI uncaptured (Bleecker, Emily, Honor Guard, Iceblink, Miki, Mirage, OD-01, Ormus); recapture when possible.
+- **Q82/Q83: Sigmund Searing Flame and Xia Aggression inconsistencies** — verify in-game whether these are intentional tiered variants or game text errors.
+- **Upgrade layer documentation (ongoing):** Send screenshots to fill VI / ToO / DT columns in `heroes/tracker.md`. Transcendence: Base 38/38 · VI 35/38 · ToO 35/38 · DT 38/38. Shadow: Base 23/23 · VI 15/23. Fortress: Base 23/23 · VI 15/23.
 - **3 Transcendence heroes remaining for VI/ToO:** Asmodel, Halora, Xia — send VI/ToO screenshots + TP threshold + Glowed Glory → Moon Abyss pivots.
 - **Aspen ToO gap:** Soul Shiver CL Demon King's Might values not captured (CL popup cut off); recapture the Soul Shiver in-tree popup to get DKM extra % and steal % at CL. Also resolve Q68 (Core Liberation trigger condition).
 - **Eos Eternal Sun ToO CL popup not captured** — send a screenshot of the in-tree Eternal Sun popup to fill the CL column.
