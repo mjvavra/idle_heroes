@@ -6,7 +6,7 @@ Update at the end of every work session: move finished items to **Done**, set **
 _Last updated: 2026-12-19 (Fortress hero expanded — herocaps batch 2 fully processed)_
 
 ## Now
-- 2026-12-21 (issue #8): drafted `strategies/alikita-primary.md` (unverified proposal from the roster; player still to decide heroes, Core Liberation, pivots, artifact). Added Q84 (owned artifacts). `pvp-offense.md` / `pvp-defense.md` and decisions-log entries wait for the player's choices.
+- 2026-12-21 (issue #8): drafted `strategies/alikita-primary.md` (unverified proposal from the roster; player still to decide heroes, Core Liberation, pivots, artifact). Added Q88 (owned artifacts). `pvp-offense.md` / `pvp-defense.md` and decisions-log entries wait for the player's choices.
 - Nothing else in progress.
 - 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
 
@@ -22,6 +22,7 @@ _Last updated: 2026-12-19 (Fortress hero expanded — herocaps batch 2 fully pro
 - Freya: VI/ToO/DT D6 Nirvana — all 4 skills VI-enhanced, all sublimations, Core of Origin, all 6 pivots including Moon Abyss. New terms: Blossom Erosion (Moon Abyss dual-tier marker), Pistil Essence (Core of Origin buff). New questions: Q62 (Raging Growth CL unusual values), Q63 (Star Seeding CL HP%). Freya is 10th dual-tier Moon Abyss hero (≥3/≥18 TP, ties Vulcan).
 
 ## Next
+- **Hero TODO sections (issue #6):** Best game modes, Synergies & counters and Investment priority filled for Alikita, Natalia, Vespera, Lethia, Sun Wukong (unverified, from skill text plus PocketGamer tiers). **Build still TODO**: needs artifact/gear screenshots. Ratings need in-game validation.
 - **Q80/Q81: Recapture Shadow VI for heroes 16–23** (Blood Blade, Aidan, Baade, Lutz, Dominator, Walter, Field, Kharma) — herocaps switched to Fortress at position 16; re-run with Shadow faction locked.
 - **Q79: Shadow ToO/DT** — confirm whether Shadow heroes have ToO/DT layers and capture if so.
 - **Fortress VI remaining** — 8 of 23 Fortress heroes have VI uncaptured (Bleecker, Emily, Honor Guard, Iceblink, Miki, Mirage, OD-01, Ormus); recapture when possible.

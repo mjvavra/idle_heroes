@@ -67,7 +67,7 @@ Reasoning (unverified): TP sources are set so each hero fires their Transition S
 
 ## Artifact
 
-**TODO, no recommendation yet.** The repo has no artifact pages and the roster lists no artifacts for any hero. Claude can't recommend a specific artifact without inventing data. Open question Q84 asks which artifacts the player owns. Once known, fill this in. Likely criteria (analysis, unverified): something that helps Alikita cast earlier or hit harder, or that keeps the front line alive.
+**TODO, no recommendation yet.** The repo has no artifact pages and the roster lists no artifacts for any hero. Claude can't recommend a specific artifact without inventing data. Open question Q88 asks which artifacts the player owns. Once known, fill this in. Likely criteria (analysis, unverified): something that helps Alikita cast earlier or hit harder, or that keeps the front line alive.
 
 ## Mode suitability (analysis, unverified)
 
@@ -110,7 +110,7 @@ None yet. This team has not been tested.
 1. Confirm or change the six heroes.
 2. Core Liberation: Alikita's or Natalia's.
 3. Pivot choices, and the DT rank of each hero.
-4. Which artifacts you own (Q84).
+4. Which artifacts you own (Q88).
 5. Which mode matters most (PvP, Boss, or PvE), since that changes the Glowed Glory and Comet Hop picks.
 
 Related: [roster-summary](../reference/roster-summary.md), [debuff-types](../reference/debuff-types.md), [Destiny Transition](../systems/destiny-transition.md).
