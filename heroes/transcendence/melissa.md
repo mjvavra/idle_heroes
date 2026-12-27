@@ -174,7 +174,7 @@ When self has 6 or more layers of **Transition Power**, consumes 6 layers of the
 
 Cannot release when there is not enough Transition Power; effects can be triggered up to 1 time each round.
 
-**Bee Sugar-coat:** effect unknown — see Q45.
+**Bee Sugar-coat:** Skill effect. Increases the target's Control Immunity by 30%. Not stackable. Will be removed when the target loses Shield. *(Answered from Forest Melissa's base skill popup, 2026-12-27; see also Q45 in open-questions.md.)*
 
 ### Spiritual Pivot · Phantom Dawn (D1 Origin)
 Governs how **Transition Power** is generated. Pick one option.

@@ -124,3 +124,21 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [UniMax-3000](fortress/unimax-3000.md) | Fortress | Warrior: Taunt tank, back-line attacker, round-4 Rampage | 2026-12-19 |
 | [Valentino](fortress/valentino.md) | Fortress | Mage: multi-target Stun, ally-triggered Stun, Stun-immune | 2026-12-19 |
 | [Xia](fortress/xia.md) | Fortress | Assassin: Bleed + Aggression stacker, on-kill full heal, Block-reactive burst | 2026-12-19 |
+
+## Forest
+
+| Hero | Faction | Role | Last updated |
+|---|---|---|---|
+| [Elyvia](forest/elyvia.md) | Forest | Priest: Shrink controller, Fairy's Guard protector, Speed swapper | 2026-12-27 |
+| [Flora](forest/flora.md) | Forest | Ranger: bouncing Twine attacker, max-HP Poison DoT healer | 2026-12-27 |
+| [Freya](forest/freya.md) | Forest | Ranger: Primitive Bud III/IV planter, ally Shield empowerer | 2026-12-27 |
+| [Garuda](forest/garuda.md) | Forest | Warrior: Feather Blade damage-reduction stacker, ally-attack-empowered burst | 2026-12-27 |
+| [Geester](forest/geester.md) | Forest | Assassin: Poison and Burn DoT detonator, Dynamic Hypha debuffer | 2026-12-27 |
+| [Gloria](forest/gloria.md) | Forest | Mage: Magic Bubble bomb placer, Stun-chance AoE | 2026-12-27 |
+| [Mareia](forest/mareia.md) | Forest | Mage: Azure Wave Rule controller, Freeze chainer, AoE | 2026-12-27 |
+| [Melissa](forest/melissa.md) | Forest | Priest: Bee Sugar-coat control immunity buffer, Shield supporter | 2026-12-27 |
+| [Oberon](forest/oberon.md) | Forest | Mage: Seed/Twine chainer, Natural Manipulation heal-and-Poison reactor | 2026-12-27 |
+| [Rogan](forest/rogan.md) | Forest | Assassin: execute-range burst, ally Bloodthirsty buffer, Assassin team aura | 2026-12-27 |
+| [Sylvie](forest/sylvie.md) | Forest | Warrior: Momentum Accumulation block-and-burst tank | 2026-12-27 |
+| [Valkyrie](forest/valkyrie.md) | Forest | Ranger: Burn DoT attacker, Attack thief, controlled sustain | 2026-12-27 |
+| [Xiahou](forest/xiahou.md) | Forest | Warrior: Armor-shredding burst, Block-stacking team buffer | 2026-12-27 |

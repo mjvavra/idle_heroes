@@ -152,3 +152,23 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 | [Williams](abyss/williams.md) | Done | Done | — | — |
 
 **Summary (2026-12-26):** Abyss Base 15/15 · VI 14/15 (Skerei VI not captured — herocaps showed info page) · ToO 0 · DT 0
+
+### Forest
+
+| Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|
+| [Elyvia](forest/elyvia.md) | Done | Done | — | — |
+| [Flora](forest/flora.md) | Done | Done | — | — |
+| [Freya](forest/freya.md) | Done | Done | — | — |
+| [Garuda](forest/garuda.md) | Done | Done | — | — |
+| [Geester](forest/geester.md) | Done | Done | — | — |
+| [Gloria](forest/gloria.md) | Done | Done | — | — |
+| [Mareia](forest/mareia.md) | Done | Done | — | — |
+| [Melissa](forest/melissa.md) | Done | Done | — | — |
+| [Oberon](forest/oberon.md) | Done | Done | — | — |
+| [Rogan](forest/rogan.md) | Done | Done | — | — |
+| [Sylvie](forest/sylvie.md) | Done | Done | — | — |
+| [Valkyrie](forest/valkyrie.md) | Done | Done | — | — |
+| [Xiahou](forest/xiahou.md) | Done | Done | — | — |
+
+**Summary (2026-12-27):** Forest Base 13/13 · VI 13/13 · ToO — · DT —
