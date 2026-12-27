@@ -3,14 +3,19 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-19 (Fortress hero expanded — herocaps batch 2 fully processed)_
+_Last updated: 2026-12-27 (Dark heroes herocaps batch fully processed)_
 
 ## Now
-- 2026-12-21 (issue #8): drafted `strategies/alikita-primary.md` (unverified proposal from the roster; player still to decide heroes, Core Liberation, pivots, artifact). Added Q88 (owned artifacts). `pvp-offense.md` / `pvp-defense.md` and decisions-log entries wait for the player's choices.
-- Nothing else in progress.
-- 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
+- Nothing in progress.
 
 ## Done (this session)
+- Dark heroes herocaps batch (2026-12-27): Added 16 Dark faction hero pages (Alikita, Amen-Ra, Amuvor, Aspen, Carrie, Dark Arthindol, Das Moge, Drake, Elena, Mihm, Mockman, Patricia, Phorcys, Sleepless, Umbrion, Vespera). Base skills + Void Imprint skills for all 16. Umbrion also includes a Destiny Transition section (Nirvana lv.100). tracker.md updated: Dark Base 16/16 · VI 16/16 · ToO — · DT 1/16 Partial. Added Q100 (Umbrion Moon Abyss text cut off) and Q101 (Abyssal Omen mechanic in Dark Umbrion's DT). Pushed to main.
+- 2026-12-27: Forest heroes herocaps batch: Added 13 Forest hero pages with Base + VI. Leosvargen Transcendence ToO added (partial — Skills 2–4 sublimations missing). Added Q91–Q99.
+- 2026-12-26: Abyss heroes herocaps batch: Added 15 Abyss hero pages with Base + VI (Skerei VI missing).
+- 2026-12-21 (issue #8): drafted `strategies/alikita-primary.md` (unverified proposal from the roster; player still to decide heroes, Core Liberation, pivots, artifact). Added Q88 (owned artifacts). `pvp-offense.md` / `pvp-defense.md` and decisions-log entries wait for the player's choices.
+- 2026-12-14 (issue #5): added `reference/debuff-types.md` (debuff type ↔ hero tables, overlap notes), linked from Alikita and roster-summary. New Q78 (what counts as a debuff "type" for Alikita). Upgrade layers (VI/ToO/DT) were not re-read for extra debuffs.
+
+## Done (previous session)
 - Fortress herocaps batch 2 (2026-12-19): Added 14 new Fortress hero pages — **Aylamak** (Warrior), **Fiona** (Priest), **Finn** (Assassin), **Holmes Young** (Mage), **Inosuke** (Ranger), **Luna** (Assassin), **Madeleine** (Priest), **Penny** (Ranger), **Saja** (Assassin), **Sherlock** (Mage), **Sigmund** (Warrior), **UniMax-3000** (Warrior), **Valentino** (Mage), **Xia** (Assassin) — from herocaps heroes 2–15. Each page includes full base skill text and all 4 Void Imprint enhanced skills. Tracker updated: Fortress Base 23/23 · VI 15/23. Added Q82 (Sigmund Searing Flame 300% vs 200% inconsistency) and Q83 (Xia VI Aggression 800% vs 600% inconsistency).
 - Fortress heroes (herocaps batch — 2026-12-19): Herocaps script accidentally navigated to Fortress faction at position 16, capturing 9 Fortress heroes: **Flame Strike** (Mage), **Emily** (Priest), **Ormus** (Priest), **OD-01** (Mage), **Miki** (Ranger), **Honor Guard** (Warrior), **Iceblink** (Ranger), **Bleecker** (Mage), **Mirage** (Assassin). Faction confirmed by user (Fortress icon). Created pages in `heroes/fortress/`. Flame Strike VI fully captured. Fortress tracker: Base 9/9 · VI 1/9. Q80 updated (Shadow VI still missing for heroes 16–23). Q81 added (script switched faction — investigate why).
 - Shadow heroes (herocaps batch 1 — 2026-12-19): Added 21 new hero pages (Aidan, Annabelle, Azrael, Baade, Betty, Blood Blade, Corpsedemon, Dominator, Eloise, Field, Gustin, Horus, Ithaqua, Jahra, Kamath, Kharma, Lutz, Norton Haig, Onkirimaru, Tix, Walter). With previously-added Lethia and Basilisk, 23 Shadow heroes documented. Base + VI complete for heroes 1–15. Added Q79 (DT/ToO screenshots wrong hero) and Q80 (VI failed for heroes 16-23, since updated).
