@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-27
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19; 15 Abyss heroes Base+VI captured 2026-12-26 (Skerei VI missing — showed info page during capture)
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19; 15 Abyss heroes Base+VI captured 2026-12-26 (Skerei VI missing — showed info page during capture); 16 Dark heroes Base+VI captured 2026-12-27; Umbrion DT partial captured 2026-12-27
 ---
 
 # Hero documentation tracker
@@ -152,6 +152,29 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 | [Williams](abyss/williams.md) | Done | Done | — | — |
 
 **Summary (2026-12-26):** Abyss Base 15/15 · VI 14/15 (Skerei VI not captured — herocaps showed info page) · ToO 0 · DT 0
+
+### Dark
+
+| Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|
+| [Alikita](dark/alikita.md) | Done | Done | — | — |
+| [Amen-Ra](dark/amen-ra.md) | Done | Done | — | — |
+| [Amuvor](dark/amuvor.md) | Done | Done | — | — |
+| [Aspen](dark/aspen.md) | Done | Done | — | — |
+| [Carrie](dark/carrie.md) | Done | Done | — | — |
+| [Dark Arthindol](dark/dark-arthindol.md) | Done | Done | — | — |
+| [Das Moge](dark/das-moge.md) | Done | Done | — | — |
+| [Drake](dark/drake.md) | Done | Done | — | — |
+| [Elena](dark/elena.md) | Done | Done | — | — |
+| [Mihm](dark/mihm.md) | Done | Done | — | — |
+| [Mockman](dark/mockman.md) | Done | Done | — | — |
+| [Patricia](dark/patricia.md) | Done | Done | — | — |
+| [Phorcys](dark/phorcys.md) | Done | Done | — | — |
+| [Sleepless](dark/sleepless.md) | Done | Done | — | — |
+| [Umbrion](dark/umbrion.md) | Done | Done | — | Partial (Nirvana lv.100; Moon Abyss text cut off — Q100) |
+| [Vespera](dark/vespera.md) | Done | Done | — | — |
+
+**Summary (2026-12-27):** Dark Base 16/16 · VI 16/16 · ToO — · DT 1/16 Partial (Umbrion: Moon Abyss pivot cut off Q100; Abyssal Omen mechanic unclear Q101)
 
 ### Forest
 

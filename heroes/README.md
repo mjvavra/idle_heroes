@@ -125,6 +125,27 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Valentino](fortress/valentino.md) | Fortress | Mage: multi-target Stun, ally-triggered Stun, Stun-immune | 2026-12-19 |
 | [Xia](fortress/xia.md) | Fortress | Assassin: Bleed + Aggression stacker, on-kill full heal, Block-reactive burst | 2026-12-19 |
 
+## Dark
+
+| Hero | Faction | Role | Last updated |
+|---|---|---|---|
+| [Alikita](dark/alikita.md) | Dark | Mage: Data Destruction debuff stacker, attribute reducer, Data Augmentation team buffer | 2026-12-27 |
+| [Amen-Ra](dark/amen-ra.md) | Dark | Priest: Guardian Shadow team protector, Healing Curse anti-healer, ally-skill counter-attacker | 2026-12-27 |
+| [Amuvor](dark/amuvor.md) | Dark | Assassin: Priest specialist, Energy-drain burst, Petrify-immune DPS | 2026-12-27 |
+| [Aspen](dark/aspen.md) | Dark | Warrior: Horrify controller, HP-% finisher, Soul Shelter CI-and-DR stacker | 2026-12-27 |
+| [Carrie](dark/carrie.md) | Dark | Ranger: Energy thief, Devouring Mark detonator, on-death revive-and-haunt | 2026-12-27 |
+| [Dark Arthindol](dark/dark-arthindol.md) | Dark | Mage: Petrify spammer, HP-loss Skill Damage scaler, Energy regen | 2026-12-27 |
+| [Das Moge](dark/das-moge.md) | Dark | Ranger: AoE Bleed spreader, Skill Damage scaler, Ranger specialist | 2026-12-27 |
+| [Drake](dark/drake.md) | Dark | Assassin: Black Hole Mark detonator, Defense Down debuffer, lowest-HP target hunter | 2026-12-27 |
+| [Elena](dark/elena.md) | Dark | Priest: Shadow Demon possessor, heal-and-dodge sustainer, Energy-trigger debuffer | 2026-12-27 |
+| [Mihm](dark/mihm.md) | Dark | Mage: CI-immune tank, Energy drainer, death-trigger AoE | 2026-12-27 |
+| [Mockman](dark/mockman.md) | Dark | Warrior: Death Contract Taunt tank, Wrath of Shadow burst, position-reactive stacker | 2026-12-27 |
+| [Patricia](dark/patricia.md) | Dark | Ranger: Afterimage of Wings chase-attacker, Mystical Butterfly Shadow layer stacker, Crit Damage debuffer | 2026-12-27 |
+| [Phorcys](dark/phorcys.md) | Dark | Mage: Curse of Decay mark placer, Soul Corruption HP corruptor, buff-stripping attacker | 2026-12-27 |
+| [Sleepless](dark/sleepless.md) | Dark | Warrior: Round Mark tagger, Petrify spammer, guaranteed death-triggered revive | 2026-12-27 |
+| [Umbrion](dark/umbrion.md) | Dark | Assassin: anti-Priest/Mage specialist, Night Erosion debuffer, Silence back-line attacker | 2026-12-27 |
+| [Vespera](dark/vespera.md) | Dark | Priest: Heart Corrosion energy-trigger debuffer, Mesmerize damage-redirector, Petrify controller | 2026-12-27 |
+
 ## Forest
 
 | Hero | Faction | Role | Last updated |
