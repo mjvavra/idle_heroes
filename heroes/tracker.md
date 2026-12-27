@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
-last_updated: 2026-12-19
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19
+last_updated: 2026-12-26
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19; 15 Abyss heroes Base+VI captured 2026-12-26 (Skerei VI missing — showed info page during capture)
 ---
 
 # Hero documentation tracker
@@ -129,3 +129,25 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 | [Xia](fortress/xia.md) | Done | Done | — | — |
 
 **Summary (2026-12-19):** Fortress Base 23/23 · VI 15/23 (Aylamak, Fiona, Finn, Flame Strike, Holmes Young, Inosuke, Luna, Madeleine, Penny, Saja, Sherlock, Sigmund, UniMax-3000, Valentino, Xia) · ToO 0 · DT 0
+
+### Abyss
+
+| Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|
+| [Aranea](abyss/aranea.md) | Done | Done | — | — |
+| [Cthugha](abyss/cthugha.md) | Done | Done | — | — |
+| [Delacium](abyss/delacium.md) | Done | Done | — | — |
+| [Erskor](abyss/erskor.md) | Done | Done | — | — |
+| [Gaggie](abyss/gaggie.md) | Done | Done | — | — |
+| [Ignis](abyss/ignis.md) | Done | Done | — | — |
+| [Ignacia](abyss/ignacia.md) | Done | Done | — | — |
+| [King Barton](abyss/king-barton.md) | Done | Done | — | — |
+| [Kroos](abyss/kroos.md) | Done | Done | — | — |
+| [Morax](abyss/morax.md) | Done | Done | — | — |
+| [Nakia](abyss/nakia.md) | Done | Done | — | — |
+| [Natasha](abyss/natasha.md) | Done | Done | — | — |
+| [Skerei](abyss/skerei.md) | Done | — | — | — |
+| [Waldeck](abyss/waldeck.md) | Done | Done | — | — |
+| [Williams](abyss/williams.md) | Done | Done | — | — |
+
+**Summary (2026-12-26):** Abyss Base 15/15 · VI 14/15 (Skerei VI not captured — herocaps showed info page) · ToO 0 · DT 0

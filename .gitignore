@@ -9,3 +9,4 @@ site/
 .pip_tmp/
 screenshots/archive/*
 !screenshots/archive/.gitkeep
+herocaps/herocaps/*

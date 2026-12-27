@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-21
+last_updated: 2026-12-26
 ---
 
 # Open Questions
@@ -57,6 +57,8 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q86 | 2026-12-21 | PvP and boss mode list | **Which PvP and boss modes exist and what are their rules?** Snippets mention Inter-Dimensional Arena, Trial of the Champion, Team-Up Arena, and Guild Boss, but the round count, scoring, reset schedule, and mode-specific rules have not been captured. | `game-modes/pvp.md`, `game-modes/boss.md` |
 | Q87 | 2026-12-21 | PvE wave mechanics | **Wave structure and Energy carry-over in Campaign and Tower of Oblivion.** Do heroes carry their HP and Energy between waves within a stage, or does Energy reset at each new wave? The answer determines whether Energy regen heroes (Yorhm Tum, Vulcan) or pure burst heroes are better in wave modes. | `game-modes/pve-waves.md` |
 | Q88 | 2026-12-21 | Account / artifacts | Which **artifacts** does the player own and which are equipped on Alikita and the rest of the team? The repo has no artifact pages or roster data, so `strategies/alikita-primary.md` can't recommend an artifact yet. | Issue #8, Alikita primary team draft |
+| Q89 | 2026-12-26 | Abyss Williams | **Williams' Divine Retribution definition was cut off** at the bottom of the active skill (Redemption of Light and Shadow) popup. The base text reads "**Divine Retribution:**" but the definition text is not visible — likely at the very bottom edge of the screenshot. Full definition needed. | `heroes/abyss/williams.md`, active skill popup |
+| Q90 | 2026-12-26 | Abyss Skerei | **Skerei's Void Imprint screenshots were not captured** — all 5 VI slots (ring + skill 1–4) showed the hero info page instead of the VI ring or skill popups. Recapture needed: VI ring screen + all 4 VI skill popups. | `heroes/abyss/skerei.md` |
 
 ## Answered
 

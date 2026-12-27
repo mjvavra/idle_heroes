@@ -76,6 +76,26 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Tix](shadow/tix.md) | Shadow | Mage: Attack stealer, Silence/Horrify CC, Revenging Wraith death curse | 2026-12-19 |
 | [Walter](shadow/walter.md) | Shadow | Assassin: Poison DPS, back-line attacker, Stun lock | 2026-12-19 |
 
+## Abyss
+
+| Hero | Faction | Role | Last updated |
+|---|---|---|---|
+| [Aranea](abyss/aranea.md) | Abyss | Priest: Scorching Curse debuffer, Burn synergy, ally healer | 2026-12-26 |
+| [Cthugha](abyss/cthugha.md) | Abyss | Ranger: Burn + Bleed DoT detonator, immune to Burn/Bleed, counter-attacker | 2026-12-26 |
+| [Delacium](abyss/delacium.md) | Abyss | Mage: debuff-count scaler, AoE burst, Transmissive Seed spreader | 2026-12-26 |
+| [Erskor](abyss/erskor.md) | Abyss | Warrior: Burn DoT detonator, Stun, HP-% damage | 2026-12-26 |
+| [Gaggie](abyss/gaggie.md) | Abyss | Warrior: Volcanic Bomb system, AoE, HP-% damage | 2026-12-26 |
+| [Ignis](abyss/ignis.md) | Abyss | Priest: team healer, Dragonflame buff, CI/Energy support | 2026-12-26 |
+| [Ignacia](abyss/ignacia.md) | Abyss | Mage: Inferno Spore ally damage, Burn seed stacker, AoE | 2026-12-26 |
+| [King Barton](abyss/king-barton.md) | Abyss | Warrior: Stun tank, King's Shelter protector, AoE attacker | 2026-12-26 |
+| [Kroos](abyss/kroos.md) | Abyss | Priest: Weakness Mark debuffer, back-line support healer, HP-trigger Stun | 2026-12-26 |
+| [Morax](abyss/morax.md) | Abyss | Warrior: Burn + Extra Ammo stacker, AoE, low-HP executer | 2026-12-26 |
+| [Nakia](abyss/nakia.md) | Abyss | Assassin: Bleed stacker, Bleed-on-Bleed detonator, back-line attacker | 2026-12-26 |
+| [Natasha](abyss/natasha.md) | Abyss | Assassin: Crystal Recharge stacker, Armor-ignoring burst, Bleed | 2026-12-26 |
+| [Skerei](abyss/skerei.md) | Abyss | Mage: Lightning Mark + Weaken Mark stacker, AoE damage dealer | 2026-12-26 |
+| [Waldeck](abyss/waldeck.md) | Abyss | Ranger: Bleed + Blood Frenzy stacker, HP-% lifesteal | 2026-12-26 |
+| [Williams](abyss/williams.md) | Abyss | Ranger: dual-state (Frenzy/Sanctity), Divine Retribution, counter-attacker | 2026-12-26 |
+
 ## Fortress
 
 | Hero | Faction | Role | Last updated |
