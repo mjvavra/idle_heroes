@@ -28,6 +28,7 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Holmes Young, Star Alchemist](transcendence/holmes-young.md) | Transcendence | Mage: Poison, potions, Perceptual Disorder | 2026-11-29 |
 | [Ignacia, Weaver of Life](transcendence/ignacia.md) | Transcendence | Mage: Seed of Life stacks, follow-up attacks, burst | 2026-11-24 |
 | [Jahra, Star Wing](transcendence/jahra.md) | Transcendence | Mage: Petrify and Freeze control, Energy stacking | 2026-11-29 |
+| [Leosvargen, Wings of the Abyss](transcendence/leosvargen.md) | Transcendence | Ranger: Abyssal Omen mark, Featherblade burst, dodge-and-Rips counterattack | 2026-12-27 |
 | [Lethia, Priestess of the Beyond](transcendence/lethia.md) | Transcendence | Priest: marks, poison, ally buffs | 2026-11-24 |
 | [Luna, Cosmic Enforcer](transcendence/luna.md) | Transcendence | Assassin: form switching, Structural Breakdown, single-target burst | 2026-11-29 |
 | [Madeleine, Star-devouring Bloom](transcendence/madeleine.md) | Transcendence | Priest: shields, self-heal, stun | 2026-11-24 |

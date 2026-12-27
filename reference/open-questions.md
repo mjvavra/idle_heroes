@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 ---
 
 # Open Questions
@@ -59,6 +59,13 @@ Things seen in screenshots or discussions whose meaning isn't confirmed yet. Cla
 | Q88 | 2026-12-21 | Account / artifacts | Which **artifacts** does the player own and which are equipped on Alikita and the rest of the team? The repo has no artifact pages or roster data, so `strategies/alikita-primary.md` can't recommend an artifact yet. | Issue #8, Alikita primary team draft |
 | Q89 | 2026-12-26 | Abyss Williams | **Williams' Divine Retribution definition was cut off** at the bottom of the active skill (Redemption of Light and Shadow) popup. The base text reads "**Divine Retribution:**" but the definition text is not visible — likely at the very bottom edge of the screenshot. Full definition needed. | `heroes/abyss/williams.md`, active skill popup |
 | Q90 | 2026-12-26 | Abyss Skerei | **Skerei's Void Imprint screenshots were not captured** — all 5 VI slots (ring + skill 1–4) showed the hero info page instead of the VI ring or skill popups. Recapture needed: VI ring screen + all 4 VI skill popups. | `heroes/abyss/skerei.md` |
+| Q91 | 2026-12-27 | Leosvargen | **Abyssal Omen is never defined in any captured popup.** It appears in every Leosvargen skill (Calamitous Gale, Featherfall Cataclysm, Echoes of Chaos, Abyssal Tempest) and in the Transition Skill, but no popup shows what Abyssal Omen itself does (beyond being a mark that enables conditional effects). Does it deal damage on its own, reduce stats, or is it purely a marker? | `heroes/transcendence/leosvargen.md`, all skill popups |
+| Q92 | 2026-12-27 | Leosvargen | **Core Liberation text cut off.** The popup ends at: "When a target with **Abyssal Omen** releases an active skill or basic attack, self additionally deals (800% of [CUT OFF]". What is the full trigger effect and any remaining clauses? | `heroes/transcendence/leosvargen.md`, hero1_too_core.png |
+| Q93 | 2026-12-27 | Leosvargen | **Featherfall Cataclysm Pure, Deep, and Noble sublimation popups not captured** — all three screenshots showed the tree overview screen without opening a popup. Need the sublimation effect text for all three levels. | `heroes/transcendence/leosvargen.md`, hero1_too_skill2_pure/deep/noble.png |
+| Q94 | 2026-12-27 | Leosvargen | **Echoes of Chaos Pure, Deep, and Noble sublimation popups not captured** — all three screenshots showed the tree overview screen without opening a popup. Need the sublimation effect text for all three levels. | `heroes/transcendence/leosvargen.md`, hero1_too_skill3_pure/deep/noble.png |
+| Q95 | 2026-12-27 | Leosvargen | **Abyssal Tempest Pure and Deep sublimation popups not captured** — both showed the tree overview screen. Noble IS captured: "Changes the Dodge bonus and its decay value of Abyssal Tempest to 33%. The effect expires after 3 successful dodges." Need Pure and Deep. | `heroes/transcendence/leosvargen.md`, hero1_too_skill4_pure/deep.png |
+| Q96 | 2026-12-27 | Leosvargen | **Spiritual Pivot · Phantom Dawn individual option popups not captured.** Both attempts showed the DT overview screen. The DT summary panel shows the selected option as "When basic attack hits a target, obtains 3 layers of Transition Power" but all 3 individual option popups are needed. | `heroes/transcendence/leosvargen.md`, hero1_dt_phantom_dawn_a/b.png |
+| Q97 | 2026-12-27 | Leosvargen | **Moon Abyss popup text cut off.** The popup ends at "...consumes all Transition Power to deal (1500% of Attack) damage to all enemies (this [CUT OFF]". What is the complete text of the final trigger clause? | `heroes/transcendence/leosvargen.md`, hero1_dt_moon_abyss.png |
 
 ## Answered
 

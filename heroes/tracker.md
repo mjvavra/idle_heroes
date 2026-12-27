@@ -1,6 +1,6 @@
 ---
 name: Hero documentation tracker
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19; 15 Abyss heroes Base+VI captured 2026-12-26 (Skerei VI missing — showed info page during capture)
 ---
 
@@ -63,8 +63,9 @@ Each hero can be documented at up to four levels:
 | 5 | 4 | [Asmodel](transcendence/asmodel.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 5 | [Halora](transcendence/halora.md) | Done | Done | Done | D6 Nirvana |
 | 5 | 6 | [Xia](transcendence/xia.md) | Done | Done | Done | D6 Nirvana |
+| — | — | [Leosvargen](transcendence/leosvargen.md) | Done | Done | Partial | D6 Nirvana |
 
-**Summary (2026-12-09):** Base 38/38 · VI 38/38 · ToO 38/38 · DT 38/38 D6 Nirvana (all complete)
+**Summary (2026-12-27):** Base 39/39 · VI 39/39 · ToO 38/39 (Leosvargen Partial: Core cut off Q92; Skills 2–4 sublimations missing Q93–Q95) · DT 39/39 D6 Nirvana (Leosvargen Phantom Dawn options missing Q96; Moon Abyss cut off Q97)
 
 ## Other factions
 

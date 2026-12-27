@@ -25,10 +25,10 @@ set ADB="C:\Program Files\BlueStacks_nxt\HD-Adb.exe"
 set DEV=127.0.0.1:5555
 
 REM ---- How many heroes to process ----
-set HEROES=15
+set HEROES=23
 
 REM ---- Seconds to wait after each tap (increase if game loads slowly) ----
-set WAIT=2
+set WAIT=2  
 
 REM =====================================================================
 REM  COORDINATES  -  all values are Android screen pixels (1920 x 1080)
