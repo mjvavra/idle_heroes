@@ -3,12 +3,13 @@
 Project-level progress, read at the start of each session and by the weekly review. Not published to the wiki.
 Update at the end of every work session: move finished items to **Done**, set **Next**, note **Blocked**.
 
-_Last updated: 2026-12-27 (Dark heroes herocaps batch fully processed)_
+_Last updated: 2026-12-27 (Light heroes herocaps batch fully processed)_
 
 ## Now
 - Nothing in progress.
 
 ## Done (this session)
+- Light heroes herocaps batch (2026-12-27): Added 16 Light faction hero pages (Aida, Andrea, Asmodel, Belrain, Eos, Faith Blade, Gerke, Michelle, Natalie, Oscar, Russell, Sun Wukong, Tara, Tussilago, Vulcan, Yorhm Tum). Base skills + Void Imprint skills for all 16. tracker.md updated: Light Base 16/16 · VI 16/16. Added Q102 (Oscar VI Radiance cut off), Q103 (Vulcan VI shot phase cut off), Q104 (Tussilago VI 5-stack DR cut off). Pushed to main.
 - Dark heroes herocaps batch (2026-12-27): Added 16 Dark faction hero pages (Alikita, Amen-Ra, Amuvor, Aspen, Carrie, Dark Arthindol, Das Moge, Drake, Elena, Mihm, Mockman, Patricia, Phorcys, Sleepless, Umbrion, Vespera). Base skills + Void Imprint skills for all 16. Umbrion also includes a Destiny Transition section (Nirvana lv.100). tracker.md updated: Dark Base 16/16 · VI 16/16 · ToO — · DT 1/16 Partial. Added Q100 (Umbrion Moon Abyss text cut off) and Q101 (Abyssal Omen mechanic in Dark Umbrion's DT). Pushed to main.
 - 2026-12-27: Forest heroes herocaps batch: Added 13 Forest hero pages with Base + VI. Leosvargen Transcendence ToO added (partial — Skills 2–4 sublimations missing). Added Q91–Q99.
 - 2026-12-26: Abyss heroes herocaps batch: Added 15 Abyss hero pages with Base + VI (Skerei VI missing).

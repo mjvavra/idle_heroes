@@ -1,7 +1,7 @@
 ---
 name: Hero documentation tracker
 last_updated: 2026-12-27
-sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19; 15 Abyss heroes Base+VI captured 2026-12-26 (Skerei VI missing — showed info page during capture); 16 Dark heroes Base+VI captured 2026-12-27; Umbrion DT partial captured 2026-12-27
+sources: in-game Transcendence hero grid, captured 2026-11-29; Freya/Holmes Young/Eos VI/ToO/DT captured 2026-12-08; Aspen/Vesa/Jahra/Asmodel/Halora/Xia VI/ToO/DT captured 2026-12-09; CL and Moon Abyss completion screenshots captured 2026-12-09; Shadow Lethia and Basilisk Base+VI captured 2026-12-09; Shadow 21 additional heroes Base captured 2026-12-19; heroes 3–15 VI also captured 2026-12-19; 9 Fortress heroes (Bleecker/Emily/Flame Strike/Honor Guard/Iceblink/Miki/Mirage/OD-01/Ormus) Base + Flame Strike VI captured 2026-12-19; 14 additional Fortress heroes (Aylamak/Fiona/Finn/Holmes Young/Inosuke/Luna/Madeleine/Penny/Saja/Sherlock/Sigmund/UniMax-3000/Valentino/Xia) Base+VI captured 2026-12-19; 15 Abyss heroes Base+VI captured 2026-12-26 (Skerei VI missing — showed info page during capture); 16 Dark heroes Base+VI captured 2026-12-27; Umbrion DT partial captured 2026-12-27; 16 Light heroes Base+VI captured 2026-12-27
 ---
 
 # Hero documentation tracker
@@ -195,3 +195,26 @@ Hero grids for Shadow, Fortress, Abyss, Forest, Dark and Light have not been cap
 | [Xiahou](forest/xiahou.md) | Done | Done | — | — |
 
 **Summary (2026-12-27):** Forest Base 13/13 · VI 13/13 · ToO — · DT —
+
+### Light
+
+| Hero | Base | VI | ToO | DT |
+|---|---|---|---|---|
+| [Aida](light/aida.md) | Done | Done | — | — |
+| [Andrea](light/andrea.md) | Done | Done | — | — |
+| [Asmodel](light/asmodel.md) | Done | Done | — | — |
+| [Belrain](light/belrain.md) | Done | Done | — | — |
+| [Eos](light/eos.md) | Done | Done | — | — |
+| [Faith Blade](light/faith-blade.md) | Done | Done | — | — |
+| [Gerke](light/gerke.md) | Done | Done | — | — |
+| [Michelle](light/michelle.md) | Done | Done | — | — |
+| [Natalie](light/natalie.md) | Done | Done | — | — |
+| [Oscar](light/oscar.md) | Done | Done | — | — |
+| [Russell](light/russell.md) | Done | Done | — | — |
+| [Sun Wukong](light/sun-wukong.md) | Done | Done | — | — |
+| [Tara](light/tara.md) | Done | Done | — | — |
+| [Tussilago](light/tussilago.md) | Done | Done | — | — |
+| [Vulcan](light/vulcan.md) | Done | Done | — | — |
+| [Yorhm Tum](light/yorhm-tum.md) | Done | Done | — | — |
+
+**Summary (2026-12-27):** Light Base 16/16 · VI 16/16 (Oscar VI Radiance cut off Q102; Vulcan VI shot phase cut off Q103; Tussilago VI 5-stack DR effect cut off Q104) · ToO — · DT —

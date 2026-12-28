@@ -163,3 +163,24 @@ Hero pages show each hero at **10 Star**, before Void Imprints and other upgrade
 | [Sylvie](forest/sylvie.md) | Forest | Warrior: Momentum Accumulation block-and-burst tank | 2026-12-27 |
 | [Valkyrie](forest/valkyrie.md) | Forest | Ranger: Burn DoT attacker, Attack thief, controlled sustain | 2026-12-27 |
 | [Xiahou](forest/xiahou.md) | Forest | Warrior: Armor-shredding burst, Block-stacking team buffer | 2026-12-27 |
+
+## Light
+
+| Hero | Faction | Role | Last updated |
+|---|---|---|---|
+| [Aida](light/aida.md) | Light | Mage: Balance Mark execute / Max HP damage dealer / self-sustain ramp | 2026-12-27 |
+| [Andrea](light/andrea.md) | Light | Priest: Glory Buff empowered active / ally Holy Damage buffer / revive punisher | 2026-12-27 |
+| [Asmodel](light/asmodel.md) | Light | Warrior: Crit Mark stacker / Holy Damage ramp / Damage Reduction counter | 2026-12-27 |
+| [Belrain](light/belrain.md) | Light | Priest: Team buffer / heal support / post-death AoE | 2026-12-27 |
+| [Eos](light/eos.md) | Light | Mage: Burn stacker / Sacred Sun burst / Holy Damage ramp | 2026-12-27 |
+| [Faith Blade](light/faith-blade.md) | Light | Assassin: Lost HP execute / Stun control / Energy-on-kill | 2026-12-27 |
+| [Gerke](light/gerke.md) | Light | Priest: Heal-on-attack / Holy Damage per-round ramp / self-sustain | 2026-12-27 |
+| [Michelle](light/michelle.md) | Light | Ranger: Blaze of Seraph MaxHP Burn / revive support / Stun control | 2026-12-27 |
+| [Natalie](light/natalie.md) | Light | Ranger: Sheen stacker / Holy Damage buffer / DoT mirror | 2026-12-27 |
+| [Oscar](light/oscar.md) | Light | Mage: Burn/Dazzle control / Enlightenment burst / Radiance debuffer | 2026-12-27 |
+| [Russell](light/russell.md) | Light | Ranger: Light Arrow DoT / channel burst / Dazzle control | 2026-12-27 |
+| [Sun Wukong](light/sun-wukong.md) | Light | Warrior: Front-line burst / Tremor control / Damage reduction stacker | 2026-12-27 |
+| [Tara](light/tara.md) | Light | Warrior: Power of Light stacker / Seal control / armor-ignoring burst | 2026-12-27 |
+| [Tussilago](light/tussilago.md) | Light | Assassin: Sinful Energy burst / execute / chase support | 2026-12-27 |
+| [Vulcan](light/vulcan.md) | Light | Warrior: Ammo-type burst / Shield tank / multi-phase attacker | 2026-12-27 |
+| [Yorhm Tum](light/yorhm-tum.md) | Light | Assassin: Sparkle Impress stacker / multi-hit burst / heal debuffer | 2026-12-27 |
